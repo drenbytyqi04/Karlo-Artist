@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import EntryDetail from '../../../components/EntryDetail.astro';
+import { getExhibitions, getProjects } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return Promise.all(
+    projects.map(async (project) => ({
+      params: { slug: project.id },
+      props: { project, exhibitions: await getExhibitions(project.id) },
+    })),
+  );
+}
+
+const { project, exhibitions } = Astro.props;
+const description = project.data.summary ?? project.body?.replace(/\s+/g, ' ').trim().slice(0, 155);
+---
+
+<BaseLayout title={project.data.title} description={description} current="projects">
+  <EntryDetail entry={project}>
+    {
+      exhibitions.length > 0 && (
+        <ol class="programme">
+          {exhibitions.map((ex) => (
+            <li class="programme__item">
+              <span class="programme__year">{ex.data.year}</span>
+              <div class="programme__body">
+                <a class="programme__title" href={`/projects/${project.id}/${ex.id.split('/').pop()}/`}>
+                  {ex.data.title}
+                </a>
+                <span class="programme__artist">{ex.data.artist}</span>
+                <span class="programme__place">
+                  {ex.data.place}
+                  {ex.data.dates && <br />}
+                  {ex.data.dates}
+                </span>
+              </div>
+            </li>
+          ))}
+        </ol>
+      )
+    }
+  </EntryDetail>
+</BaseLayout>

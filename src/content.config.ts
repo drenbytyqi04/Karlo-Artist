@@ -52,10 +52,33 @@ const projects = defineCollection({
       meta: z.string().optional(),
       // Short text on the projects index
       summary: z.string().optional(),
+      // Thumbnail on the projects index when the project has no photos of its own
+      cover: image().optional(),
+      layout: z.enum(['stack', 'grid']).default('stack'),
+      video: z.string().optional(),
       material: z.string().optional(),
       dimensions: z.string().optional(),
       images: imageList(image),
       order: z.number().default(0),
+      draft: z.boolean().default(false),
+    }),
+});
+
+/*
+ * Exhibitions held within a project (e.g. each year of On Top Residency).
+ * File: src/content/exhibitions/<project>/<slug>.md
+ */
+const exhibitions = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/exhibitions' }),
+  schema: ({ image }) =>
+    z.object({
+      project: z.string(),
+      title: z.string(),
+      artist: z.string(),
+      year: z.number(),
+      place: z.string().optional(),
+      dates: z.string().optional(),
+      images: imageList(image),
       draft: z.boolean().default(false),
     }),
 });
@@ -70,4 +93,4 @@ const texts = defineCollection({
   }),
 });
 
-export const collections = { works, projects, texts };
+export const collections = { works, projects, exhibitions, texts };

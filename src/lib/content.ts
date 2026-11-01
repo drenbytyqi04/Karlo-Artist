@@ -24,9 +24,14 @@ export async function getProjects() {
   return projects.sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
 }
 
+export async function getExhibitions(project?: string) {
+  const all = await getCollection('exhibitions', ({ data }) => !data.draft && (!project || data.project === project));
+  return all.sort((a, b) => b.data.year - a.data.year || a.data.title.localeCompare(b.data.title));
+}
+
 export async function getTexts() {
   const texts = await getCollection('texts', ({ data }) => !data.draft);
   return texts.sort((a, b) => yearValue(b.data.year) - yearValue(a.data.year));
 }
 
-export type Entry = CollectionEntry<'works'> | CollectionEntry<'projects'>;
+export type Entry = CollectionEntry<'works'> | CollectionEntry<'projects'> | CollectionEntry<'exhibitions'>;

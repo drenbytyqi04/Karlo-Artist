@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import EntryDetail from '../../../components/EntryDetail.astro';
+import { getExhibitions, getProjects } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  const exhibitions = await getExhibitions();
+  return exhibitions
+    .filter((ex) => projects.some((p) => p.id === ex.data.project))
+    .map((ex) => ({
+      params: { slug: ex.data.project, exhibition: ex.id.split('/').pop()! },
+      props: { ex, project: projects.find((p) => p.id === ex.data.project)! },
+    }));
+}
+
+const { ex, project } = Astro.props;
+---
+
+<BaseLayout title={`${ex.data.title} — ${project.data.title}`} current="projects">
+  <p class="back"><a href={`/projects/${project.id}/`}>← {project.data.title}</a></p>
+  <EntryDetail entry={ex}>
+    <p class="programme__meta">
+      {ex.data.artist}<br />
+      {ex.data.place}
+      {ex.data.dates && <br />}
+      {ex.data.dates}
+    </p>
+  </EntryDetail>
+</BaseLayout>

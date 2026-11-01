@@ -719,3 +719,67 @@ main.container {
   font-size: 15px;
   color: var(--caption);
 }
+
+/* ---------- Project programme (e.g. On Top Residency by year) ---------- */
+
+.programme {
+  list-style: none;
+  padding: 0;
+  margin-top: 96px;
+  display: flex;
+  flex-direction: column;
+  gap: 88px;
+}
+
+.programme__item {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  column-gap: 16px;
+  font-family: var(--font-carlito);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.programme__body {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.programme__title {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  text-decoration-thickness: 1px;
+}
+
+.programme__meta {
+  margin-top: 32px;
+  font-family: var(--font-carlito);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.back {
+  max-width: var(--reading);
+  margin: 0 auto 32px;
+  font-family: var(--font-arimo);
+  font-size: 14px;
+  text-transform: uppercase;
+  color: var(--inactive);
+}
+
+@media (max-width: 639px) {
+  .programme {
+    margin-top: 64px;
+    gap: 56px;
+  }
+
+  .programme__item {
+    grid-template-columns: 1fr;
+    row-gap: 10px;
+  }
+}

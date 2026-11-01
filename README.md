@@ -106,3 +106,23 @@ Search (`/search/`) needs no setup: an index of all works, projects and texts is
 
 The current photos for *Artist Must Stand* and *On Top Residency* are grey placeholders of different sizes —
 replace the files with the real photos (same names, or update the paths in the `.md` file).
+
+## Exhibitions inside a project (e.g. On Top Residency)
+
+Each exhibition is a file in `src/content/exhibitions/<project>/`, with its photos in `src/assets/projects/<folder>/`:
+
+```md
+---
+project: "on-top-residency"
+title: "Volume"
+artist: "Art Çibukçiu"
+year: 2024
+place: "On Top Residency, Prishtina, Kosovo"
+dates: "19 October – 28 December 2024"
+images:
+  - src: "../../../assets/projects/otr-2024/01.jpg"
+    caption: "Installation view, On Top Residency, Prishtina, Kosovo. Photo: …"
+---
+```
+
+The project page lists its exhibitions by year (newest first); each links to its own page with the photos.

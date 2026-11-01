@@ -1,17 +1,14 @@
 ---
 title: "On Top Residency"
 year: "Since 2022"
-meta: "Since 2022 · Butoc, Pristina"
-summary: "A “gallery without walls” on a panoramic hill near the village of Butoc, in an exposed landscape overlooking Pristina. International artists and collectives are invited to create a temporary installation. The site is marked by white flour, which serves as a kind of border."
+meta: "Since 2022 · Butoc, Prishtina"
+summary: "A contemporary art platform on a panoramic hill near the village of Butoc, overlooking Prishtina: a “gallery without walls”."
+cover: "../../assets/projects/otr-2025/01.jpg"
 order: 1
-images:
-  - src: "../../assets/projects/on-top-residency/01.jpg"
-    caption: "IRWIN, NSK Territory Pristina, On Top Residency, Butoc, 2022."
-  - src: "../../assets/projects/on-top-residency/02.jpg"
-    caption: "IRWIN, NSK Territory Pristina, On Top Residency, Butoc, 2022."
+images: []
 ---
-In 2022, Fatmir Mustafa Karllo opened his project "On Top Residency" on a panoramic hill near the village of Butoc, building a "gallery without walls" in an exposed landscape overlooking Pristina. Karllo invites international artists and collectives to create a temporary installation. The first exhibition "NSK Territory Pristina" was by the group IRWIN. The site is marked by white flour, which serves as a kind of border. The initiative transformed an unused public space on the outskirts of Prishtina, a hill in Butoc, along Kavaja Street, into an "outdoor" gallery.
+Founded in 2022 by artist Fatmir Mustafa Karllo, On Top Residency is a contemporary art platform situated on a panoramic hill near the village of Butoc, overlooking Prishtina, Kosovo.
 
-## Residencies
+Conceived as a “gallery without walls,” On Top Residency invites international artists and collectives to develop and present artworks and experimental interventions through a curated artistic programme.
 
-- IRWIN — NSK Territory Pristina, 2022
+The long-term vision is to transform the site into an open-air contemporary art park, where exhibited works may become permanent installations, developed in collaboration and mutual understanding with the Municipality of Prishtina.
