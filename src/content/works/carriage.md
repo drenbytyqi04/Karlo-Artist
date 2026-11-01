@@ -1,6 +1,7 @@
 ---
 title: "Carriage"
 year: 2006
+order: 1
 images:
   - src: "../../assets/works/carriage/01.jpg"
     alt: "A wheelbarrow piled high with a blue barrel, bags, bundled bedding, suitcases and a canvas, tied with rope"
