@@ -1,6 +1,7 @@
 ---
 title: "The History of Misery and the Latest Touch on the Milky Way"
 year: 2019
+order: 1
 images:
   - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/01.jpg"
     alt: "Visitors coming down the narrow stairs into the dark basement of the former prison"
