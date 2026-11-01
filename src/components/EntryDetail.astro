@@ -17,6 +17,7 @@ const { title, year, material, dimensions, images } = entry.data;
 const { Content } = await render(entry);
 const grid = 'layout' in entry.data && entry.data.layout === 'grid';
 const audio = 'audio' in entry.data ? entry.data.audio : undefined;
+const video = 'video' in entry.data ? entry.data.video : undefined;
 
 // "<b>ARTIST</b>, <i>TITLE</i>, MATERIAL, YEAR, DIMENSIONS. <caption>"
 const details = [material, year, dimensions]
@@ -30,6 +31,14 @@ const details = [material, year, dimensions]
   <div class="detail__text">
     <Content />
   </div>
+
+  {
+    video && (
+      <video class="detail__video" controls preload="metadata" playsinline src={video}>
+        <a href={video}>Watch the video</a>
+      </video>
+    )
+  }
 
   {
     audio && (

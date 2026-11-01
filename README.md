@@ -60,6 +60,7 @@ Set the real domain in `astro.config.mjs` (`site`) once it is known.
    - Add `draft: true` to hide a work without deleting it.
    - Works of the same year: add `order: 1`, `order: 2`, … to set which comes first.
    - Sound: put an mp3 in `public/audio/` and add `audio: "/audio/name.mp3"`; a player appears under the text.
+   - Video: put an mp4 in `public/video/` and add `video: "/video/name.mp4"` (keep it small, under ~20 MB).
    - A series (several pieces, each with its own title): add `layout: grid` and give each image a `title` and
      `year`. The work page then shows the pieces 3 per row with their title and year underneath.
 

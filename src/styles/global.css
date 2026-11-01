@@ -405,6 +405,15 @@ main.container {
   text-decoration-thickness: 1px;
 }
 
+.detail__video {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: min(70vh, 600px);
+  margin-top: 32px;
+  background: #000;
+}
+
 .detail__audio {
   display: block;
   width: 100%;

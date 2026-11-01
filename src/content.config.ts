@@ -34,6 +34,8 @@ const works = defineCollection({
       layout: z.enum(['stack', 'grid']).default('stack'),
       // Optional sound file in public/audio/, shown as a player under the text
       audio: z.string().optional(),
+      // Optional video file in public/video/, shown as a player under the text
+      video: z.string().optional(),
       // Position among works of the same year (lower comes first)
       order: z.number().default(0),
       draft: z.boolean().default(false),
