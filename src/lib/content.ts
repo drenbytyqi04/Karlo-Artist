@@ -31,7 +31,7 @@ export async function getExhibitions(project?: string) {
 
 export async function getTexts() {
   const texts = await getCollection('texts', ({ data }) => !data.draft);
-  return texts.sort((a, b) => yearValue(b.data.year) - yearValue(a.data.year));
+  return texts.sort((a, b) => a.data.order - b.data.order || yearValue(b.data.year) - yearValue(a.data.year));
 }
 
 export type Entry = CollectionEntry<'works'> | CollectionEntry<'projects'> | CollectionEntry<'exhibitions'>;

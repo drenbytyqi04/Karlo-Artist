@@ -89,6 +89,8 @@ const texts = defineCollection({
     title: z.string(),
     author: z.string(),
     year: z.union([z.number(), z.string()]),
+    // Position on the Text page (lower comes first)
+    order: z.number().default(0),
     draft: z.boolean().default(false),
   }),
 });

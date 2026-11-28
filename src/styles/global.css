@@ -268,8 +268,8 @@ main.container {
 }
 
 .home__portrait {
-  width: 45px;
-  height: 60px;
+  width: 47px;
+  height: auto;
   margin-bottom: 8px;
 }
 
@@ -782,4 +782,17 @@ main.container {
     grid-template-columns: 1fr;
     row-gap: 10px;
   }
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer p {
+  max-width: var(--reading);
+  padding-top: 18px;
+  padding-bottom: 48px;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-gelasio);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--caption);
 }
