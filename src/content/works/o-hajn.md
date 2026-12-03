@@ -9,3 +9,4 @@ images:
     alt: "A black canvas on a white wall with the words O HAJN in small red capital letters at its centre"
     caption: "Collection of the National Gallery of Kosova, Prishtina."
 ---
+Collection of the National Gallery of Kosova, Prishtina.

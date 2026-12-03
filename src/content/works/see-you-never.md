@@ -8,3 +8,4 @@ images:
     alt: "An orange transparent plastic set square bent into an arch, standing on a concrete pavement by a wall"
     caption: "Part of the Worldwide Apartment Biennale, curated by Albert Allgaier, 6-chome-30-3 Higashiogu, Tokyo, Japan."
 ---
+Exhibitions / presentation: Worldwide Apartment Biennale, curated by Albert Allgaier, 6-Chome-30-3 Higashiogu, Tokyo, Japan, 2019.

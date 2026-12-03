@@ -1,6 +1,7 @@
 ---
 title: "Family Portrait"
 year: 2011
+material: "Large-scale photographic installation in public space"
 images:
   - src: "../../assets/works/family-portrait/01.jpg"
     alt: "The large portrait of an extended Kosovan family on a street-side structure in central Helsinki, an older man looking at it"
@@ -31,3 +32,5 @@ images:
     caption: "Installation view, Objekti – Contemporary Sculpture and Environmental Art Exhibition, Espoo Centre, Finland, 2016."
 ---
 Under Finnish family reunification regulations, grandparents and cousins are generally not considered part of the immediate family unit. A large photographic portrait of an extended Kosovan family, displayed in a public space in central Helsinki, questions this legal definition of family. By bringing a family photograph out of the private sphere and into the urban environment, among commercial imagery and public messages, the work makes visible family and social relationships that extend beyond institutional boundaries. At the same time, it challenges how images occupy and communicate within public space.
+
+Exhibitions / presentation: Helsinki, 2011 (supported by Arts Council of Finland); OBJEKTI - Contemporary Sculpture and Environmental Art Exhibition, Espoo Centre, Finland, 2016.

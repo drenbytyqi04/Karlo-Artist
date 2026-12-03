@@ -1,6 +1,7 @@
 ---
 title: "Paradise Stacion"
 year: 2008
+material: "Straw bales; site-specific installation"
 order: 1
 images:
   - src: "../../assets/works/paradise-stacion/01.jpg"
@@ -46,9 +47,7 @@ images:
     alt: "A stack of straw bales covered with plastic sheeting in a grassy yard"
     caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
 ---
-*Curator’s notes*
-
-“All really inhabited space bears the essence of the notion of home.” — Gaston Bachelard, *The Poetics of Space*
+“All really inhabited space bears the essence of the notion of home.” — Gaston Bachelard, The Poetics of Space
 
 Although museums and art galleries are necessarily inhabited spaces, with visitors wandering through their exhibits by day, they are also spaces of solitude once the doors are closed. Any attempt to recreate an art space as a space of interiority or dwelling will be inevitably limited if it is done literally. In some cases the idea of a living place/space in an art gallery or museum can be utilized as a “strategic concept”, as a tool in order to bring out a particular evocation or force — this is the case with the project “Paradise Stacion” by Karllo.
 
@@ -58,10 +57,12 @@ There are two clearly defined poles co-existing within this work: the first bein
 
 For the artist this installation exists as “an exercise of memory”, a way of inhabiting a space of childhood nostalgia. In fact, the site — the Stacion building — recalls to him the ancestral barn from his childhood. This evocation initiates a process where the artist tries to produce a “topography of memory”, not a memory that is exclusively personal, but something more generic. He appeals to a common memory, a more collective and historic experience that is unreservedly worthy to keep alive. Here the concept of “topography” refers to Bachelard’s study of topoanalysis, of the “space we love”:
 
-“I should like to give the name topoanalysis to this auxiliary of psychoanalysis. Topoanalysis, then, would be the systematic psychological study of the sites of our intimate lives. In the theatre of the past that is constituted by memory, the stage setting maintains the characters in their dominant roles. At times we think we know ourselves in time, when all we know is a sequence of fixations in the spaces of the being’s stability — a being who does not want to melt away, and who, even in the past, when he sets out in search of things past, wants time to ‘suspend’ its flight. In its countless alveoli space contains compressed time. That is what space is for.” (Gaston Bachelard, *The Poetics of Space*, p. 8)
+“I should like to give the name topoanalysis to this auxiliary of psychoanalysis. Topoanalysis, then, would be the systematic psychological study of the sites of our intimate lives. In the theatre of the past that is constituted by memory, the stage setting maintains the characters in their dominant roles. At times we think we know ourselves in time, when all we know is a sequence of fixations in the spaces of the being’s stability — a being who does not want to melt away, and who, even in the past, when he sets out in search of things past, wants time to ‘suspend’ its flight. In its countless alveoli space contains compressed time. That is what space is for.” (Gaston Bachelard, The Poetics of Space, p. 8)
 
 A central idea in Bachelard’s work is that the self is ready to be discovered through an investigation of place. He suggests that we cannot relive duration, but we can return to places where memories have become fixed (ibid., p. 9). Additionally, Bachelard touches on the hermeneutics of place, and in “Paradise Stacion” Karllo also promotes a type of mental archaeology. The basic material, straw, is full of significance and penetrated with varied references, but he emphasizes a personal one that has its own private resonance and exploits it to the full. This switches his vivid experience into a specific and more mundane material, straw, loosely referring to Beuys’ ideal of social sculpture, “how we mould and shape the world in which we live”.
 
 Ultimately, the artist remains faithful to his original idea for the installation: it remains rigid and restricted in spite of its personal and intimate motivation. As everyone will find his or her own way through the work, it could be characterized in terms of Umberto Eco’s concept of an open work, in the way of “the artist’s decision to leave some constituents of the piece to the public or to chance”. This openness permits chance, uncertainty and entropy throughout its making and throughout the time of its viewing.
 
-Text by Ramiro Camelo
+Notes: Ramiro Camelo
+
+Exhibitions / presentation: Stacion – Center for Contemporary Art Prishtina; programme for Le Monde Autour de Vous, produced for the Brussels Biennial 2008; programme curated by Albert Heta and Vala Osmani.

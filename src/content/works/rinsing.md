@@ -1,6 +1,7 @@
 ---
 title: "Rinsing"
-year: 2008
+year: 2007
+material: "Performance/installation; washing machine, national flags"
 order: 3
 images:
   - src: "../../assets/works/rinsing/01.jpg"
@@ -10,6 +11,6 @@ images:
     alt: "An old washing machine in the corner of the gallery, colourful flags tumbling inside the drum"
     caption: "Performance / installation, 10m² Gallery, Zagreb, Croatia."
 ---
-*Rinsing* was presented in Zagreb in 2008 as part of a cultural programme related to Croatia’s integration into the European Union.
+First presented in Kosovo in 2007, as part of the Artist of Tomorrow exhibition, where the artist was a finalist, Rinsing involved washing the flags of United Nations member states together at 90°C. During the washing cycle, the colours faded and dirty water was released, leaving the flags as altered pieces of fabric. In 2008, the work was presented at 10m² Gallery in Zagreb, Croatia, as part of a cultural programme connected to Croatia's ongoing process of accession to the European Union. Within this context, the work raised questions about national identity, borders, and the transformation of political symbols at a time when Croatia was negotiating its place within the European Union.
 
-For the performance, Fatmir Mustafa Karllo placed flags from all United Nations member states inside a washing machine and set the temperature to 90°C. During the washing cycle, the flags lost their colours, releasing dirty water. By the end, they had become ordinary pieces of fabric.
+Presentation: 10m² Gallery, Zagreb, Croatia, 2008.

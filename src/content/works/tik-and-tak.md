@@ -1,6 +1,7 @@
 ---
 title: "Tik & Tak"
 year: 2012
+material: "Public intervention/performance; oversized cardboard figures"
 images:
   - src: "../../assets/works/tik-and-tak/01.jpg"
     alt: "Two large cardboard cutouts of shirtless male models standing at the entrance of the Post building in Helsinki"
@@ -27,6 +28,6 @@ images:
     alt: "The full facade of the Ateneum with its sculptures, the two cutouts beside the entrance doors"
     caption: "120 min MUSE/UM, 2012. Public intervention / performance. Helsinki, Finland. Organized by Outi Turpeinen in collaboration with the Ateneum Art Museum."
 ---
-*120 min MUSE/UM* was a two-hour public art event held in central Helsinki in May 2012 as part of a summer class organized by Outi Turpeinen in collaboration with the Ateneum Art Museum. The event aimed to transform public space into a living museum, questioning the conventions and objectivity of traditional museums.
+120 min MUSE/UM was a two-hour public art event held in central Helsinki in May 2012 as part of a summer class organized by Outi Turpeinen in collaboration with the Ateneum Art Museum. The event aimed to transform public space into a living museum, questioning the conventions and objectivity of traditional museums. During the event, Fatmir Mustafa Karllo transported oversized cardboard cutouts of male models from the Post Museum to the Ateneum Art Museum. As the artist carried the figures through the streets of Helsinki, the intervention blurred the boundaries between art and everyday life, provoking confusion, curiosity, and laughter among passersby.
 
-During the event, Fatmir Mustafa Karllo transported oversized cardboard cutouts of male models from the Post Museum to the Ateneum Art Museum. As the artist carried the figures through the streets of Helsinki, the intervention blurred the boundaries between art and everyday life, provoking confusion, curiosity, and laughter among passersby.
+Exhibitions: 120 min MUSE/UM, Helsinki, May 2012; organised by Outi Turpeinen with Ateneum Art Museum.

@@ -1,7 +1,7 @@
 ---
 title: "The Envelope"
 year: 2025
-material: "Dust from national monuments and architecture, canvas"
+material: "Mixed media, dust collected from national monuments and architecture, canvas, photo documentation"
 images:
   - src: "../../assets/works/the-envelope/01.jpg"
     alt: "Old industrial lamps hanging from a dusty steel roof structure"
@@ -20,3 +20,10 @@ images:
     caption: "Part of the project Ruse - Past and Future, Urban Dreams and Visions."
 ---
 As part of the project “Ruse - past and future, urban dreams and visions,” Fatmir Mustafa Karllo presents the Envelope, a performative and process-based work exploring the invisible layers of history, identity, and urban psychology embedded in public spaces. During a series of walks through Ruse, Karllo collected dust from national buildings, statues, and flags. This material was carefully gathered and mixed with dust previously collected in Prishtina, then transferred onto the canvas with a gentle puff of air.
+
+Exhibition  
+Ruse – Urban Dreams and Visions  
+Ruse Art Gallery, Ruse, Bulgaria  
+17 May – 2 July 2025
+
+Photo: Krasimira Kirilova.

@@ -1,6 +1,7 @@
 ---
 title: "Carriage"
 year: 2006
+material: "Installation; wheelbarrow, luggage and bundled personal belongings"
 order: 1
 images:
   - src: "../../assets/works/carriage/01.jpg"
@@ -10,6 +11,8 @@ images:
     alt: "A tall stack of suitcases, bedding, boxes, a basket and a lantern tied onto a wheelbarrow in a white exhibition space"
     caption: "Part of the exhibition Disorder, Fabbrica del Vapore, Milan, Italy, 2012."
 ---
-*Carriage* is an ensemble of items packed quickly by someone who is ready to leave his homeland. With this work Karllo does not reflect only the emergency mobility of Kosovo affected by war and violent transition, being himself a part of the 1999 exodus, but also the hopeless situation of Kosovo’s youth in terms of unemployment and perspectives of life.
+Carriage is an ensemble of items packed quickly by someone who is ready to leave his homeland. With this work Karllo does not reflect only the emergency mobility of Kosovo affected by war and violent transition, being himself a part of the 1999 exodus, but also the hopeless situation of Kosovo’s youth in terms of unemployment and perspectives of life.
 
-Text by Shkëlzen Maliqi
+Photo: Dren Maliqi (Prishtina installation view).
+
+Exhibitions / presentation: National Gallery of Kosova, Prishtina; Disorder, Fabbrica del Vapore, Milan, Italy, 2012.

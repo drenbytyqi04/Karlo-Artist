@@ -1,6 +1,7 @@
 ---
 title: "I’m Not Drunk"
 year: 2011
+material: "Sound recording, mobile phone"
 audio: "/audio/im-not-drunk.mp3"
 order: 1
 images:
@@ -26,6 +27,8 @@ images:
     alt: "A visitor in a pink knitted hat standing close to the phone on the wall, listening"
     caption: "Sound recording, mobile phone. Installation view: Oksasenkatu 11, Helsinki, Finland. Photo: Hanne Granberg."
 ---
-*I’m Not Drunk* (2011) is a sound recording of an intoxicated man repeatedly stating, “I’m not drunk.” His voice, intonation, and rhythm of speech change throughout the recording. Following the recording, the artist approached Nokia with a request to provide a mobile phone for exhibiting the work.
+A recorded voice repeatedly insists that it is not drunk, while changes in tone, pacing and rhythm undermine the apparent certainty of the statement. The work was presented using a mobile phone. A separate artwork, Che & S, appeared in the same exhibition space.
 
-Presented in the same space, *Che & S* (2011) consists of an upholstered wooden armchair with four bars of soap placed beneath its legs.
+Photo: Hanne Granberg
+
+Exhibitions / presentation: Oksasenkatu 11, Helsinki, Finland, 2011.

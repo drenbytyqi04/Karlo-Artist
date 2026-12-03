@@ -23,6 +23,10 @@ images:
     alt: "Visitors inside the small barbershop, shelves of brushes and hair products along the mirror wall"
     caption: "Installation, Frizer Pantene, Kosovo."
 ---
-*The Accidents of Roses* reflects, in my opinion, a shift in the attitude of a younger generation of artists in Kosovo. While in the early 2000s artists were waiting for curators, a new generation began questioning the role of curators and their authority within the local art scene.
+The Accidents of Roses reflects, in my opinion, a shift in the attitude of a younger generation of artists in Kosovo. While in the early 2000s artists were waiting for curators, a new generation began questioning the role of curators and their authority within the local art scene.
 
-Text by Albert Heta
+Exhibitions: Frizer Pantene, Kosovo, 2008
+
+Text credit: Albert Heta
+
+Curated: Sislej Xhafa

@@ -1,7 +1,7 @@
 ---
 title: "Sleeping Pill"
 year: 2017
-material: "Sculpture/installation, worker’s clothes, bra"
+material: "Sculpture/installation. Workers’ clothes, bra"
 order: 2
 images:
   - src: "../../assets/works/sleeping-pill/01.jpg"
@@ -17,3 +17,4 @@ images:
     alt: "Close view through the glass of the boots, the bra and the dusty yellow hard hat on the work clothes"
     caption: "Part of the Tragic Pleasure series. Presented at Kuvan Kevät, MFA Degree Show, Academy of Fine Arts, University of the Arts Helsinki, Finland, 2017."
 ---
+Exhibitions / presentation: Tragic Pleasure; Kuvan Kevät, MFA Degree Show, Academy of Fine Arts, University of the Arts Helsinki, 2017.

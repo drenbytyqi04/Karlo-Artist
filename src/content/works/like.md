@@ -1,7 +1,7 @@
 ---
 title: "Like"
 year: 2017
-material: "Installation/sculpture, gold, human waste, wood, pedestal, glass"
+material: "Sculpture/installation. Gold, human waste, wood, pedestal, glass"
 order: 1
 images:
   - src: "../../assets/works/like/01.jpg"
@@ -23,3 +23,4 @@ images:
     alt: "The glass vitrine on a tall white plinth in front of a window onto the street, with a wall label"
     caption: "Part of the Tragic Pleasure series. Presented at Kuvan Kevät, MFA Degree Show, Academy of Fine Arts, University of the Arts Helsinki, Finland, 2017."
 ---
+Exhibitions / presentation: Tragic Pleasure; Kuvan Kevät, MFA Degree Show, Academy of Fine Arts, University of the Arts Helsinki, 2017.
