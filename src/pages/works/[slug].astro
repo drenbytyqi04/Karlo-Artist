@@ -13,5 +13,5 @@ const description = work.body?.replace(/\s+/g, ' ').trim().slice(0, 155);
 ---
 
 <BaseLayout title={work.data.title} description={description} current="works">
-  <EntryDetail entry={work} />
+  <EntryDetail entry={work} info />
 </BaseLayout>

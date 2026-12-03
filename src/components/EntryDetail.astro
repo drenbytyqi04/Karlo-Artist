@@ -10,9 +10,11 @@ import { ARTIST, type Entry } from '../lib/content';
 
 interface Props {
   entry: Entry;
+  /** Hide the full text behind an "Info" toggle (work pages) */
+  info?: boolean;
 }
 
-const { entry } = Astro.props;
+const { entry, info = false } = Astro.props;
 const { title, year, images } = entry.data;
 const material = 'material' in entry.data ? entry.data.material : undefined;
 const dimensions = 'dimensions' in entry.data ? entry.data.dimensions : undefined;
@@ -22,18 +24,34 @@ const grid = 'layout' in entry.data && entry.data.layout === 'grid';
 const audio = 'audio' in entry.data ? entry.data.audio : undefined;
 const video = 'video' in entry.data ? entry.data.video : undefined;
 
-// "<b>ARTIST</b>, <i>TITLE</i>, MATERIAL, YEAR, DIMENSIONS. <caption>"
-const details = [material, year, dimensions]
-  .filter((v) => v !== undefined && v !== '')
-  // Non-breaking hyphens keep words like "C-print" on one line.
-  .map((v) => String(v).replace(/-/g, '\u2011'));
+// Caption under every photo:
+//   ARTIST
+//   <i>TITLE</i>, YEAR
+//   MATERIAL
+//   DIMENSIONS
+//   <photo's own caption, only when the photos differ>
+const nb = (v: unknown) => String(v).replace(/-/g, '\u2011'); // keep "C-print" on one line
+// A caption repeated on every photo belongs to the Info text, not under each photo.
+const captions = images.map((im) => im.caption ?? '');
+const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]);
 ---
 
 <article class:list={['detail', grid && 'detail--grid']}>
   <h1 class="detail__title">{title}</h1>
-  <div class="detail__text">
-    <Content />
-  </div>
+  {
+    info ? (
+      <details class="detail__info">
+        <summary class="detail__info-toggle">Info</summary>
+        <div class="detail__text">
+          <Content />
+        </div>
+      </details>
+    ) : (
+      <div class="detail__text">
+        <Content />
+      </div>
+    )
+  }
 
   {
     video && (
@@ -92,8 +110,13 @@ const details = [material, year, dimensions]
               loading={i === 0 ? 'eager' : 'lazy'}
             />
             <figcaption class="caption">
-              <b>{artist}</b>, <i>{title}</i>
-              {details.map((d) => `, ${d}`)}.{image.caption && ` ${image.caption}`}
+              <b>{artist}</b>
+              <br />
+              <i>{title}</i>
+              {year !== undefined && `, ${year}`}
+              {material && (<><br />{nb(material)}</>)}
+              {dimensions && (<><br />{dimensions}</>)}
+              {image.caption && !sameCaption && (<><br />{image.caption}</>)}
             </figcaption>
           </figure>
         ))}

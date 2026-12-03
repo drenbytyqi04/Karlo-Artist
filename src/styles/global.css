@@ -364,6 +364,51 @@ main.container {
   margin-bottom: 24px;
 }
 
+.detail__info {
+  margin-bottom: 8px;
+}
+
+.detail__info-toggle {
+  display: inline-block;
+  font-family: var(--font-arimo);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--caption);
+  cursor: pointer;
+  list-style: none;
+  padding: 4px 0;
+  margin-bottom: 16px;
+}
+
+.detail__info-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.detail__info-toggle::after {
+  content: " +";
+}
+
+.detail__info[open] > .detail__info-toggle::after {
+  content: " \2212";
+}
+
+.detail__info-toggle:hover,
+.detail__info[open] > .detail__info-toggle {
+  color: var(--text, #000);
+}
+
+.detail__info > .detail__text {
+  margin-bottom: 40px;
+}
+
+/* With the text folded away, the photos start right under the title */
+.detail__info + .detail__photos,
+.detail__info ~ .detail__video,
+.detail__info ~ .detail__audio {
+  margin-top: 24px;
+}
+
 .detail__text {
   font-family: var(--font-carlito);
   font-size: 18px;
@@ -433,12 +478,12 @@ main.container {
   font-family: var(--font-gelasio);
   font-size: 13px;
   line-height: 1.45;
-  text-transform: uppercase;
   color: var(--caption);
 }
 
 .caption b {
   font-weight: 700;
+  text-transform: uppercase;
 }
 
 @media (max-width: 700px) {
