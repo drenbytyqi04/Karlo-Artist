@@ -120,8 +120,9 @@ const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]
                 {image.caption && !sameCaption && (<><br />{image.caption}</>)}
               </figcaption>
             ) : (
-              // Later photos: no repeated block, only a note that is this photo's own
-              image.caption && image.caption !== captions[0] && (
+              // Later photos: no repeated block; a note of their own shows once,
+              // where it first appears, not again on the photos that follow.
+              image.caption && image.caption !== captions[0] && image.caption !== captions[i - 1] && (
                 <figcaption class="caption">{image.caption}</figcaption>
               )
             )}
