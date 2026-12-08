@@ -29,7 +29,17 @@ const secondary = [
       <a class="site-name" href="/" aria-current={current === 'home' ? 'page' : undefined}>
         Fatmir Mustafa Karllo
       </a>
-      <nav class="site-nav" aria-label="Main">
+      <button
+        class="site-menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        hidden
+      >
+        <span class="site-menu-toggle__open">Menu</span>
+        <span class="site-menu-toggle__close">Close</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul class="site-nav__group">
           {primary.map((item) => (
             <li>
@@ -60,3 +70,25 @@ const secondary = [
     </div>
   </div>
 </header>
+
+<script>
+  // Phone layout: the nav folds into a "Menu" button. Without JS the
+  // button stays hidden and the full nav is shown, so nothing is lost.
+  const header = document.querySelector('.site-header');
+  const toggle = header?.querySelector<HTMLButtonElement>('.site-menu-toggle');
+  if (header && toggle) {
+    toggle.hidden = false;
+    header.classList.add('site-header--js');
+    const set = (open: boolean) => {
+      toggle.setAttribute('aria-expanded', String(open));
+      header.classList.toggle('site-header--open', open);
+    };
+    toggle.addEventListener('click', () => set(toggle.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        set(false);
+        toggle.focus();
+      }
+    });
+  }
+</script>
