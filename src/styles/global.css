@@ -349,9 +349,10 @@ main.container {
 }
 
 .home__portrait {
-  width: 47px;
+  width: 180px;
+  max-width: 50%;
   height: auto;
-  margin-bottom: 8px;
+  margin-bottom: 12px;
 }
 
 .home__cv a {
