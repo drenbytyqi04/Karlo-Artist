@@ -349,8 +349,8 @@ main.container {
 }
 
 .home__portrait {
-  width: 180px;
-  max-width: 50%;
+  width: 320px;
+  max-width: 75%;
   height: auto;
   margin-bottom: 12px;
 }
