@@ -24,7 +24,7 @@ const grid = 'layout' in entry.data && entry.data.layout === 'grid';
 const audio = 'audio' in entry.data ? entry.data.audio : undefined;
 const video = 'video' in entry.data ? entry.data.video : undefined;
 
-// Caption under every photo:
+// Caption under the FIRST photo only (later photos show only their own note):
 //   ARTIST
 //   <i>TITLE</i>, YEAR
 //   MATERIAL
@@ -109,15 +109,22 @@ const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]
               alt={image.alt ?? `${title}, photograph ${i + 1} of ${images.length}`}
               loading={i === 0 ? 'eager' : 'lazy'}
             />
-            <figcaption class="caption">
-              <b>{artist}</b>
-              <br />
-              <i>{title}</i>
-              {year !== undefined && `, ${year}`}
-              {material && (<><br />{nb(material)}</>)}
-              {dimensions && (<><br />{dimensions}</>)}
-              {image.caption && !sameCaption && (<><br />{image.caption}</>)}
-            </figcaption>
+            {i === 0 ? (
+              <figcaption class="caption">
+                <b>{artist}</b>
+                <br />
+                <i>{title}</i>
+                {year !== undefined && `, ${year}`}
+                {material && (<><br />{nb(material)}</>)}
+                {dimensions && (<><br />{dimensions}</>)}
+                {image.caption && !sameCaption && (<><br />{image.caption}</>)}
+              </figcaption>
+            ) : (
+              // Later photos: no repeated block, only a note that is this photo's own
+              image.caption && image.caption !== captions[0] && (
+                <figcaption class="caption">{image.caption}</figcaption>
+              )
+            )}
           </figure>
         ))}
       </div>
