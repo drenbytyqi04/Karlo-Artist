@@ -37,7 +37,8 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -48,7 +49,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
     <footer class="site-footer">
       <div class="container">
         <div class="site-footer__row">
-        <img class="site-footer__logo" src="/logo.svg" alt="" width="26" height="26" />
+        <img class="site-footer__logo" src="/logo.png" alt="" width="26" height="26" />
         <p>
           © Unless otherwise specified, all images and works shown here are protected by copyright and belong to
           Fatmir Mustafa Karllo. No content may be reproduced, copied, or used without express written permission.
