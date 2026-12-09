@@ -87,4 +87,10 @@ images:
     alt: "A visitor taking an apple from the refreshment table beside an On Top Residency flag"
   - src: "../../../assets/projects/otr-2024/40.jpg"
     alt: "Visitors at the refreshment table on the hilltop beside an On Top Residency flag"
+  - src: "../../../assets/projects/otr-2024/41.jpg"
+    alt: "“Volume” by Art Çibukçiu: black steel bars with yellow edges forming a barcode on the hilltop"
+  - src: "../../../assets/projects/otr-2024/42.jpg"
+    alt: "The artist and guests standing in front of “Volume”, Prishtina below"
+  - src: "../../../assets/projects/otr-2024/43.jpg"
+    alt: "Group photograph of artists and visitors in front of “Volume” on the hilltop"
 ---
