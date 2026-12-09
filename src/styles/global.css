@@ -565,6 +565,70 @@ main.container {
   }
 }
 
+/* Work pages: photos in a narrower, centred column */
+.detail--work .detail__photos,
+.detail--work .detail__info + .detail__photos {
+  max-width: 660px;
+  margin-inline: auto;
+  margin-top: 120px;
+}
+
+@media (max-width: 700px) {
+  .detail--work .detail__photos,
+  .detail--work .detail__info + .detail__photos {
+    margin-top: 48px;
+  }
+}
+
+/* ---------- Back to top ---------- */
+
+.to-top {
+  position: fixed;
+  right: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+  bottom: 40px;
+  z-index: 5;
+  display: block;
+  padding: 8px;
+  margin: -8px;
+  color: var(--inactive);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s, visibility 0.2s;
+}
+
+.to-top svg {
+  display: block;
+  width: 24px;
+  height: 56px;
+}
+
+.to-top:hover,
+.to-top:focus-visible {
+  color: var(--text);
+}
+
+.to-top--visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 700px) {
+  .to-top {
+    bottom: 24px;
+  }
+
+  .to-top svg {
+    width: 18px;
+    height: 42px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .to-top {
+    transition: none;
+  }
+}
+
 /* ---------- Series (a work shown as a grid of pieces) ---------- */
 
 .detail--grid {

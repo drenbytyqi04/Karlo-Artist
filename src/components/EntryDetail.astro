@@ -39,7 +39,7 @@ const captions = images.map((im) => im.caption ?? '');
 const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]);
 ---
 
-<article class:list={['detail', grid && 'detail--grid', intro && 'detail--intro']}>
+<article class:list={['detail', grid && 'detail--grid', intro && 'detail--intro', info && 'detail--work']}>
   <h1 class="detail__title">{title}</h1>
   {
     intro ? (

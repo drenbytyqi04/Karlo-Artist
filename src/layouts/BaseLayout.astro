@@ -57,5 +57,26 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
         </div>
       </div>
     </footer>
+    <a class="to-top" href="#" aria-label="Back to top" hidden>
+      <svg viewBox="0 0 24 56" aria-hidden="true" focusable="false">
+        <path d="M12 54V3M2 13 12 3l10 10" fill="none" stroke="currentColor" stroke-width="2" />
+      </svg>
+    </a>
+    <script>
+      // Back-to-top arrow: shows once the page has been scrolled a bit.
+      const toTop = document.querySelector<HTMLAnchorElement>('.to-top');
+      if (toTop) {
+        toTop.hidden = false;
+        const update = () => toTop.classList.toggle('to-top--visible', window.scrollY > 600);
+        update();
+        window.addEventListener('scroll', update, { passive: true });
+        toTop.addEventListener('click', (e) => {
+          e.preventDefault();
+          const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+          document.querySelector<HTMLElement>('.site-name')?.focus({ preventScroll: true });
+        });
+      }
+    </script>
   </body>
 </html>
