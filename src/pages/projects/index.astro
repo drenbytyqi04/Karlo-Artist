@@ -8,7 +8,7 @@ const projects = await getProjects();
 
 <BaseLayout title="Projects" current="projects">
   <h1 class="visually-hidden">Projects</h1>
-  <ul class="grid">
+  <ul class="grid grid--projects">
     {
       projects.map((project, i) => (
         <li>

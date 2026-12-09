@@ -3,7 +3,7 @@ title: "On Top Residency"
 year: "Since 2022"
 meta: "Since 2022 · Butoc, Prishtina"
 summary: "A contemporary art platform on a panoramic hill near the village of Butoc, overlooking Prishtina: a “gallery without walls”."
-cover: "../../assets/projects/otr-2025/01.jpg"
+cover: "../../assets/projects/on-top-residency-cover.jpg"
 order: 1
 images: []
 ---
