@@ -13,7 +13,7 @@ const projects = await getProjects();
       projects.map((project, i) => (
         <li>
           <a href={`/projects/${project.id}/`} class="card">
-            <Thumb src={project.data.images[0]?.src ?? project.data.cover} loading={i < 3 ? 'eager' : 'lazy'} />
+            <Thumb src={project.data.cover ?? project.data.images[0]?.src} loading={i < 3 ? 'eager' : 'lazy'} />
             <h2 class="card__project-title">{project.data.title}</h2>
             {project.data.meta && <p class="card__meta">{project.data.meta}</p>}
             {project.data.summary && <p class="card__summary">{project.data.summary}</p>}

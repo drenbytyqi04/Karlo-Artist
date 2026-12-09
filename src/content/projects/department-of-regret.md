@@ -4,6 +4,7 @@ year: 2025
 meta: "Participatory art project · Since 2025"
 summary: "An ongoing participatory art project that invites individuals to submit their regrets."
 layout: grid
+cover: "../../assets/projects/department-of-regret/cover.jpg"
 order: 2
 images:
   - src: "../../assets/projects/department-of-regret/01.jpg"
