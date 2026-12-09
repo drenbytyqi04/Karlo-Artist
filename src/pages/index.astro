@@ -6,7 +6,7 @@ import theMoon from '../assets/works/the-moon/03.jpg';
 import tyoton from '../assets/works/tyoton/01.jpg';
 import theView from '../assets/works/the-view/01.jpg';
 
-// Full-width photos, in this order, repeated without end while scrolling.
+// Full-width photos, in this order, moving up without end.
 // A click anywhere on them opens the main page with the bio.
 const ENTER = '/about/';
 const slides = [
@@ -27,81 +27,51 @@ const slides = [
     © Unless otherwise specified, all images and works shown here are protected by copyright and belong to Fatmir
     Mustafa Karllo. No content may be reproduced, copied, or used without express written permission.
   </p>
-  <div class="home-reel" data-reel>
-    {
-      slides.map((slide, i) => (
-        <a class="home-reel__slide" href={ENTER} aria-label={`${slide.title} — enter`}>
-          <Picture
-            src={slide.src}
-            alt=""
-            widths={[800, 1440, 2000].filter((w) => w <= slide.src.width)}
-            sizes="100vw"
-            formats={['webp']}
-            fallbackFormat="webp"
-            loading={i === 0 ? 'eager' : 'lazy'}
-            fetchpriority={i === 0 ? 'high' : undefined}
-            class="home-reel__img"
-          />
-        </a>
-      ))
-    }
+  <div class="home-reel" aria-label="Photos">
+    <div class="home-reel__track" data-reel>
+      {
+        [0, 1].map((copy) =>
+          slides.map((slide, i) => (
+            <a
+              class="home-reel__slide"
+              href={ENTER}
+              aria-label={`${slide.title} — enter`}
+              aria-hidden={copy ? 'true' : undefined}
+              tabindex={copy ? -1 : undefined}
+            >
+              <Picture
+                src={slide.src}
+                alt=""
+                widths={[800, 1440, 2000].filter((w) => w <= slide.src.width)}
+                sizes="100vw"
+                formats={['webp']}
+                fallbackFormat="webp"
+                loading="eager"
+                fetchpriority={copy === 0 && i === 0 ? 'high' : undefined}
+                class="home-reel__img"
+              />
+            </a>
+          )),
+        )
+      }
+    </div>
   </div>
-  <div class="home-reel__end" data-reel-end aria-hidden="true"></div>
 </BaseLayout>
 
 <script>
-  // Endless scroll: whenever the end comes near, append another copy of
-  // the photos. The copies are hidden from screen readers and keyboards.
-  const reel = document.querySelector<HTMLElement>('[data-reel]');
-  const end = document.querySelector<HTMLElement>('[data-reel-end]');
-  if (reel && end && 'IntersectionObserver' in window) {
-    const originals = Array.from(reel.children) as HTMLElement[];
-    const append = () => {
-      for (const slide of originals) {
-        const copy = slide.cloneNode(true) as HTMLElement;
-        copy.setAttribute('aria-hidden', 'true');
-        copy.tabIndex = -1;
-        copy.querySelectorAll('img').forEach((img) => (img.loading = 'eager'));
-        reel.append(copy);
-      }
+  // The photos move up slowly on their own, without end. The page itself
+  // does not scroll: the text stays put and only the photos move. The track
+  // holds the photos twice and slides up by one set, then starts over, so
+  // the loop has no visible seam. Speed: about 35 pixels per second.
+  const track = document.querySelector<HTMLElement>('[data-reel]');
+  if (track) {
+    const SPEED = 35;
+    const setSpeed = () => {
+      const oneSet = track.scrollHeight / 2;
+      if (oneSet > 0) track.style.animationDuration = `${oneSet / SPEED}s`;
     };
-    new IntersectionObserver(
-      (entries) => {
-        if (entries.some((e) => e.isIntersecting)) append();
-      },
-      { rootMargin: '0px 0px 150% 0px' },
-    ).observe(end);
-  }
-
-  // Slow drift: the photos move up on their own. Any scroll, touch or key
-  // by the visitor pauses the drift for a few seconds, then it resumes.
-  // It runs even with "reduce motion" on (Windows turns that on when
-  // animation effects are off), since the drift is slow and is the page.
-  if (reel) {
-    const SPEED = 35; // pixels per second
-    const PAUSE = 3000; // ms after the visitor's own input
-    let pausedUntil = 0;
-    let carry = 0;
-    let last = performance.now();
-    const pause = () => {
-      pausedUntil = performance.now() + PAUSE;
-    };
-    for (const type of ['wheel', 'touchstart', 'touchmove', 'keydown', 'mousedown']) {
-      window.addEventListener(type, pause, { passive: true });
-    }
-    const step = (now: number) => {
-      const dt = Math.min(now - last, 100);
-      last = now;
-      if (now >= pausedUntil && !document.querySelector('.site-header--open')) {
-        carry += (SPEED * dt) / 1000;
-        const px = Math.floor(carry);
-        if (px > 0) {
-          carry -= px;
-          window.scrollBy(0, px);
-        }
-      }
-      requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
+    setSpeed();
+    window.addEventListener('load', setSpeed);
+    window.addEventListener('resize', setSpeed);
   }
 </script>

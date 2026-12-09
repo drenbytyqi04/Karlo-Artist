@@ -1122,10 +1122,18 @@ main.container {
   color: var(--caption);
 }
 
-/* ---------- Homepage: full-bleed photos, endless scroll ---------- */
+/* ---------- Homepage: fixed text over photos that move up on their own ---------- */
 
-.is-home main {
-  position: relative;
+/* The homepage never scrolls: only the photos move */
+html:has(body.is-home),
+.is-home {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.is-home .to-top {
+  display: none;
 }
 
 /* Header floats over the photos in white; a soft shadow keeps it readable on light images */
@@ -1155,12 +1163,14 @@ main.container {
   color: #fff;
 }
 
+/* The name and the copyright line stay fixed; clicks pass through to the photo link under them */
 .home-name {
-  position: absolute;
+  position: fixed;
   z-index: 2;
-  top: 27.5vw;
+  top: 50%;
   left: 0;
   right: 0;
+  transform: translateY(-50%);
   margin: 0;
   font-family: var(--font-gelasio);
   font-size: 4.8vw;
@@ -1188,9 +1198,9 @@ main.container {
 }
 
 .home-copy {
-  position: absolute;
+  position: fixed;
   z-index: 2;
-  top: 64.3vw;
+  bottom: 22px;
   left: 5%;
   right: 5%;
   margin: 0;
@@ -1202,8 +1212,31 @@ main.container {
   pointer-events: none;
 }
 
+.home-reel {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  background: #000;
+}
+
+.home-reel__track {
+  animation: home-drift 120s linear infinite;
+  will-change: transform;
+}
+
+@keyframes home-drift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+
 .home-reel__slide {
   display: block;
+  cursor: pointer;
 }
 
 .home-reel__slide picture {
@@ -1214,10 +1247,6 @@ main.container {
   display: block;
   width: 100%;
   height: auto;
-}
-
-.home-reel__end {
-  height: 1px;
 }
 
 @media (max-width: 700px) {
@@ -1241,7 +1270,6 @@ main.container {
   }
 
   .home-name {
-    top: 20vw;
     font-size: 8.5vw;
   }
 
@@ -1258,12 +1286,7 @@ main.container {
   }
 
   .home-copy {
-    top: 60vw;
+    bottom: 14px;
     font-size: 7px;
   }
-}
-
-/* The name and the copyright line sit over the first photo; let clicks reach the link under them */
-.home-reel__slide {
-  cursor: pointer;
 }
