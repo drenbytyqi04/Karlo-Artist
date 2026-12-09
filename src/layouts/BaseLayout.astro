@@ -47,10 +47,13 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
     </main>
     <footer class="site-footer">
       <div class="container">
+        <div class="site-footer__row">
+        <img class="site-footer__logo" src="/logo.svg" alt="" width="26" height="26" />
         <p>
           © Unless otherwise specified, all images and works shown here are protected by copyright and belong to
           Fatmir Mustafa Karllo. No content may be reproduced, copied, or used without express written permission.
         </p>
+        </div>
       </div>
     </footer>
   </body>

@@ -10,19 +10,18 @@ import portrait from '../assets/portrait/portrait.jpg';
       <blockquote class="home__quote">
         <p>The greatest compromise an artist makes is with their own life.</p>
       </blockquote>
-      <p class="home__attribution">Fatmir Mustafa Karllo, 2009</p>
 
-      <div class="home__cv">
+      <figure class="home__figure">
         <Image
           src={portrait}
           alt="Portrait of Fatmir Mustafa Karllo. Photo: Aldin Muja"
-          width={320}
-          height={406}
+          width={360}
+          height={457}
           densities={[1, 2]}
           class="home__portrait"
         />
-        <a href="/cv.pdf" download>download cv</a>
-      </div>
+        <figcaption class="home__attribution">Fatmir Mustafa Karllo, 2009</figcaption>
+      </figure>
     </div>
 
     <div class="home__bio">
@@ -68,6 +67,7 @@ import portrait from '../assets/portrait/portrait.jpg';
         serves as a kind of border. The initiative transformed an unused public space on the outskirts of Prishtina, a
         hill in Butoc, along Kavaja Street, into an "outdoor" gallery.
       </p>
+      <p class="home__cv"><a href="/cv.pdf" download>Download CV</a></p>
     </div>
   </div>
 </BaseLayout>
