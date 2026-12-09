@@ -14,6 +14,8 @@ interface Props {
   title?: string;
   description?: string;
   current?: Section;
+  /** Full-bleed homepage: no container, no footer, header over the photos */
+  home?: boolean;
 }
 
 const SITE_NAME = 'Fatmir Mustafa Karllo';
@@ -21,6 +23,7 @@ const {
   title,
   description = 'Fatmir Mustafa Karllo — contemporary artist, Prishtina, Kosovo. Works, projects and texts.',
   current,
+  home = false,
 } = Astro.props;
 const pageTitle = title ? `${title} — ${SITE_NAME}` : SITE_NAME;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
@@ -40,12 +43,13 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   </head>
-  <body>
+  <body class:list={[home && 'is-home']}>
     <a class="skip-link" href="#main">Skip to content</a>
     <Header current={current} />
-    <main id="main" class="container">
+    <main id="main" class:list={[!home && 'container']}>
       <slot />
     </main>
+    {!home && (
     <footer class="site-footer">
       <div class="container">
         <div class="site-footer__row">
@@ -57,6 +61,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
         </div>
       </div>
     </footer>
+    )}
     <a class="to-top" href="#" aria-label="Back to top" hidden>
       <svg viewBox="0 0 24 56" aria-hidden="true" focusable="false">
         <path d="M12 54V3M2 13 12 3l10 10" fill="none" stroke="currentColor" stroke-width="2" />

@@ -1121,3 +1121,144 @@ main.container {
   line-height: 1.5;
   color: var(--caption);
 }
+
+/* ---------- Homepage: full-bleed photos, endless scroll ---------- */
+
+.is-home main {
+  position: relative;
+}
+
+/* Header floats over the photos in white; a soft shadow keeps it readable on light images */
+.is-home .site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 20;
+  padding-top: 28px;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.35);
+}
+
+.is-home .site-header__row {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.is-home .site-name,
+.is-home .site-nav {
+  font-size: 14px;
+}
+
+.is-home .site-name,
+.is-home .site-nav__group a,
+.is-home .site-nav__group--secondary a,
+.is-home .site-menu-toggle {
+  color: #fff;
+}
+
+.home-name {
+  position: absolute;
+  z-index: 2;
+  top: 27.5vw;
+  left: 0;
+  right: 0;
+  margin: 0;
+  font-family: var(--font-gelasio);
+  font-size: 4.8vw;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #fff;
+  pointer-events: none;
+  text-transform: none;
+}
+
+.home-name__line {
+  display: block;
+}
+
+.home-name__line--1 {
+  padding-left: 45vw;
+}
+
+.home-name__line--2 {
+  padding-left: 38vw;
+}
+
+.home-name__line--3 {
+  padding-left: 51.3vw;
+}
+
+.home-copy {
+  position: absolute;
+  z-index: 2;
+  top: 64.3vw;
+  left: 5%;
+  right: 5%;
+  margin: 0;
+  font-family: var(--font-gelasio);
+  font-size: clamp(7px, 0.72vw, 12px);
+  line-height: 1.3;
+  text-align: center;
+  color: #fff;
+  pointer-events: none;
+}
+
+.home-reel__slide {
+  display: block;
+}
+
+.home-reel__slide picture {
+  display: block;
+}
+
+.home-reel__img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.home-reel__end {
+  height: 1px;
+}
+
+@media (max-width: 700px) {
+  .is-home main {
+    padding: 0;
+  }
+
+  .is-home .site-header {
+    position: fixed;
+    background: transparent;
+    padding-top: 16px;
+  }
+
+  .is-home .site-header__row {
+    padding-bottom: 12px;
+  }
+
+  /* Open menu: solid panel, no blending */
+  .is-home .site-header--open {
+    background: #000;
+  }
+
+  .home-name {
+    top: 20vw;
+    font-size: 8.5vw;
+  }
+
+  .home-name__line--1 {
+    padding-left: 40vw;
+  }
+
+  .home-name__line--2 {
+    padding-left: 28vw;
+  }
+
+  .home-name__line--3 {
+    padding-left: 48vw;
+  }
+
+  .home-copy {
+    top: 60vw;
+    font-size: 7px;
+  }
+}
