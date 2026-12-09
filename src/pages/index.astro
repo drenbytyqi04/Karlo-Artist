@@ -1,20 +1,14 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { Picture } from 'astro:assets';
-import hardWorking from '../assets/works/hard-working/01.jpg';
-import theMoon from '../assets/works/the-moon/03.jpg';
-import tyoton from '../assets/works/tyoton/01.jpg';
-import theView from '../assets/works/the-view/01.jpg';
+import { getEntry } from 'astro:content';
 
-// Full-width photos, in this order, moving up without end.
-// A click anywhere on them opens the main page with the bio.
+// Photos and copyright line come from src/content/pages/home.md (editable in /admin).
+// The photos move up without end; a click anywhere on them opens the bio page.
+const page = (await getEntry('pages', 'home'))!;
 const ENTER = '/about/';
-const slides = [
-  { src: hardWorking, title: 'Hard Working' },
-  { src: theMoon, title: 'The Moon' },
-  { src: tyoton, title: 'Työtön' },
-  { src: theView, title: 'The View' },
-];
+const slides = page.data.slides ?? [];
+const copyright = page.data.copyright ?? '';
 ---
 
 <BaseLayout current="home" home>
@@ -23,10 +17,7 @@ const slides = [
     <span class="home-name__line home-name__line--2">Mustafa</span>
     <span class="home-name__line home-name__line--3">Karllo</span>
   </h1>
-  <p class="home-copy">
-    © Unless otherwise specified, all images and works shown here are protected by copyright and belong to Fatmir
-    Mustafa Karllo. No content may be reproduced, copied, or used without express written permission.
-  </p>
+  <p class="home-copy">{copyright}</p>
   <div class="home-reel" aria-label="Photos">
     <div class="home-reel__track" data-reel>
       {

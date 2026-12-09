@@ -1,0 +1,184 @@
+# Admin panel (Decap CMS) at /admin.
+# Login: /api/auth checks the username and password set in Vercel
+# (CMS_USERNAME, CMS_PASSWORD) and hands the panel a GitHub token
+# (CMS_GITHUB_TOKEN) that can only write to this repository.
+# Every "Publish" is a commit on the branch below; Vercel then rebuilds the site.
+backend:
+  name: github
+  repo: drenbytyqi04/Karlo-Artist
+  branch: claude/kind-euler-dtovc1
+  base_url: https://karlo-artist.vercel.app
+  auth_endpoint: api/auth
+  commit_messages:
+    create: "Admin: create {{collection}} “{{slug}}”"
+    update: "Admin: update {{collection}} “{{slug}}”"
+    delete: "Admin: delete {{collection}} “{{slug}}”"
+    uploadMedia: "Admin: upload “{{path}}”"
+    deleteMedia: "Admin: delete “{{path}}”"
+
+site_url: https://karlo-artist.vercel.app
+locale: en
+
+# Default place for uploaded photos (each collection below sets its own path)
+media_folder: src/assets/uploads
+public_folder: /src/assets/uploads
+
+collections:
+  - name: pages
+    label: Pages
+    files:
+      - name: home
+        label: Homepage
+        file: src/content/pages/home.md
+        media_folder: /src/assets/uploads
+        public_folder: ../../assets/uploads
+        fields:
+          - { name: title, label: Title, widget: hidden, default: Homepage }
+          - name: slides
+            label: Photos (move up on the homepage, in this order)
+            widget: list
+            fields:
+              - { name: src, label: Photo, widget: image }
+              - { name: title, label: Title of the work, widget: string, required: false }
+          - { name: copyright, label: Copyright line, widget: text }
+      - name: about
+        label: About (bio)
+        file: src/content/pages/about.md
+        media_folder: /src/assets/uploads
+        public_folder: ../../assets/uploads
+        fields:
+          - { name: title, label: Title, widget: hidden, default: About }
+          - { name: quote, label: Quote, widget: text, required: false }
+          - { name: portrait, label: Portrait, widget: image, required: false }
+          - { name: portraitAlt, label: Portrait description (for blind visitors), widget: string, required: false }
+          - { name: portraitCaption, label: Caption under the portrait, widget: string, required: false }
+          - { name: cv, label: CV (PDF file), widget: file, required: false, media_folder: /public, public_folder: / }
+          - { name: body, label: Bio, widget: markdown }
+      - name: contact
+        label: Contact
+        file: src/content/pages/contact.md
+        fields:
+          - { name: title, label: Title, widget: hidden, default: Contact }
+          - name: rows
+            label: Rows
+            widget: list
+            fields:
+              - { name: label, label: Label (e.g. Email), widget: string }
+              - { name: value, label: Value, widget: string }
+
+  - name: works
+    label: Works
+    label_singular: Work
+    folder: src/content/works
+    create: true
+    slug: "{{slug}}"
+    media_folder: /src/assets/uploads/works
+    public_folder: ../../assets/uploads/works
+    sortable_fields: [title, year]
+    summary: "{{title}} ({{year}})"
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: year, label: Year (e.g. 2023 or 2011–2023), widget: string, required: false }
+      - { name: material, label: Material, widget: string, required: false }
+      - { name: dimensions, label: Dimensions, widget: string, required: false }
+      - name: images
+        label: Photos
+        widget: list
+        required: false
+        fields:
+          - { name: src, label: Photo, widget: image }
+          - { name: caption, label: Caption, widget: string, required: false }
+          - { name: alt, label: Description (for blind visitors), widget: string, required: false }
+          - { name: title, label: Piece title (grid layout only), widget: string, required: false }
+          - { name: year, label: Piece year (grid layout only), widget: string, required: false }
+      - name: layout
+        label: Photo layout
+        widget: select
+        default: stack
+        options:
+          - { label: "One under the other", value: stack }
+          - { label: "Grid (series, 3 per row)", value: grid }
+      - { name: video, label: Video file (in /video/), widget: string, required: false }
+      - { name: audio, label: Sound file (in /audio/), widget: string, required: false }
+      - { name: order, label: Order within the same year (lower first), widget: number, value_type: int, default: 0, required: false }
+      - { name: draft, label: Hidden (draft), widget: boolean, default: false, required: false }
+      - { name: body, label: Text, widget: markdown, required: false }
+
+  - name: projects
+    label: Projects
+    label_singular: Project
+    folder: src/content/projects
+    create: true
+    slug: "{{slug}}"
+    media_folder: /src/assets/uploads/projects
+    public_folder: ../../assets/uploads/projects
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: year, label: Year, widget: string, required: false }
+      - { name: meta, label: Grey line on the projects page, widget: string, required: false }
+      - { name: summary, label: Short text on the projects page, widget: text, required: false }
+      - { name: cover, label: Cover photo, widget: image, required: false }
+      - { name: coverCaption, label: Lines under the cover photo, widget: list, required: false }
+      - name: images
+        label: Photos
+        widget: list
+        required: false
+        fields:
+          - { name: src, label: Photo, widget: image }
+          - { name: caption, label: Caption, widget: string, required: false }
+          - { name: alt, label: Description (for blind visitors), widget: string, required: false }
+          - { name: title, label: Piece title (grid layout only), widget: string, required: false }
+          - { name: year, label: Piece year (grid layout only), widget: string, required: false }
+      - name: layout
+        label: Photo layout
+        widget: select
+        default: stack
+        options:
+          - { label: "One under the other", value: stack }
+          - { label: "Grid (series, 3 per row)", value: grid }
+      - { name: video, label: Video file (in /video/), widget: string, required: false }
+      - { name: order, label: Order (lower first), widget: number, value_type: int, default: 0, required: false }
+      - { name: draft, label: Hidden (draft), widget: boolean, default: false, required: false }
+      - { name: body, label: Text, widget: markdown, required: false }
+
+  - name: otr
+    label: On Top Residency exhibitions
+    label_singular: Exhibition
+    folder: src/content/exhibitions/on-top-residency
+    create: true
+    slug: "{{slug}}"
+    media_folder: /src/assets/uploads/otr
+    public_folder: ../../../assets/uploads/otr
+    summary: "{{year}} · {{title}} — {{artist}}"
+    fields:
+      - { name: project, label: Project, widget: hidden, default: on-top-residency }
+      - { name: title, label: Title, widget: string }
+      - { name: artist, label: Artist, widget: string }
+      - { name: year, label: Year, widget: number, value_type: int }
+      - { name: place, label: Place, widget: string, required: false }
+      - { name: dates, label: Dates, widget: string, required: false }
+      - name: images
+        label: Photos
+        widget: list
+        required: false
+        fields:
+          - { name: src, label: Photo, widget: image }
+          - { name: caption, label: Caption, widget: string, required: false }
+          - { name: alt, label: Description (for blind visitors), widget: string, required: false }
+      - { name: draft, label: Hidden (draft), widget: boolean, default: false, required: false }
+      - { name: body, label: Text, widget: markdown, required: false }
+
+  - name: texts
+    label: Texts
+    label_singular: Text
+    folder: src/content/texts
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} — {{author}}, {{year}}"
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: author, label: Author, widget: string }
+      - { name: year, label: Year, widget: string }
+      - { name: order, label: Order on the Text page (lower first), widget: number, value_type: int, default: 0, required: false }
+      - { name: draft, label: Hidden (draft), widget: boolean, default: false, required: false }
+      - { name: body, label: Text, widget: markdown }

@@ -85,6 +85,30 @@ const exhibitions = defineCollection({
     }),
 });
 
+/*
+ * Fixed pages whose text is edited in the admin panel (/admin):
+ * home.md, about.md and contact.md. Every field is optional because
+ * each page uses only some of them.
+ */
+const pages = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/pages' }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      // Homepage
+      copyright: z.string().optional(),
+      slides: z.array(z.object({ src: image(), title: z.string().default('') })).optional(),
+      // About
+      quote: z.string().optional(),
+      portrait: image().optional(),
+      portraitAlt: z.string().optional(),
+      portraitCaption: z.string().optional(),
+      cv: z.string().optional(),
+      // Contact
+      rows: z.array(z.object({ label: z.string(), value: z.string() })).optional(),
+    }),
+});
+
 const texts = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/texts' }),
   schema: z.object({
@@ -97,4 +121,4 @@ const texts = defineCollection({
   }),
 });
 
-export const collections = { works, projects, exhibitions, texts };
+export const collections = { works, projects, exhibitions, texts, pages };

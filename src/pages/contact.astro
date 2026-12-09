@@ -1,25 +1,22 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getEntry } from 'astro:content';
+
+// Rows come from src/content/pages/contact.md (editable in /admin)
+const page = (await getEntry('pages', 'contact'))!;
+const rows = page.data.rows ?? [];
 ---
 
 <BaseLayout title="Contact" current="contact">
   <h1 class="visually-hidden">Contact</h1>
   <dl class="rows contact">
-    <div class="row">
-      <dt>Email</dt>
-      <dd>[EMAIL]</dd>
-    </div>
-    <div class="row">
-      <dt>Phone</dt>
-      <dd>[PHONE]</dd>
-    </div>
-    <div class="row">
-      <dt>Studio</dt>
-      <dd>Prishtina, Kosovo</dd>
-    </div>
-    <div class="row">
-      <dt>Instagram</dt>
-      <dd>[@HANDLE]</dd>
-    </div>
+    {
+      rows.map((row) => (
+        <div class="row">
+          <dt>{row.label}</dt>
+          <dd>{row.value}</dd>
+        </div>
+      ))
+    }
   </dl>
 </BaseLayout>

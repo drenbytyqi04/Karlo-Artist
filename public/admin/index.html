@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Admin · Fatmir Mustafa Karllo</title>
+  </head>
+  <body>
+    <script src="https://unpkg.com/decap-cms@3.18.0/dist/decap-cms.js"></script>
+    <script>
+      // Login is with a username and password (see api/auth.js), not a
+      // GitHub account, so the button should not mention GitHub.
+      new MutationObserver(function () {
+        document.querySelectorAll('button').forEach(function (b) {
+          if (b.textContent.trim() === 'Login with GitHub') b.textContent = 'Log in';
+        });
+      }).observe(document.body, { childList: true, subtree: true });
+    </script>
+  </body>
+</html>
