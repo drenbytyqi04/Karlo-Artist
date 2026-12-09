@@ -24,8 +24,8 @@ const grid = 'layout' in entry.data && entry.data.layout === 'grid';
 const audio = 'audio' in entry.data ? entry.data.audio : undefined;
 const video = 'video' in entry.data ? entry.data.video : undefined;
 const cover = 'cover' in entry.data ? entry.data.cover : undefined;
-// A project shown as a series with a cover: text left, cover right, series below
-const intro = grid && cover !== undefined;
+// A project page: big title, text left, cover right, then the series or programme
+const intro = cover !== undefined;
 
 // Caption under the FIRST photo only (later photos show only their own note):
 //   ARTIST
