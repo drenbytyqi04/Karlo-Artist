@@ -622,6 +622,66 @@ main.container {
   display: block;
 }
 
+/* Project with a cover and a series (Department of Regret) */
+.detail--intro .detail__title {
+  font-family: var(--font-gelasio);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-transform: none;
+  margin-bottom: 40px;
+}
+
+.detail__intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.detail--intro .detail__text {
+  font-family: var(--font-gelasio);
+  font-size: 16px;
+  line-height: 1.4;
+  text-align: left;
+  hyphens: manual;
+}
+
+.detail__cover {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.detail--intro .series {
+  margin-top: 96px;
+  column-gap: 40px;
+  row-gap: 72px;
+}
+
+.detail--intro .series__label {
+  margin-top: 28px;
+  font-family: var(--font-gelasio);
+  font-size: 13px;
+  text-transform: none;
+}
+
+.detail--intro .series__title {
+  font-weight: 400;
+}
+
+@media (max-width: 900px) {
+  .detail--intro .detail__title {
+    font-size: 30px;
+    margin-bottom: 28px;
+  }
+
+  .detail__intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+
 /* ---------- Works and Projects index (grid) ---------- */
 
 .grid {
