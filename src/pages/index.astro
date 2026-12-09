@@ -7,11 +7,13 @@ import tyoton from '../assets/works/tyoton/01.jpg';
 import theView from '../assets/works/the-view/01.jpg';
 
 // Full-width photos, in this order, repeated without end while scrolling.
+// A click anywhere on them opens the main page with the bio.
+const ENTER = '/about/';
 const slides = [
-  { src: hardWorking, href: '/works/hard-working/', title: 'Hard Working' },
-  { src: theMoon, href: '/works/the-moon/', title: 'The Moon' },
-  { src: tyoton, href: '/works/tyoton/', title: 'Työtön' },
-  { src: theView, href: '/works/the-view/', title: 'The View' },
+  { src: hardWorking, title: 'Hard Working' },
+  { src: theMoon, title: 'The Moon' },
+  { src: tyoton, title: 'Työtön' },
+  { src: theView, title: 'The View' },
 ];
 ---
 
@@ -28,7 +30,7 @@ const slides = [
   <div class="home-reel" data-reel>
     {
       slides.map((slide, i) => (
-        <a class="home-reel__slide" href={slide.href} aria-label={slide.title}>
+        <a class="home-reel__slide" href={ENTER} aria-label={`${slide.title} — enter`}>
           <Picture
             src={slide.src}
             alt=""

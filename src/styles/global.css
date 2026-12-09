@@ -1262,3 +1262,8 @@ main.container {
     font-size: 7px;
   }
 }
+
+/* The name and the copyright line sit over the first photo; let clicks reach the link under them */
+.home-reel__slide {
+  cursor: pointer;
+}
