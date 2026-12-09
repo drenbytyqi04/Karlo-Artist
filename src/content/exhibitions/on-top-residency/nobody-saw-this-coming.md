@@ -65,4 +65,10 @@ images:
     alt: "Two visitors in conversation, the road winding up the hill behind them"
   - src: "../../../assets/projects/otr-2025/29.jpg"
     alt: "Visitors sitting and standing on the hilltop beneath the palm tree"
+  - src: "../../../assets/projects/otr-2025/30.jpg"
+    alt: "Visitors sitting at the edge of the hilltop beside the palm tree, Prishtina in haze below"
+  - src: "../../../assets/projects/otr-2025/31.jpg"
+    alt: "A visitor drinking water at the exhibition opening"
+  - src: "../../../assets/projects/otr-2025/32.jpg"
+    alt: "Two visitors arm in arm on the hilltop, the palm tree trunk behind them"
 ---
