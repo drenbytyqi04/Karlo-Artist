@@ -37,4 +37,6 @@ images:
     alt: "Two visitors smiling on the hilltop, green hills behind them"
   - src: "../../../assets/projects/otr-2023/15.jpg"
     alt: "Two young visitors on the hilltop, Prishtina in the distance"
+  - src: "../../../assets/projects/otr-2023/16.jpg"
+    alt: "A visitor standing beside the “Bad Ideas” gravestone on the hilltop, Prishtina below at dusk"
 ---
