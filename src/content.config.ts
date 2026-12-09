@@ -54,6 +54,8 @@ const projects = defineCollection({
       summary: z.string().optional(),
       // Thumbnail on the projects index when the project has no photos of its own
       cover: image().optional(),
+      // Lines under the cover on the project page
+      coverCaption: z.array(z.string()).optional(),
       layout: z.enum(['stack', 'grid']).default('stack'),
       video: z.string().optional(),
       material: z.string().optional(),

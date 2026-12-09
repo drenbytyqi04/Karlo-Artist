@@ -26,6 +26,7 @@ const video = 'video' in entry.data ? entry.data.video : undefined;
 const cover = 'cover' in entry.data ? entry.data.cover : undefined;
 // A project page: big title, text left, cover right, then the series or programme
 const intro = cover !== undefined;
+const coverCaption = 'coverCaption' in entry.data ? entry.data.coverCaption : undefined;
 
 // Caption under the FIRST photo only (later photos show only their own note):
 //   ARTIST
@@ -39,24 +40,31 @@ const captions = images.map((im) => im.caption ?? '');
 const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]);
 ---
 
-<article class:list={['detail', grid && 'detail--grid', intro && 'detail--intro', info && 'detail--work']}>
+<article class:list={['detail', grid && 'detail--grid', intro && 'detail--intro', coverCaption && 'detail--wide', info && 'detail--work']}>
   <h1 class="detail__title">{title}</h1>
   {
     intro ? (
-      <div class="detail__intro">
+      <div class:list={['detail__intro', coverCaption && 'detail__intro--captioned']}>
         <div class="detail__text">
           <Content />
         </div>
-        <Picture
-          src={cover}
-          alt=""
-          widths={[480, 720, 960].filter((w) => w <= cover.width)}
-          sizes="(max-width: 900px) calc(100vw - 40px), 480px"
-          formats={['avif', 'webp']}
-          fallbackFormat="jpg"
-          loading="eager"
-          class="detail__cover"
-        />
+        <figure class="detail__cover-figure">
+          <Picture
+            src={cover}
+            alt=""
+            widths={[480, 720, 960].filter((w) => w <= cover.width)}
+            sizes="(max-width: 900px) calc(100vw - 40px), 480px"
+            formats={['avif', 'webp']}
+            fallbackFormat="jpg"
+            loading="eager"
+            class="detail__cover"
+          />
+          {coverCaption && (
+            <figcaption class="detail__cover-caption">
+              {coverCaption.map((line, i) => (<>{i > 0 && <br />}{line}</>))}
+            </figcaption>
+          )}
+        </figure>
       </div>
     ) : info ? (
       <details class="detail__info">
