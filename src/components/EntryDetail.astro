@@ -54,8 +54,8 @@ const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]
             alt=""
             widths={[480, 720, 960].filter((w) => w <= cover.width)}
             sizes="(max-width: 900px) calc(100vw - 40px), 480px"
-            formats={['avif', 'webp']}
-            fallbackFormat="jpg"
+            formats={['webp']}
+            fallbackFormat="webp"
             loading="eager"
             class="detail__cover"
           />
@@ -106,10 +106,10 @@ const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]
             <Picture
               src={image.src}
               alt={image.alt ?? image.title ?? `${title}, ${i + 1} of ${images.length}`}
-              widths={[360, 540, 720, 1080].filter((w) => w <= image.src.width).concat(image.src.width < 360 ? [image.src.width] : [])}
+              widths={[360, 720].filter((w) => w <= image.src.width).concat(image.src.width < 360 ? [image.src.width] : [])}
               sizes="(max-width: 639px) calc(100vw - 40px), (max-width: 1024px) calc((100vw - 112px) / 2), min(calc((100vw - 144px) / 3), 360px)"
-              formats={['avif', 'webp']}
-              fallbackFormat="jpg"
+              formats={['webp']}
+              fallbackFormat="webp"
               loading={i < 3 ? 'eager' : 'lazy'}
               decoding="async"
               class="series__img"

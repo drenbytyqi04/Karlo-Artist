@@ -24,7 +24,8 @@ const { src, alt, maxWidth = 820, loading = 'lazy', class: className } = Astro.p
 // the original aspect ratio exactly.
 const shown = Math.min(src.width, maxWidth);
 const shownHeight = Math.round((src.height * shown) / src.width);
-const widths = [...new Set([320, 480, 640, 820, 1024, 1280, 1640, shown, src.width])]
+// A small, a 1x and a 2x file: enough for phones and retina screens.
+const widths = [...new Set([480, shown, Math.min(shown * 2, src.width)])]
   .filter((w) => w <= src.width)
   .sort((a, b) => a - b);
 const sizes = `(max-width: 700px) min(calc(100vw - 40px), ${shown}px), min(calc(100vw - 80px), ${shown}px)`;
@@ -35,8 +36,8 @@ const sizes = `(max-width: 700px) min(calc(100vw - 40px), ${shown}px), min(calc(
   alt={alt}
   widths={widths}
   sizes={sizes}
-  formats={['avif', 'webp']}
-  fallbackFormat="jpg"
+  formats={['webp']}
+  fallbackFormat="webp"
   width={shown}
   height={shownHeight}
   loading={loading}

@@ -32,10 +32,10 @@ const slides = [
           <Picture
             src={slide.src}
             alt=""
-            widths={[640, 1024, 1440, 2000].filter((w) => w <= slide.src.width)}
+            widths={[800, 1440, 2000].filter((w) => w <= slide.src.width)}
             sizes="100vw"
-            formats={['avif', 'webp']}
-            fallbackFormat="jpg"
+            formats={['webp']}
+            fallbackFormat="webp"
             loading={i === 0 ? 'eager' : 'lazy'}
             fetchpriority={i === 0 ? 'high' : undefined}
             class="home-reel__img"

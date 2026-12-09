@@ -16,7 +16,7 @@ const { src, loading = 'lazy' } = Astro.props;
 
 // One grid column is at most ~360px wide (1220px container, 3 columns).
 const widths = src
-  ? [...new Set([360, 480, 720, 960, 1080, src.width])].filter((w) => w <= src.width).sort((a, b) => a - b)
+  ? [...new Set([360, 720, Math.min(1080, src.width)])].filter((w) => w <= src.width).sort((a, b) => a - b)
   : [];
 const sizes =
   '(max-width: 639px) calc(100vw - 40px), (max-width: 700px) calc((100vw - 72px) / 2), (max-width: 1024px) calc((100vw - 112px) / 2), min(calc((100vw - 144px) / 3), 360px)';
@@ -30,8 +30,8 @@ const sizes =
         alt=""
         widths={widths}
         sizes={sizes}
-        formats={['avif', 'webp']}
-        fallbackFormat="jpg"
+        formats={['webp']}
+        fallbackFormat="webp"
         width={Math.min(src.width, 1080)}
         height={Math.round((src.height * Math.min(src.width, 1080)) / src.width)}
         loading={loading}
