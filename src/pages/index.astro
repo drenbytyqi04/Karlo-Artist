@@ -75,8 +75,9 @@ const slides = [
 
   // Slow drift: the photos move up on their own. Any scroll, touch or key
   // by the visitor pauses the drift for a few seconds, then it resumes.
-  // Visitors who ask for reduced motion get a still page.
-  if (reel && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // It runs even with "reduce motion" on (Windows turns that on when
+  // animation effects are off), since the drift is slow and is the page.
+  if (reel) {
     const SPEED = 35; // pixels per second
     const PAUSE = 3000; // ms after the visitor's own input
     let pausedUntil = 0;
