@@ -70,4 +70,35 @@ const slides = [
       { rootMargin: '0px 0px 150% 0px' },
     ).observe(end);
   }
+
+  // Slow drift: the photos move up on their own. Any scroll, touch or key
+  // by the visitor pauses the drift for a few seconds, then it resumes.
+  // Visitors who ask for reduced motion get a still page.
+  if (reel && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const SPEED = 35; // pixels per second
+    const PAUSE = 3000; // ms after the visitor's own input
+    let pausedUntil = 0;
+    let carry = 0;
+    let last = performance.now();
+    const pause = () => {
+      pausedUntil = performance.now() + PAUSE;
+    };
+    for (const type of ['wheel', 'touchstart', 'touchmove', 'keydown', 'mousedown']) {
+      window.addEventListener(type, pause, { passive: true });
+    }
+    const step = (now: number) => {
+      const dt = Math.min(now - last, 100);
+      last = now;
+      if (now >= pausedUntil && !document.querySelector('.site-header--open')) {
+        carry += (SPEED * dt) / 1000;
+        const px = Math.floor(carry);
+        if (px > 0) {
+          carry -= px;
+          window.scrollBy(0, px);
+        }
+      }
+      requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
 </script>
