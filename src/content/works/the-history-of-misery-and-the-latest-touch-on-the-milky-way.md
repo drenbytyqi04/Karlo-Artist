@@ -1,39 +1,65 @@
 ---
-title: "The History of Misery and the Latest Touch on the Milky Way"
+title: The History of Misery and the Latest Touch on the Milky Way
 year: 2019
-material: "Site-specific intervention and documentation"
-order: 1
+material: Site‑specific intervention
 images:
-  - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/01.jpg"
-    alt: "Visitors coming down the narrow stairs into the dark basement of the former prison"
-    caption: "Installation / site-specific intervention. Autostrada Biennale, former prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and Autostrada Biennale."
-  - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/02.jpg"
-    alt: "Visitors crowded into a basement room with wooden shelves of archive folders"
-    caption: "Installation / site-specific intervention. Autostrada Biennale, former prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and Autostrada Biennale."
-  - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/03.jpg"
-    alt: "Visitors looking through a cell door into a lit space"
-    caption: "Installation / site-specific intervention. Autostrada Biennale, former prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and Autostrada Biennale."
-  - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/04.jpg"
-    alt: "A man in a narrow cell with both hands on the mirrored sphere of a Van de Graaff generator, his hair standing on end"
-    caption: "Installation / site-specific intervention. Autostrada Biennale, former prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and Autostrada Biennale."
-  - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/05.jpg"
-    alt: "A woman smiling with one hand on the mirrored sphere in the archive room"
-    caption: "Installation / site-specific intervention. Autostrada Biennale, former prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and Autostrada Biennale."
-  - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/06.jpg"
-    alt: "A finger pointing to names and dates carved into an old wooden cell door"
-    caption: "Installation / site-specific intervention. Autostrada Biennale, former prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and Autostrada Biennale."
-  - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/07.jpg"
-    alt: "Visitors lighting the cell wall with their phones to read the carved inscriptions"
-    caption: "Installation / site-specific intervention. Autostrada Biennale, former prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and Autostrada Biennale."
-  - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/08.jpg"
-    alt: "Visitors with a flashlight beside an open wooden cell door"
-    caption: "Installation / site-specific intervention. Autostrada Biennale, former prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and Autostrada Biennale."
-  - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/09.jpg"
-    alt: "A group of visitors listening in the archive corridor, the sphere in the foreground"
-    caption: "Installation / site-specific intervention. Autostrada Biennale, former prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and Autostrada Biennale."
-  - src: "../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/10.jpg"
-    alt: "Two hands resting on the mirrored sphere, the basement reflected in it"
-    caption: "Installation / site-specific intervention. Autostrada Biennale, former prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and Autostrada Biennale."
+  - src: ../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/01.jpg
+    alt: Visitors coming down the narrow stairs into the dark basement of the former
+      prison
+    caption: "Installation / site-specific intervention. Autostrada Biennale, former
+      prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and
+      Autostrada Biennale."
+  - src: ../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/02.jpg
+    alt: Visitors crowded into a basement room with wooden shelves of archive
+      folders
+    caption: "Installation / site-specific intervention. Autostrada Biennale, former
+      prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and
+      Autostrada Biennale."
+  - src: ../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/03.jpg
+    alt: Visitors looking through a cell door into a lit space
+    caption: "Installation / site-specific intervention. Autostrada Biennale, former
+      prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and
+      Autostrada Biennale."
+  - src: ../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/04.jpg
+    alt: A man in a narrow cell with both hands on the mirrored sphere of a Van de
+      Graaff generator, his hair standing on end
+    caption: "Installation / site-specific intervention. Autostrada Biennale, former
+      prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and
+      Autostrada Biennale."
+  - src: ../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/05.jpg
+    alt: A woman smiling with one hand on the mirrored sphere in the archive room
+    caption: "Installation / site-specific intervention. Autostrada Biennale, former
+      prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and
+      Autostrada Biennale."
+  - src: ../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/06.jpg
+    alt: A finger pointing to names and dates carved into an old wooden cell door
+    caption: "Installation / site-specific intervention. Autostrada Biennale, former
+      prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and
+      Autostrada Biennale."
+  - src: ../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/07.jpg
+    alt: Visitors lighting the cell wall with their phones to read the carved
+      inscriptions
+    caption: "Installation / site-specific intervention. Autostrada Biennale, former
+      prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and
+      Autostrada Biennale."
+  - src: ../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/08.jpg
+    alt: Visitors with a flashlight beside an open wooden cell door
+    caption: "Installation / site-specific intervention. Autostrada Biennale, former
+      prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and
+      Autostrada Biennale."
+  - src: ../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/09.jpg
+    alt: A group of visitors listening in the archive corridor, the sphere in the
+      foreground
+    caption: "Installation / site-specific intervention. Autostrada Biennale, former
+      prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and
+      Autostrada Biennale."
+  - src: ../../assets/works/the-history-of-misery-and-the-latest-touch-on-the-milky-way/10.jpg
+    alt: Two hands resting on the mirrored sphere, the basement reflected in it
+    caption: "Installation / site-specific intervention. Autostrada Biennale, former
+      prison, Prizren, Kosovo. Photo: Tughan Anit. Courtesy of the artist and
+      Autostrada Biennale."
+layout: stack
+order: 1
 ---
 The building in the old part of Prizren appears pleasant and peaceful from the outside, but it carries a frightening shadow: its notorious place in the history of the suffering of the city’s citizens. It was once an investigation prison under the communist regime. Today, it is a forgotten place, especially the basement, where the prisoners’ cells were located. Half a century ago, the investigation department moved to another, more modern building, and the house was turned into an archive. The former cells remained in darkness, visited only by a few people struggling with drug addiction. When I entered some of the cells, apart from the dirt and cobwebs, the walls caught my attention. There were inscriptions, drawings, and strange scribbles, an archive of horror that had not seen the light of day for a long time. I experienced them as the screams of unknown people who had spent time in those tiny cells, measuring approximately 3.5 square meters, and who, in the darkness, had carved their names, the year of their imprisonment, some indecipherable signs, and even the notes of a melody…
 
