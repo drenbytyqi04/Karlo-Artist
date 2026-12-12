@@ -63,11 +63,11 @@ images:
       green"
     caption: SWIMMING POOL, 2022
   - src: ../../assets/uploads/works/untitled-dfgfh.jpg
-    title: National Market
+    title: NATIONAL MARKET, 2022
     year: 2022
     alt: "National Market: A green monument silhouette on a red fringed carpet, on a
       green ground"
-    caption: National Market, 2022
+    caption: NATIONAL MARKET, 2022
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/05.jpg
     title: THE FALLING AXE SHADOW
     year: 2022
