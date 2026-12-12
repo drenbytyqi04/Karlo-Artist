@@ -42,9 +42,9 @@ images:
   - src: ../../assets/works/the-moon-elbasan/07.jpg
     alt: A handwritten request letter dated 30.3.82 lying on old glass soda bottles
       on a dusty floor
-    caption: "Detail, bottles, request letter (installation). Informal Mind, curated
-      by MAM Foundation, Metallurgical Complex of Elbasan, Albania, 2014. Photo:
-      Sanja Latinović."
+    caption: "Bottles, request letter (installation). Informal Mind, curated by MAM
+      Foundation, Metallurgical Complex of Elbasan, Albania, 2014. Photo: Sanja
+      Latinović."
   - src: ../../assets/works/the-moon-elbasan/09.jpg
     alt: A small white fragment of limestone on a worn brown wall
     caption: "Natural limestone, fragments from a rotating object. Informal Mind,
