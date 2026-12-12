@@ -5,9 +5,6 @@ material: "Sound recording, mobile phone"
 audio: "/audio/im-not-drunk.mp3"
 order: 1
 images:
-  - src: "../../assets/works/im-not-drunk/01.jpg"
-    alt: "Framed poster: Fatmir Mustafa: I Am Not Drunk, Oksasenkatu 11"
-    caption: "Sound recording, mobile phone. Installation view: Oksasenkatu 11, Helsinki, Finland. Photo: Hanne Granberg."
   - src: "../../assets/works/im-not-drunk/02.jpg"
     alt: "A green Nokia mobile phone mounted on a white wall, a headphone cable hanging from it"
     caption: "Sound recording, mobile phone. Installation view: Oksasenkatu 11, Helsinki, Finland. Photo: Hanne Granberg."
