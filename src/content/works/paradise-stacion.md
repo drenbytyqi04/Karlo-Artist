@@ -1,51 +1,113 @@
 ---
-title: "Paradise Stacion"
+title: Paradise Stacion
 year: 2008
-material: "Straw bales; site-specific installation"
-order: 1
+material: Straw bales; site-specific installation
 images:
-  - src: "../../assets/works/paradise-stacion/01.jpg"
-    alt: "The open black doors of Stacion, marked with a white star, revealing a narrow corridor between walls of straw bales"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/02.jpg"
-    alt: "A narrow corridor between stacked straw bales, light at the far end"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/03.jpg"
-    alt: "An open door with the Stacion star and a narrow passage between straw bales leading to an arched doorway"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/04.jpg"
-    alt: "Two visitors entering the narrow passage between straw bales"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/05.jpg"
-    alt: "Inside the gallery, a man adjusting the straw bales stacked to the ceiling"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/06.jpg"
-    alt: "People arranging straw bales filling the gallery room, seen from above"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/07.jpg"
-    alt: "The room filled with straw bales on both sides of a corridor, a tractor visible through the open door"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/08.jpg"
-    alt: "People at the entrance of the stone Stacion building, a trailer stacked with straw bales beside it"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/09.jpg"
-    alt: "A red tractor pulling a trailer stacked with straw bales around a street corner in Prishtina"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/10.jpg"
-    alt: "The tractor with its load of straw bales on a city street"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/11.jpg"
-    alt: "The tractor carrying straw bales down a residential street"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/12.jpg"
-    alt: "The tractor with straw bales coming down a village street"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/13.jpg"
-    alt: "The trailer piled with straw bales on a country road, seen from behind"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
-  - src: "../../assets/works/paradise-stacion/14.jpg"
-    alt: "A stack of straw bales covered with plastic sheeting in a grassy yard"
-    caption: "Presented as part of Stacion – Center for Contemporary Art Prishtina’s program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement 22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion – CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani."
+  - src: ../../assets/works/paradise-stacion/01.jpg
+    alt: The open black doors of Stacion, marked with a white star, revealing a
+      narrow corridor between walls of straw bales
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/02.jpg
+    alt: A narrow corridor between stacked straw bales, light at the far end
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/03.jpg
+    alt: An open door with the Stacion star and a narrow passage between straw bales
+      leading to an arched doorway
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/04.jpg
+    alt: Two visitors entering the narrow passage between straw bales
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/05.jpg
+    alt: Inside the gallery, a man adjusting the straw bales stacked to the ceiling
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/06.jpg
+    alt: People arranging straw bales filling the gallery room, seen from above
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/07.jpg
+    alt: The room filled with straw bales on both sides of a corridor, a tractor
+      visible through the open door
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/08.jpg
+    alt: People at the entrance of the stone Stacion building, a trailer stacked
+      with straw bales beside it
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/09.jpg
+    alt: A red tractor pulling a trailer stacked with straw bales around a street
+      corner in Prishtina
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/10.jpg
+    alt: The tractor with its load of straw bales on a city street
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/11.jpg
+    alt: The tractor carrying straw bales down a residential street
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/12.jpg
+    alt: The tractor with straw bales coming down a village street
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/13.jpg
+    alt: The trailer piled with straw bales on a country road, seen from behind
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+  - src: ../../assets/works/paradise-stacion/14.jpg
+    alt: A stack of straw bales covered with plastic sheeting in a grassy yard
+    caption: Presented as part of Stacion – Center for Contemporary Art Prishtina’s
+      program for “Le Monde Autour de Vous” by Abdellah Karroum (L’appartement
+      22, Rabat), in collaboration with Albert Heta and Vala Osmani (Stacion –
+      CCA Prishtina) and Anne Szefer Karlsen (HKS, Bergen). Produced for the
+      Brussels Biennial 2008. Curated by Albert Heta and Vala Osmani.
+layout: stack
+order: 1
 ---
 “All really inhabited space bears the essence of the notion of home.” — Gaston Bachelard, The Poetics of Space
 
@@ -64,5 +126,7 @@ A central idea in Bachelard’s work is that the self is ready to be discovered 
 Ultimately, the artist remains faithful to his original idea for the installation: it remains rigid and restricted in spite of its personal and intimate motivation. As everyone will find his or her own way through the work, it could be characterized in terms of Umberto Eco’s concept of an open work, in the way of “the artist’s decision to leave some constituents of the piece to the public or to chance”. This openness permits chance, uncertainty and entropy throughout its making and throughout the time of its viewing.
 
 Notes: Ramiro Camelo
+
+Photo: Karllo, Berat Bllaca
 
 Exhibitions / presentation: Stacion – Center for Contemporary Art Prishtina; programme for Le Monde Autour de Vous, produced for the Brussels Biennial 2008; programme curated by Albert Heta and Vala Osmani.
