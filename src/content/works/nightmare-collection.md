@@ -19,7 +19,7 @@ images:
     title: "Rapid Eye Movement, 2020 Sculpture/Installation, Pulverized asphalt
       sprayed onto canvas, glass panel 200 × 140 cm "
   - src: ../../assets/works/nightmare-collection/04.jpg
-    caption: Nightmare (3.3)
+    caption: Nightmare, 2022, Photo documentation. (3.3)
     alt: The artist walking across a pile of broken asphalt slabs below a green
       hillside
     title: "Nightmare, 2022, Photo documentation "
