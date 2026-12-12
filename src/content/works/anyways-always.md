@@ -15,9 +15,9 @@ images:
     alt: The marble bust seen from the left
     caption: Installation view, National Gallery of Kosovo, 2023.
   - src: ../../assets/works/anyways-always/04.jpg
-    alt: Anyways, Always, 2011/2023 C-print 35 x 23 cm each
+    alt: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
     caption: Installation view, National Gallery of Kosovo, 2023.
-    info: Anyways, Always, 2011/2023 C-print 35 x 23 cm each
+    info: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/works/anyways-always/05.jpg
     alt: "Two black-and-white photographs on the wall: a man looking around a door,
       and a man with a suitcase in a corridor"
