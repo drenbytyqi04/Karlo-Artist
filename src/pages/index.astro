@@ -53,10 +53,10 @@ const copyright = page.data.copyright ?? '';
   // The photos move up slowly on their own, without end. The page itself
   // does not scroll: the text stays put and only the photos move. The track
   // holds the photos twice and slides up by one set, then starts over, so
-  // the loop has no visible seam. Speed: about 35 pixels per second.
+  // the loop has no visible seam. Speed: about 18 pixels per second.
   const track = document.querySelector<HTMLElement>('[data-reel]');
   if (track) {
-    const SPEED = 35;
+    const SPEED = 18;
     const setSpeed = () => {
       const oneSet = track.scrollHeight / 2;
       if (oneSet > 0) track.style.animationDuration = `${oneSet / SPEED}s`;
