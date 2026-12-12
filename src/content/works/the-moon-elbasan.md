@@ -31,9 +31,8 @@ images:
   - src: ../../assets/works/the-moon-elbasan/05.jpg
     alt: Hundreds of old glass soda bottles scattered on the floor of an abandoned
       room with green and pink walls
-    caption: "Detail, bottles, request letter (installation). Informal Mind, curated
-      by MAM Foundation, Metallurgical Complex of Elbasan, Albania, 2014. Photo:
-      Sanja Latinović."
+    caption: "Bottles, Informal Mind, curated by MAM Foundation, Metallurgical
+      Complex of Elbasan, Albania, 2014. Photo: Sanja Latinović."
   - src: ../../assets/works/the-moon-elbasan/06.jpg
     alt: View through broken walls into a room where sheets of paper lie on rows of
       old bottles, a window opening onto the factory grounds
