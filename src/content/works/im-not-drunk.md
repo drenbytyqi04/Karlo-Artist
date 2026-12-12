@@ -14,7 +14,9 @@ images:
   - src: ../../assets/works/im-not-drunk/07.jpg
     alt: A visitor in a pink knitted hat standing close to the phone on the wall,
       listening
-    caption: "Sound recording, mobile phone. Installation view: Oksasenkatu 11,
+    caption: "Sound recording, mobile phone. InSstallation view: Oksasenkatu 11,
+      Helsinki, Finland. "
+    title: "Sound recording, mobile phone. InSstallation view: Oksasenkatu 11,
       Helsinki, Finland. "
   - src: ../../assets/works/im-not-drunk/03.jpg
     alt: An upholstered wooden armchair with carved legs on a black and white tiled
