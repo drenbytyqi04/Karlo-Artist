@@ -6,6 +6,10 @@
     <meta name="robots" content="noindex" />
     <!-- Absolute path, so /admin and /admin/ both find the config -->
     <link href="/admin/config.yml" type="text/yaml" rel="cms-config-url" />
+    <style>
+      /* Decap draws the login button grey, which reads as disabled */
+      button[class*="LoginButton"] { background: #000 !important; color: #fff !important; cursor: pointer !important; opacity: 1 !important; }
+    </style>
     <title>Admin · Fatmir Mustafa Karllo</title>
   </head>
   <body>
