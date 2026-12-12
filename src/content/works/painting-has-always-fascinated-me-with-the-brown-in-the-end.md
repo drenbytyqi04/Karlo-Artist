@@ -9,7 +9,9 @@ images:
     title: A FLOCK LOST
     year: " 2025"
   - src: ../../assets/uploads/works/bank-of-everything-account-of-nothing.jpg
-    caption: BANK OF EVERYTHING, ACCOUNT OF NOTHING, 2025
+    caption: BANK OF EVERYTHINGCOUN, ACT OF NOTHING, 2025
+    title: BANK OF EVERYTHINGCOUN, ACT OF NOTHING
+    year: " 2025"
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/01.jpg
     title: Candle Pretenders
     year: 2022
