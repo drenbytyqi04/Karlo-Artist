@@ -17,35 +17,43 @@ images:
   - src: ../../assets/works/anyways-always/04.jpg
     alt: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
     caption: Installation view, National Gallery of Kosovo, 2023.
-    info: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
+    info: "\n"
+    title: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/works/anyways-always/05.jpg
     alt: "Two black-and-white photographs on the wall: a man looking around a door,
       and a man with a suitcase in a corridor"
     caption: Installation view, National Gallery of Kosovo, 2023.
+    title: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/works/anyways-always/06.jpg
     alt: Three black-and-white photographs on the wall showing the man in the
       costume cleaning a bathroom with a mop
     caption: Installation view, National Gallery of Kosovo, 2023.
+    title: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/works/anyways-always/07.jpg
     alt: Five black-and-white photographs on the wall of the man in the costume in a
       small room and bathroom
     caption: Installation view, National Gallery of Kosovo, 2023.
+    title: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/works/anyways-always/08.jpg
     alt: "Installation view: a row of nine black-and-white photographs on a gallery
       wall"
     caption: Installation view, National Gallery of Kosovo, 2023.
+    title: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/works/anyways-always/09.jpg
     alt: "Three black-and-white photographs on the wall: at the microwave, giving a
       thumbs up, holding a mop"
     caption: Installation view, National Gallery of Kosovo, 2023.
+    title: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/works/anyways-always/10.jpg
     alt: "Black-and-white photograph on the wall: the man in the costume looking out
       of a window at a snowy forest"
     caption: Installation view, National Gallery of Kosovo, 2023.
+    title: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/works/anyways-always/11.jpg
     alt: "Black-and-white photograph on the wall: the man in the costume giving a
       thumbs up"
     caption: Installation view, National Gallery of Kosovo, 2023.
+    info: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/works/anyways-always/01.jpg
     alt: Five people sitting together on a bench in a shared kitchen, one wearing a
       white Elvis costume
