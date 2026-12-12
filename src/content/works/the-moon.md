@@ -1,7 +1,7 @@
 ---
 title: The Moon
 year: 2014/2023
-material: Soda bottles, light boxes, workers’ requests; sweat tissues
+material: The Moon, 2023 Three light boxes containing soda bottles 116 × 86 × 15 cm each
 images:
   - src: ../../assets/works/the-moon/02.jpg
     alt: One light box with four shelves of soda bottles in clear, green and amber
