@@ -16,8 +16,7 @@ images:
     caption: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
     title: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
   - src: ../../assets/works/the-moon/01.jpg
-    alt: Three light boxes on a gallery wall, each filled with rows of old glass
-      soda bottles
+    alt: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
     caption: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
     title: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
   - src: ../../assets/works/the-moon/12.jpg
