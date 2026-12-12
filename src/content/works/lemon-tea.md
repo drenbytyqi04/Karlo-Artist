@@ -6,8 +6,8 @@ images:
   - src: ../../assets/works/lemon-tea/01.jpg
     alt: "The protest in Prishtina, 10 February 2007: riot police with shields
       facing demonstrators in tear gas"
-    caption: Performance documentation, Prishtina, Kosovo. © Dren Maliqi. All rights
-      reserved.
+    caption: Performance documentation, Prishtina, Kosovo. Photo (1) © Dren Maliqi.
+      All rights reserved.
   - src: ../../assets/works/lemon-tea/02.jpg
     alt: A table in the street with gas burners, a teapot, lemons and cups, people
       under umbrellas waiting for tea
