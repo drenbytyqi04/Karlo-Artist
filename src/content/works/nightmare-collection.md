@@ -16,7 +16,7 @@ images:
     caption: Rapid Eye Movement (3.1)
     alt: "Rapid Eye Movement, 2020 Sculpture/Installation Pulverized asphalt sprayed
       onto canvas, glass panel 200 × 140 cm "
-    title: "Rapid Eye Movement, 2020 Sculpture/Installation Pulverized asphalt
+    title: "Rapid Eye Movement, 2020 Sculpture/Installation, Pulverized asphalt
       sprayed onto canvas, glass panel 200 × 140 cm "
   - src: ../../assets/works/nightmare-collection/04.jpg
     caption: Nightmare (3.3)
