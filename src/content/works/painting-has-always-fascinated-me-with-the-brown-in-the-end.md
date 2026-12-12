@@ -63,6 +63,9 @@ images:
   - src: ../../assets/uploads/works/hfghfghfg.jpg
     title: THE TORN NERVES OF MLADEN STILINOVIC
     year: "2025"
+  - src: ../../assets/uploads/works/ghfh.jpg
+    title: EVEN WHEN THE MOON FADES, THE LIGHT REFUSES TO DISAPPEAR
+    year: "2025"
 layout: grid
 ---
 Ongoing series of paintings made with red and green, reflecting on aging and the passage of time; 30 × 20 cm each.
