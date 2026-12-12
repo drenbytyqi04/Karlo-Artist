@@ -11,7 +11,7 @@ images:
   - src: ../../assets/uploads/works/vcbhchfh.jpg
     title: FIELD OF RECONCILIATION
     year: "2025"
-    caption: FIELD OF RECONCILIATION
+    caption: FIELD OF RECONCILIATION, 2025
     alt: "2025"
   - src: ../../assets/uploads/works/jggdhjg.jpg
     title: PRE-BREAKFAST STEPS
