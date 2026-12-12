@@ -10,7 +10,7 @@ images:
     alt: A broken slab of asphalt on the gallery floor with a small wooden drawer
       pulled out from between its layers, holding a childhood photograph
   - src: ../../assets/works/nightmare-collection/02.jpg
-    caption: Detail, Self-Portrait (3.2)
+    caption: Detail, Self-Portrait. (3.2)
     alt: The artist's childhood photograph lying in the open wooden drawer
   - src: ../../assets/works/nightmare-collection/03.jpg
     caption: Rapid Eye Movement, 2020 Sculpture/Installation, Pulverized asphalt
