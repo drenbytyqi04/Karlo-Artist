@@ -1,8 +1,8 @@
 ---
 title: The History of Misery (Part 2)
 year: 2023
-material: Photography, curtain, black boxes, phosphorescent text
-dimensions: 90 x 70 cm each
+material: Photography, curtain, black boxes, phosphorescent text — 90 x 70 cm each
+dimensions: ""
 images:
   - src: ../../assets/works/the-history-of-misery-part-2/01.jpg
     alt: A backlit photograph on a black wall of the artist copying inscriptions
