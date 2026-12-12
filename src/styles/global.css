@@ -662,10 +662,20 @@ main.container {
   }
 }
 
-/* Each painting keeps its own proportions: full cell width, natural height. */
+/* Every painting in a series fills the same 2:3 frame, so all are one size
+   and the titles line up. The paintings are between 0.65 and 0.72 wide to
+   high, so at most a thin strip at the edges is trimmed. */
 .series__img {
+  display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+/* Department of Regret keeps its own (uniform) proportions */
+.detail--intro .series__img {
+  aspect-ratio: auto;
 }
 
 .series__label {
