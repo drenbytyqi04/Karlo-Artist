@@ -15,8 +15,7 @@ images:
       Metallurgical Complex of Elbasan, Albania.
   - src: ../../assets/works/the-moon-elbasan/03.jpg
     alt: A worker wiping his face with a white handkerchief beside the steelworks
-    caption: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
-      Photo: Sanja Latinović."
+    caption: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania. "
   - src: ../../assets/works/the-moon-elbasan/10.jpg
     alt: A worker in a red shirt and a white hat wiping his face with a white
       handkerchief
