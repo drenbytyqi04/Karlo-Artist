@@ -2,7 +2,7 @@
 title: It’s Difficult, You Better Stop It
 year: 2023
 material: Sculpture/installation. Neon wall installation — 31 × 300 × 15 cm
-dimensions: 31 × 300 × 15 cm
+dimensions: ""
 images:
   - src: ../../assets/works/its-difficult-you-better-stop-it/01.jpg
     alt: White neon letters “IT’S DIFFICULT” with smaller red neon letters “YOU
