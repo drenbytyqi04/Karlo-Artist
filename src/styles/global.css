@@ -580,6 +580,18 @@ main.container {
   }
 }
 
+/* A second part of a work, below the first on the same page */
+.detail--part {
+  margin-top: 160px;
+  scroll-margin-top: 120px;
+}
+
+@media (max-width: 700px) {
+  .detail--part {
+    margin-top: 96px;
+  }
+}
+
 /* ---------- Back to top ---------- */
 
 .to-top {

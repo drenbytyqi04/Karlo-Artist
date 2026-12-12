@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Thumb from '../../components/Thumb.astro';
 import { getWorks } from '../../lib/content';
 
-const works = await getWorks();
+const works = (await getWorks()).filter((w) => !w.data.partOf);
 ---
 
 <BaseLayout title="Works" current="works">

@@ -16,7 +16,7 @@ export const GET: APIRoute = async () => {
       type: 'Work',
       title: w.data.title,
       year: w.data.year ?? '',
-      url: `/works/${w.id}/`,
+      url: w.data.partOf ? `/works/${w.data.partOf}/#${w.id}` : `/works/${w.id}/`,
       text: plain(
         [w.body, w.data.material, w.data.dimensions, ...w.data.images.map((i) => i.caption)].filter(Boolean).join(' '),
       ),

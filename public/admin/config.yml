@@ -102,6 +102,7 @@ collections:
       - { name: audio, label: Sound file (in /audio/), widget: string, required: false }
       - { name: audioAfter, label: Show the sound player after this many photos (0 = above the photos), widget: number, value_type: int, default: 0, required: false }
       - { name: order, label: Order within the same year (lower first), widget: number, value_type: int, default: 0, required: false }
+      - { name: partOf, label: "Show below another work (its file name, e.g. the-history-of-misery-part-1)", widget: string, required: false }
       - { name: pinned, label: Show first on the Works page, widget: boolean, default: false, required: false }
       - { name: draft, label: Hidden (draft), widget: boolean, default: false, required: false }
       - { name: body, label: Text, widget: markdown, required: false }

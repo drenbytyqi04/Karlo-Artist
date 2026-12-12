@@ -42,6 +42,8 @@ const works = defineCollection({
       order: z.number().default(0),
       // Shown before all other works on the Works page, whatever its year
       pinned: z.boolean().default(false),
+      // Shown below another work, on that work's page (its file name, e.g. "the-history-of-misery-part-1")
+      partOf: z.string().optional(),
       draft: z.boolean().default(false),
     }),
 });

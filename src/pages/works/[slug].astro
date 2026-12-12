@@ -5,13 +5,37 @@ import { getWorks } from '../../lib/content';
 
 export async function getStaticPaths() {
   const works = await getWorks();
-  return works.map((work) => ({ params: { slug: work.id }, props: { work } }));
+  return works.map((work) => ({
+    params: { slug: work.id },
+    // Parts shown below this work (e.g. Part 2 under Part 1)
+    props: { work, parts: works.filter((w) => w.data.partOf === work.id) },
+  }));
 }
 
-const { work } = Astro.props;
+const { work, parts } = Astro.props;
 const description = work.body?.replace(/\s+/g, ' ').trim().slice(0, 155);
+// A part has no page of its own: its old address leads to the main work
+const home = work.data.partOf ? `/works/${work.data.partOf}/#${work.id}` : undefined;
 ---
 
-<BaseLayout title={work.data.title} description={description} current="works">
-  <EntryDetail entry={work} info />
-</BaseLayout>
+{
+  home ? (
+    <html lang="en">
+      <head>
+        <meta charset="utf-8" />
+        <title>{work.data.title}</title>
+        <meta http-equiv="refresh" content={`0; url=${home}`} />
+        <link rel="canonical" href={home} />
+        <meta name="robots" content="noindex" />
+      </head>
+      <body>
+        <a href={home}>{work.data.title}</a>
+      </body>
+    </html>
+  ) : (
+    <BaseLayout title={work.data.title} description={description} current="works">
+      <EntryDetail entry={work} info />
+      {parts.map((p) => <EntryDetail entry={p} info part />)}
+    </BaseLayout>
+  )
+}

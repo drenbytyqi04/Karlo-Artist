@@ -3,6 +3,7 @@ title: "The History of Misery (Part 2)"
 year: 2023
 material: "Photography, curtain, black boxes, phosphorescent text"
 order: 2.5
+partOf: "the-history-of-misery-part-1"
 images:
   - src: "../../assets/works/the-history-of-misery-part-2/01.jpg"
     alt: "A backlit photograph on a black wall of the artist copying inscriptions from the wall of a narrow cell"

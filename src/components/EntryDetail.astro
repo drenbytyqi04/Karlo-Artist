@@ -12,9 +12,11 @@ interface Props {
   entry: Entry;
   /** Hide the full text behind an "Info" toggle (work pages) */
   info?: boolean;
+  /** A second part shown below the main work on the same page */
+  part?: boolean;
 }
 
-const { entry, info = false } = Astro.props;
+const { entry, info = false, part = false } = Astro.props;
 const { title, year, images } = entry.data;
 const material = 'material' in entry.data ? entry.data.material : undefined;
 const dimensions = 'dimensions' in entry.data ? entry.data.dimensions : undefined;
@@ -43,8 +45,8 @@ const captions = images.map((im) => im.caption ?? '');
 const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]);
 ---
 
-<article class:list={['detail', grid && 'detail--grid', intro && 'detail--intro', coverCaption && 'detail--wide', info && 'detail--work']}>
-  <h1 class="detail__title">{title}</h1>
+<article id={part ? entry.id : undefined} class:list={['detail', part && 'detail--part', grid && 'detail--grid', intro && 'detail--intro', coverCaption && 'detail--wide', info && 'detail--work']}>
+  {part ? <h2 class="detail__title">{title}</h2> : <h1 class="detail__title">{title}</h1>}
   {
     intro ? (
       <div class:list={['detail__intro', coverCaption && 'detail__intro--captioned']}>
