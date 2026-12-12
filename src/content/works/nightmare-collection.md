@@ -14,7 +14,8 @@ images:
     alt: The artist's childhood photograph lying in the open wooden drawer
   - src: ../../assets/works/nightmare-collection/03.jpg
     caption: Rapid Eye Movement (3.1)
-    alt: ""
+    alt: "Rapid Eye Movement, 2020 Sculpture/Installation, Pulverized asphalt
+      sprayed onto canvas, glass panel 200 × 140 cm "
     title: "Rapid Eye Movement, 2020 Sculpture/Installation, Pulverized asphalt
       sprayed onto canvas, glass panel 200 × 140 cm "
   - src: ../../assets/works/nightmare-collection/04.jpg
