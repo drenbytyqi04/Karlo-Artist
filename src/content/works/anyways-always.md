@@ -1,7 +1,7 @@
 ---
 title: Anyways, Always
 year: 2011/2023
-material: " Marble - 70 x 45 cm"
+material: " Marble — 70 x 45 cm"
 dimensions: ""
 images:
   - src: ../../assets/works/anyways-always/12.jpg
