@@ -22,6 +22,7 @@ images:
     caption: Nightmare (3.3)
     alt: The artist walking across a pile of broken asphalt slabs below a green
       hillside
+    title: "Nightmare, 2022, Photo documentation "
 layout: stack
 order: 1
 ---
