@@ -28,4 +28,4 @@ The carpet is made up of uniform pieces of various worker’s protective clothin
 
 Text credit: Thomas Oberender
 
-Exhibitions / presentation: Collection of the Ministry of Culture, Youth and Sport (MKRS), Kosovo.
+Collection of the Ministry of Culture, Youth and Sport (MKRS), Kosovo.
