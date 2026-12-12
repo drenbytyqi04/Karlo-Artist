@@ -2,7 +2,7 @@
 title: About
 quote: The greatest compromise an artist makes is with their own life.
 portrait: ../../assets/portrait/portrait.jpg
-portraitAlt: "Portrait of Fatmir Mustafa Karllo. Photo: Muja Aldin "
+portraitAlt: "Portrait of Fatmir Mustafa Karllo. Photo: Aldin Muja"
 portraitCaption: "Photo: Muja Aldin "
 cv: /cv.pdf
 ---
