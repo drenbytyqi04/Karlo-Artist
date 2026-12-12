@@ -38,6 +38,7 @@ images:
       workers’ sweat; 130 × 130 × 47 cm (base), 180 cm (overall height).
   - src: ../../assets/works/the-moon/11.jpg
     alt: Close view of a suspended handkerchief marked with faint grey fingerprints
+    caption: "The Moon, 2014/2023 — Detail view: Workers’ sweat tissues"
 layout: stack
 order: 1
 ---
