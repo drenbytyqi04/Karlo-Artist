@@ -1,6 +1,6 @@
 ---
 title: Mikset Puhu Suomea?
-year: "2026"
+year: 2011/2026
 material: Single-channel video; five-second loop
 images:
   - src: ../../assets/works/mikset-puhu-suomea/02.jpg
