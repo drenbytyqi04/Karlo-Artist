@@ -1,12 +1,12 @@
 ---
-title: "Nightmare "
+title: Self-Portrait
 year: 2019–2022
 material: "Sculpture/installation Asphalt, drawer, cement base, personal
   photograph Asphalt: 130 × 95 × 18 cm, Drawer: 30 × 17 × 5 cm Photograph: 11.5
   × 9 cm "
 images:
   - src: ../../assets/works/nightmare-collection/01.jpg
-    caption: Self-Portrait (3.2)
+    caption: (3.2)
     alt: A broken slab of asphalt on the gallery floor with a small wooden drawer
       pulled out from between its layers, holding a childhood photograph
   - src: ../../assets/works/nightmare-collection/02.jpg
@@ -14,8 +14,8 @@ images:
     alt: The artist's childhood photograph lying in the open wooden drawer
   - src: ../../assets/works/nightmare-collection/03.jpg
     caption: Rapid Eye Movement (3.1)
-    alt: A large canvas covered in grey asphalt dust in a raw wooden frame, standing
-      on metal supports
+    alt: "Rapid Eye Movement, 2020 Sculpture/installation Pulverized asphalt sprayed
+      onto canvas, glass panel 200 × 140 cm "
   - src: ../../assets/works/nightmare-collection/04.jpg
     caption: Nightmare (3.3)
     alt: The artist walking across a pile of broken asphalt slabs below a green
