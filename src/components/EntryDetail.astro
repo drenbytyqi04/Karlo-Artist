@@ -29,7 +29,7 @@ const audio = 'audio' in entry.data ? entry.data.audio : undefined;
 const audioAfter = 'audioAfter' in entry.data ? entry.data.audioAfter : 0;
 const audioInPhotos = Boolean(audio) && !grid && audioAfter > 0 && audioAfter <= images.length;
 // Embedded videos placed after the N-th photo (0 = above the photos)
-const embeds = ('videos' in entry.data ? entry.data.videos : []).map((v) => {
+const embeds = ('videos' in entry.data ? entry.data.videos : []).filter((v) => v.url.trim()).map((v) => {
   const vimeo = v.url.match(/vimeo\.com\/(?:video\/)?(\d+)/);
   const yt = v.url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})/);
   const src = vimeo

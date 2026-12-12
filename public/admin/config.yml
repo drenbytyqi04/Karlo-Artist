@@ -101,8 +101,10 @@ collections:
           - { label: "Grid (series, 3 per row)", value: grid }
       - name: videos
         label: Videos between the photos (Vimeo or YouTube links)
+        label_singular: video
         widget: list
         required: false
+        default: []
         fields:
           - { name: url, label: Link, widget: string }
           - { name: after, label: Show after this many photos (0 = above the photos), widget: number, value_type: int, default: 0 }
