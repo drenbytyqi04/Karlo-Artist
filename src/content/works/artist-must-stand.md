@@ -26,6 +26,6 @@ The sculpture ‘The Artist Must Stand’ in the square in front of the National
 
 Text credit: Thomas Oberender
 
-Photo: Atdhe Mulla
+Photo: Atdhe Mulla, Enver Bylykbashi
 
 Exhibitions / presentation: Strange Seed, National Gallery of Kosova, Prishtina, 2023.
