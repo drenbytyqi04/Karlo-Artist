@@ -12,7 +12,7 @@ images:
   - src: ../../assets/works/the-moon/04.jpg
     alt: Five bottles seen up close, one embossed with the words FQ KAVAJE
   - src: ../../assets/works/the-moon/06.jpg
-    alt: The rows of backlit bottles seen at an angle
+    alt: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
     caption: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
     title: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
   - src: ../../assets/works/the-moon/01.jpg
