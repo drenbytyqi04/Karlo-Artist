@@ -34,34 +34,34 @@ images:
     title: BANK OF EVERYTHINGCOUN, ACT OF NOTHING
     year: " 2025"
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/06.jpg
-    title: The Mirror of Monthly Faces
-    year: 2022
+    title: THE MIRROR OF MONTHLY FACES, 2022
+    year: ""
     alt: "The Mirror of Monthly Faces: A textured red rectangle framed by a thin
       green border"
     caption: The Mirror of Monthly Faces, 2022
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/01.jpg
-    title: Candle Pretenders
-    year: 2022
+    title: CANDLE PRETENDERS, 2022
+    year: ""
     alt: "Candle Pretenders: A green candle with two round shapes at its base on a
       red ground"
-    caption: Candle Pretenders, 2022
+    caption: CANDLE PRETENDERS, 2022
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/02.jpg
     title: House
     year: "2022"
     alt: "House: A green house shape with a red window and door on a red ground"
-    caption: House, 2022
+    caption: HOUSE, 2022
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/03.jpg
     title: Not Far From Home
     year: 2022
     alt: "Not Far From Home: A red pentagon on a small base, with a small red square
       above it, on a green ground"
-    caption: Not Far From Home, 2022
+    caption: NOT FAR FROM HOME, 2022
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/04.jpg
     title: Swimming Pool
     year: 2022
     alt: "Swimming Pool: Two crowns made of green dots on a red rectangle framed in
       green"
-    caption: Swimming Pool, 2022
+    caption: SWIMMING POOL, 2022
   - src: ../../assets/uploads/works/untitled-dfgfh.jpg
     title: National Market
     year: 2022
@@ -73,13 +73,13 @@ images:
     year: 2022
     alt: "The Falling Axe Shadow: A red field with a slanted green band along the
       bottom"
-    caption: The Falling Axe Shadow, 2022
+    caption: THE FALLING AXE SHADOW, 2022
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/07.jpg
     title: Watch
     year: 2022
     alt: "Watch: Red flames arranged like the hours of a clock face, with two red
       hands, on a green ground"
-    caption: Watch, 2022
+    caption: WATCH, 2022
 layout: stack
 ---
 Ongoing series of paintings made with red and green, reflecting on aging and the passage of time; 30 × 20 cm each.
