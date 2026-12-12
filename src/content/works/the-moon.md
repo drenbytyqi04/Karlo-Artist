@@ -34,8 +34,8 @@ images:
       handkerchief
   - src: ../../assets/works/the-moon/10.jpg
     alt: A glass vitrine on a white plinth with white handkerchiefs suspended inside
-    caption: "The Moon, 2014/2023 Glass, wood, tissues with workers' sweats: 130 ×
-      130 × 47 cm (base); 180 cm (total height) "
+    caption: The Moon, 2014/2023 Glass, wood, tissues containing workers’ sweat 130
+      × 130 × 47 cm (base); 180 cm (overall height
   - src: ../../assets/works/the-moon/11.jpg
     alt: Close view of a suspended handkerchief marked with faint grey fingerprints
 layout: stack
