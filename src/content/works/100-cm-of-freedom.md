@@ -1,7 +1,7 @@
 ---
 title: 100 cm of Freedom
 year: "2026 "
-material: 100 cm of Freedom, 2026 — Bronze cast hand (life-size), soil, grass, Ø 100 cm
+material: " Bronze cast hand (life-size), soil, grass, Ø 100 cm"
 dimensions: ""
 images:
   - src: ../../assets/works/100-cm-of-freedom/05.jpg
