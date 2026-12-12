@@ -31,7 +31,7 @@ images:
     alt: Low view of the chair legs on pink bars of soap on the tiled floor
     caption: "Che & S, 2011. Wooden armchair, upholstery, four bars of soap.
       Installation view: Oksasenkatu 11, Helsinki, Finland."
-layout: stack
+layout: grid
 audio: /audio/im-not-drunk.mp3
 audioAfter: 3
 order: 1
