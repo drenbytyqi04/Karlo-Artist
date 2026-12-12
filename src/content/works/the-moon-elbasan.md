@@ -26,19 +26,17 @@ images:
   - src: ../../assets/works/the-moon-elbasan/04.jpg
     alt: A tall glass vitrine in a room with yellow walls, white handkerchiefs
       suspended inside
-    caption: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
-      Photo: Sanja Latinović."
+    caption: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania. "
   - src: ../../assets/works/the-moon-elbasan/05.jpg
     alt: Hundreds of old glass soda bottles scattered on the floor of an abandoned
       room with green and pink walls
     caption: "Bottles, Informal Mind, curated by MAM Foundation, Metallurgical
-      Complex of Elbasan, Albania, 2014. Photo: Sanja Latinović."
+      Complex of Elbasan, Albania, 2014. "
   - src: ../../assets/works/the-moon-elbasan/06.jpg
     alt: View through broken walls into a room where sheets of paper lie on rows of
       old bottles, a window opening onto the factory grounds
-    caption: "Detail, bottles, request letter (installation). Informal Mind, curated
-      by MAM Foundation, Metallurgical Complex of Elbasan, Albania, 2014. Photo:
-      Sanja Latinović."
+    caption: "Bottles, request letter (installation). Informal Mind, curated by MAM
+      Foundation, Metallurgical Complex of Elbasan, Albania, 2014. "
   - src: ../../assets/works/the-moon-elbasan/07.jpg
     alt: A handwritten request letter dated 30.3.82 lying on old glass soda bottles
       on a dusty floor
