@@ -101,6 +101,7 @@ collections:
       - { name: video, label: Video file (in /video/), widget: string, required: false }
       - { name: audio, label: Sound file (in /audio/), widget: string, required: false }
       - { name: order, label: Order within the same year (lower first), widget: number, value_type: int, default: 0, required: false }
+      - { name: pinned, label: Show first on the Works page, widget: boolean, default: false, required: false }
       - { name: draft, label: Hidden (draft), widget: boolean, default: false, required: false }
       - { name: body, label: Text, widget: markdown, required: false }
 

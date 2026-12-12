@@ -38,6 +38,8 @@ const works = defineCollection({
       video: z.string().optional(),
       // Position among works of the same year (lower comes first)
       order: z.number().default(0),
+      // Shown before all other works on the Works page, whatever its year
+      pinned: z.boolean().default(false),
       draft: z.boolean().default(false),
     }),
 });

@@ -13,6 +13,7 @@ export async function getWorks() {
   const works = await getCollection('works', ({ data }) => !data.draft);
   return works.sort(
     (a, b) =>
+      Number(b.data.pinned) - Number(a.data.pinned) ||
       yearValue(b.data.year) - yearValue(a.data.year) ||
       a.data.order - b.data.order ||
       a.data.title.localeCompare(b.data.title),
