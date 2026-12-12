@@ -43,7 +43,7 @@ images:
     alt: "National Market: A green monument silhouette on a red fringed carpet, on a
       green ground"
   - src: ../../assets/uploads/works/a-flock-lost.-2025.jpg
-    caption: A Flock Lost, 2025
+    caption: A FLOCK LOST, 2025
 layout: grid
 ---
 Ongoing since 2022, this series of paintings made with red and green reflects on aging and the passage of time.
