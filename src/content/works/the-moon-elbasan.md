@@ -19,6 +19,7 @@ images:
   - src: ../../assets/works/the-moon-elbasan/10.jpg
     alt: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania. "
     caption: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania. "
+    title: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania. "
   - src: ../../assets/works/the-moon-elbasan/11.jpg
     alt: Two women workers by a road, one holding a white handkerchief to her face
     caption: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania. "
