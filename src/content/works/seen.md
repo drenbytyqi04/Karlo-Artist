@@ -1,8 +1,7 @@
 ---
 title: Seen
 year: 2023
-material: Sculpture/Installation. Workers’ protective clothing, carpet frame —
-  300 x 200 cm
+material: Workers’ protective clothing, carpet frame — 300 x 200 cm
 images:
   - src: ../../assets/works/seen/02.jpg
     alt: Close view of the carpet edge with its fringe
