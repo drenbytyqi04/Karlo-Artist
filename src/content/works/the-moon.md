@@ -19,6 +19,7 @@ images:
   - src: ../../assets/works/the-moon/12.jpg
     alt: Handwritten request by the worker Filip Laçi to the Elbasan steelworks,
       dated 15.8.1982
+    caption: The Moon, 2014/2023 — Workers’ request letters
   - src: ../../assets/works/the-moon/13.jpg
     alt: Handwritten request by the worker Sadete Çaushi to the coke-chemical plant,
       dated 25.III.1982
