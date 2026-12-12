@@ -47,9 +47,9 @@ images:
       Latinović."
   - src: ../../assets/works/the-moon-elbasan/09.jpg
     alt: A small white fragment of limestone on a worn brown wall
-    caption: "Natural limestone, fragments from a rotating object. Informal Mind,
+    caption: Natural limestone, fragments from a rotating object. Informal Mind,
       curated by MAM Foundation, Metallurgical Complex of Elbasan, Albania,
-      2014. Photo: Sanja Latinović."
+      2014.
 layout: stack
 order: 2
 ---
