@@ -1,7 +1,7 @@
 ---
 title: Painting Has Always Fascinated Me with the Brown in the End
 year: Since 2022
-material: Series of paintings
+material: Series of paintings 30 X 20 cm each
 images:
   - src: ../../assets/uploads/works/a-flock-lost.-2025.jpg
     caption: A FLOCK LOST, 2025
@@ -14,7 +14,7 @@ images:
     caption: BANK OF EVERYTHING, ACCOUNT OF NOTHING, 2025
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/02.jpg
     title: House
-    year: 2022
+    year: "2022"
     alt: "House: A green house shape with a red window and door on a red ground"
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/03.jpg
     title: Not Far From Home
