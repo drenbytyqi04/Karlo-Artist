@@ -60,6 +60,9 @@ images:
     year: 2022
     alt: "Watch: Red flames arranged like the hours of a clock face, with two red
       hands, on a green ground"
+  - src: ../../assets/uploads/works/hfghfghfg.jpg
+    title: THE TORN NERVES OF MLADEN STILINOVIC
+    year: "2025"
 layout: grid
 ---
 Ongoing series of paintings made with red and green, reflecting on aging and the passage of time; 30 × 20 cm each.
