@@ -1,8 +1,7 @@
 ---
 title: The Moon
 year: 2014/2023
-material: Historic soda bottles, light boxes, workers’ petitions; related
-  photographs and sweat tissues
+material: Soda bottles, light boxes, workers’ requests; sweat tissues
 images:
   - src: ../../assets/works/the-moon/02.jpg
     alt: One light box with four shelves of soda bottles in clear, green and amber
