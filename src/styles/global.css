@@ -1458,3 +1458,8 @@ html:has(body.is-home),
 .search__form input::-webkit-search-cancel-button {
   appearance: none;
 }
+
+/* Sound player placed between photos: the photo gap is spacing enough */
+.detail__audio--inline {
+  margin-top: 0;
+}

@@ -22,6 +22,9 @@ const artist = 'artist' in entry.data ? entry.data.artist : ARTIST;
 const { Content } = await render(entry);
 const grid = 'layout' in entry.data && entry.data.layout === 'grid';
 const audio = 'audio' in entry.data ? entry.data.audio : undefined;
+// The sound player sits above the photos, or after the N-th photo when set
+const audioAfter = 'audioAfter' in entry.data ? entry.data.audioAfter : 0;
+const audioInPhotos = Boolean(audio) && !grid && audioAfter > 0 && audioAfter <= images.length;
 const video = 'video' in entry.data ? entry.data.video : undefined;
 const cover = 'cover' in entry.data ? entry.data.cover : undefined;
 // A project page: big title, text left, cover right, then the series or programme
@@ -89,7 +92,7 @@ const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]
   }
 
   {
-    audio && (
+    audio && !audioInPhotos && (
       <audio class="detail__audio" controls preload="none" src={audio}>
         <a href={audio}>Listen to the sound recording</a>
       </audio>
@@ -130,6 +133,7 @@ const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]
     !grid && images.length > 0 && (
       <div class="detail__photos">
         {images.map((image, i) => (
+          <>
           <figure class="detail__figure">
             <Photo
               src={image.src}
@@ -154,6 +158,12 @@ const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]
               )
             )}
           </figure>
+          {audioInPhotos && i === audioAfter - 1 && (
+            <audio class="detail__audio detail__audio--inline" controls preload="none" src={audio}>
+              <a href={audio}>Listen to the sound recording</a>
+            </audio>
+          )}
+          </>
         ))}
       </div>
     )
