@@ -44,11 +44,6 @@ images:
       thumbs up, holding a mop"
     caption: Installation view, National Gallery of Kosovo, 2023.
     title: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
-  - src: ../../assets/works/anyways-always/10.jpg
-    alt: "Black-and-white photograph on the wall: the man in the costume looking out
-      of a window at a snowy forest"
-    caption: Installation view, National Gallery of Kosovo, 2023.
-    title: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/works/anyways-always/11.jpg
     alt: "Black-and-white photograph on the wall: the man in the costume giving a
       thumbs up"
