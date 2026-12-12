@@ -41,7 +41,7 @@ images:
     year: 2022
     alt: "Watch: Red flames arranged like the hours of a clock face, with two red
       hands, on a green ground"
-  - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/08.jpg
+  - src: ../../assets/uploads/works/untitled-dfgfh.jpg
     title: National Market
     year: 2022
     alt: "National Market: A green monument silhouette on a red fringed carpet, on a
