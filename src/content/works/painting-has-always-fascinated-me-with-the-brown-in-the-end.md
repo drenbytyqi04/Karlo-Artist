@@ -11,6 +11,12 @@ images:
   - src: ../../assets/uploads/works/vcbhchfh.jpg
     title: FIELD OF RECONCILIATION
     year: "2025"
+  - src: ../../assets/uploads/works/jggdhjg.jpg
+    title: PRE-BREAKFAST STEPS
+    year: "2025"
+  - src: ../../assets/uploads/works/ljgkl.jpg
+    title: PIECE OF MU'MIN, ON SHINE
+    year: "2025"
   - src: ../../assets/uploads/works/bank-of-everything-account-of-nothing.jpg
     caption: BANK OF EVERYTHINGCOUN, ACCOUNT OF NOTHING, 2025
     title: BANK OF EVERYTHINGCOUN, ACT OF NOTHING
@@ -44,9 +50,6 @@ images:
     year: 2022
     alt: "The Falling Axe Shadow: A red field with a slanted green band along the
       bottom"
-  - src: ../../assets/uploads/works/ljgkl.jpg
-    title: PIECE OF MU'MIN, ON SHINE
-    year: "2025"
   - src: ../../assets/uploads/works/untitled-dfgfh.jpg
     title: National Market
     year: 2022
@@ -57,9 +60,6 @@ images:
     year: 2022
     alt: "Watch: Red flames arranged like the hours of a clock face, with two red
       hands, on a green ground"
-  - src: ../../assets/uploads/works/jggdhjg.jpg
-    title: PRE-BREAKFAST STEPS
-    year: "2025"
 layout: grid
 ---
 Ongoing series of paintings made with red and green, reflecting on aging and the passage of time; 30 × 20 cm each.
