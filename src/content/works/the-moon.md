@@ -17,6 +17,7 @@ images:
   - src: ../../assets/works/the-moon/01.jpg
     alt: Three light boxes on a gallery wall, each filled with rows of old glass
       soda bottles
+    caption: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
   - src: ../../assets/works/the-moon/12.jpg
     alt: Handwritten request by the worker Filip Laçi to the Elbasan steelworks,
       dated 15.8.1982
