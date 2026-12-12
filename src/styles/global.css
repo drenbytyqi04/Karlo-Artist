@@ -1290,3 +1290,107 @@ html:has(body.is-home),
     font-size: 7px;
   }
 }
+
+/* ---------- Texts index: large title, list, drawing on the right ---------- */
+
+.texts {
+  position: relative;
+  isolation: isolate;
+  padding-top: 8px;
+}
+
+.texts__title {
+  margin: 0;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-gelasio);
+  font-size: clamp(52px, 5.4vw, 84px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0;
+  text-transform: none;
+  text-indent: -0.06em;
+}
+
+/* The drawing sits behind the list and reaches past the right edge of the column */
+.texts__drawing {
+  position: absolute;
+  z-index: -1;
+  top: 300px;
+  left: calc(100% - 260px);
+  width: min(480px, calc((100vw - 100%) / 2 + 260px - 48px));
+  height: auto;
+  pointer-events: none;
+}
+
+.texts__list {
+  margin: 88px 0 0;
+  display: grid;
+  gap: 32px;
+}
+
+.texts__item {
+  display: grid;
+  gap: 4px;
+}
+
+.texts__name {
+  font-family: var(--font-gelasio);
+  font-size: 22px;
+  line-height: 1.25;
+  color: #000;
+  text-decoration: none;
+}
+
+.texts__name:hover,
+.texts__name:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.texts__meta {
+  font-family: var(--font-gelasio);
+  font-size: 17px;
+  color: var(--inactive);
+}
+
+.texts__cv {
+  margin: 0;
+  padding-top: 420px;
+  font-family: var(--font-gelasio);
+  font-size: 15px;
+}
+
+.texts__cv a {
+  color: var(--inactive);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Narrow screens: the drawing goes under the list, inside the column */
+@media (max-width: 1100px) {
+  .texts__drawing {
+    position: static;
+    display: block;
+    width: min(360px, 80%);
+    margin: 64px 0 0 auto;
+  }
+
+  .texts__cv {
+    padding-top: 48px;
+  }
+}
+
+@media (max-width: 700px) {
+  .texts__list {
+    margin-top: 48px;
+  }
+
+  .texts__name {
+    font-size: 19px;
+  }
+
+  .texts__meta {
+    font-size: 15px;
+  }
+}

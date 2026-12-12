@@ -1,22 +1,44 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { Image } from 'astro:assets';
+import { getEntry } from 'astro:content';
 import { getTexts } from '../../lib/content';
+import carpet from '../../assets/texts/carpet.jpg';
 
 const texts = await getTexts();
+// The CV link is the same file as on the About page (editable in /admin)
+const cv = (await getEntry('pages', 'about'))?.data.cv;
 ---
 
-<BaseLayout title="Text" current="text">
-  <h1 class="visually-hidden">Text</h1>
-  <ul class="rows">
+<BaseLayout title="Texts" current="text">
+  <div class="texts">
+    <h1 class="texts__title">Texts:</h1>
+
+    <ul class="texts__list">
+      {
+        texts.map((text) => (
+          <li class="texts__item">
+            <a href={`/text/${text.id}/`} class="texts__name">
+              {text.data.title}
+            </a>
+            <span class="texts__meta">
+              {text.data.author}, {text.data.year}
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+
+    <Image src={carpet} alt="" widths={[480, carpet.width]} sizes="480px" class="texts__drawing" loading="eager" />
+
     {
-      texts.map((text) => (
-        <li class="row text-row">
-          <a href={`/text/${text.id}/`} class="text-row__title">{text.data.title}</a>
-          <span class="text-row__meta">
-            {text.data.author}, {text.data.year}
-          </span>
-        </li>
-      ))
+      cv && (
+        <p class="texts__cv">
+          <a href={cv} download>
+            Download CV
+          </a>
+        </p>
+      )
     }
-  </ul>
+  </div>
 </BaseLayout>
