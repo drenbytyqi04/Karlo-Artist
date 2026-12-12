@@ -977,20 +977,70 @@ main.container {
 /* ---------- Search ---------- */
 
 .search {
+  padding-top: 8px;
+}
+
+.search__title {
+  margin: 0;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-gelasio);
+  font-size: clamp(52px, 4.6vw, 72px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0;
+  text-transform: none;
+  text-align: center;
+}
+
+.search__form,
+.search__status,
+.search__results {
   max-width: var(--reading);
+  margin-inline: auto;
+}
+
+.search__form {
+  margin-top: 32px;
 }
 
 .search__form input {
   width: 100%;
   padding: 10px 0;
   border: 0;
-  border-bottom: 1px solid var(--text);
+  border-bottom: 1px solid transparent;
   border-radius: 0;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-gelasio);
   font-size: 22px;
+  text-align: center;
   appearance: none;
+}
+
+.search__drawing {
+  display: block;
+  width: min(400px, 70%);
+  height: auto;
+  margin: 24px auto 0;
+}
+
+.search--active .search__drawing {
+  display: none;
+}
+
+.search__cv {
+  margin: 0;
+  padding-top: 96px;
+  text-align: center;
+  font-family: var(--font-gelasio);
+  font-size: 15px;
+}
+
+.search__cv a {
+  color: var(--inactive);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .search__form input::placeholder {
@@ -1000,8 +1050,7 @@ main.container {
 
 .search__form input:focus-visible {
   outline: none;
-  border-bottom-width: 2px;
-  padding-bottom: 9px;
+  border-bottom-color: var(--line);
 }
 
 .search__status {
@@ -1393,4 +1442,9 @@ html:has(body.is-home),
   .texts__meta {
     font-size: 15px;
   }
+}
+
+/* No coloured browser "clear" button in the search field */
+.search__form input::-webkit-search-cancel-button {
+  appearance: none;
 }

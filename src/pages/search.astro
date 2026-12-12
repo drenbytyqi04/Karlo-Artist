@@ -1,16 +1,35 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { Image } from 'astro:assets';
+import { getEntry } from 'astro:content';
+import clock from '../assets/search/clock.jpg';
+
+// The CV link is the same file as on the About page (editable in /admin)
+const cv = (await getEntry('pages', 'about'))?.data.cv;
 ---
 
 <BaseLayout title="Search" current="search">
   <div class="search">
-    <h1 class="visually-hidden">Search</h1>
+    <h1 class="search__title">Search:</h1>
     <form class="search__form" role="search" action="/search/" method="get">
       <label for="q" class="visually-hidden">Search works, projects and texts</label>
-      <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search" />
+      <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Type to search" />
     </form>
     <p class="search__status" id="search-status" aria-live="polite"></p>
     <ul class="rows search__results" id="search-results"></ul>
+
+    <!-- Shown until something is typed -->
+    <Image src={clock} alt="" widths={[400, 800]} sizes="400px" class="search__drawing" loading="eager" />
+
+    {
+      cv && (
+        <p class="search__cv">
+          <a href={cv} download>
+            Download CV
+          </a>
+        </p>
+      )
+    }
   </div>
 </BaseLayout>
 
@@ -21,6 +40,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   const form = input.form!;
   const list = document.querySelector<HTMLUListElement>('#search-results')!;
   const status = document.querySelector<HTMLParagraphElement>('#search-status')!;
+  const root = document.querySelector<HTMLElement>('.search')!;
 
   let index: Item[] | null = null;
   const load = async () => (index ??= await fetch('/search.json').then((r) => r.json()));
@@ -46,6 +66,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     history.replaceState(null, '', url);
 
     list.replaceChildren();
+    root.classList.toggle('search--active', query !== '');
     if (!query) {
       status.textContent = '';
       return;
