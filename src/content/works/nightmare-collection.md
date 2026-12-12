@@ -30,20 +30,7 @@ The large-scale painting “Rapid Eye Movement” (3.1) and the related asphalt 
 
 The surface of the painting “Rapid Eye Movement” is covered with pigment dust from different layers of time, thrown onto the canvas from the asphalt by a hand-held milling machine. “The painting is just dust.” The shock of this glimpse into history gave the work its title, alluding to the eye movements in dreams. “Nightmare” (3.3) refers to a pile of asphalt rubble not far from Pristina, from which the material used for this group of works was sourced.
 
-**Self-Portrait, 2020**  
-Sculpture/installation  
-Asphalt, drawer, cement base, personal photograph
 
-Asphalt: 130 × 95 × 18 cm, Drawer: 30 × 17 × 5 cm  
-Photograph: 11.5 × 9 cm
-
-**Rapid Eye Movement, 2020**  
-Sculpture/installation  
-Pulverized asphalt sprayed onto canvas, glass panel  
-200 × 140 cm
-
-**Nightmare, 2022**  
-Photo documentation
 
 Text credit: Thomas Oberender
 
