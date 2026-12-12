@@ -44,6 +44,8 @@ images:
       green ground"
   - src: ../../assets/uploads/works/a-flock-lost.-2025.jpg
     caption: A FLOCK LOST, 2025
+  - src: ../../assets/uploads/works/bank-of-everything-account-of-nothing.jpg
+    caption: BANK OF EVERYTHING, ACCOUNT OF NOTHING, 2025
 layout: grid
 ---
 Ongoing since 2022, this series of paintings made with red and green reflects on aging and the passage of time.
