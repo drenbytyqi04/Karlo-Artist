@@ -1,10 +1,10 @@
 ---
-title: "About"
-quote: "The greatest compromise an artist makes is with their own life."
-portrait: "../../assets/portrait/portrait.jpg"
+title: About
+quote: The greatest compromise an artist makes is with their own life.
+portrait: ../../assets/portrait/portrait.jpg
 portraitAlt: "Portrait of Fatmir Mustafa Karllo. Photo: Aldin Muja"
-portraitCaption: "Fatmir Mustafa Karllo, 2009"
-cv: "/cv.pdf"
+portraitCaption: ""
+cv: /cv.pdf
 ---
 Fatmir Mustafa Karllo was born in 1984 in Konjare, North Macedonia. His grandfather's family had to flee from Kosovo to Macedonia in 1956 after being persecuted by the Rankovic police. His parents' family returned to Kosovo in 1989.
 
