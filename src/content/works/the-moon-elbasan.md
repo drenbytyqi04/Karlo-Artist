@@ -45,12 +45,6 @@ images:
     caption: "Detail, bottles, request letter (installation). Informal Mind, curated
       by MAM Foundation, Metallurgical Complex of Elbasan, Albania, 2014. Photo:
       Sanja Latinović."
-  - src: ../../assets/works/the-moon-elbasan/08.jpg
-    alt: A small black lamp on the floor of an empty room with yellow and green
-      walls
-    caption: "Natural limestone, fragments from a rotating object. Informal Mind,
-      curated by MAM Foundation, Metallurgical Complex of Elbasan, Albania,
-      2014. Photo: Sanja Latinović."
   - src: ../../assets/works/the-moon-elbasan/09.jpg
     alt: A small white fragment of limestone on a worn brown wall
     caption: "Natural limestone, fragments from a rotating object. Informal Mind,
@@ -65,7 +59,7 @@ Organized by MAM Foundation (Multidisciplinary Arts Movement).
 
 Curatorial team: Ema Andrea, Klod Dedja
 
-Photo: Sanja Latinović.
+Photo: Sanja Latinović, Karllo
 
-Exhibition:Informal Mind – International Contemporary Art Exhibition  
+Exhibition:Informal Mind – International Contemporary Art Exhibition\
 11–15 October 2014, Metallurgical Complex, Elbasan, Albania
