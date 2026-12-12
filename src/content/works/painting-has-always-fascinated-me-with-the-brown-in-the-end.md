@@ -3,6 +3,8 @@ title: Painting Has Always Fascinated Me with the Brown in the End
 year: Since 2022
 material: Series of paintings
 images:
+  - src: ../../assets/uploads/works/a-flock-lost.-2025.jpg
+    caption: A FLOCK LOST, 2025
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/01.jpg
     title: Candle Pretenders
     year: 2022
@@ -44,8 +46,6 @@ images:
     year: 2022
     alt: "National Market: A green monument silhouette on a red fringed carpet, on a
       green ground"
-  - src: ../../assets/uploads/works/a-flock-lost.-2025.jpg
-    caption: A FLOCK LOST, 2025
 layout: grid
 ---
 Ongoing since 2022, this series of paintings made with red and green reflects on aging and the passage of time.
