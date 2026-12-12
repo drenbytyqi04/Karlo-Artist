@@ -48,4 +48,4 @@ images:
       green ground"
 layout: grid
 ---
-Ongoing since 2022, this series of paintings made with red and green reflects on aging and the passage of time.
+Ongoing series of paintings made with red and green, reflecting on aging and the passage of time; 30 × 20 cm each.
