@@ -1,5 +1,5 @@
 ---
-title: Self-Portrait
+title: NIGHTMARE
 year: 2019–2022
 material: "Sculpture/installation Asphalt, drawer, cement base, personal
   photograph Asphalt: 130 × 95 × 18 cm, Drawer: 30 × 17 × 5 cm Photograph: 11.5
