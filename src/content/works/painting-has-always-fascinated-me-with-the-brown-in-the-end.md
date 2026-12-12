@@ -5,6 +5,11 @@ material: Series of paintings 30 X 20 cm each
 images:
   - src: ../../assets/uploads/works/a-flock-lost.-2025.jpg
     caption: A FLOCK LOST, 2025
+  - src: ../../assets/uploads/works/untitled-dfgfh.jpg
+    title: National Market
+    year: 2022
+    alt: "National Market: A green monument silhouette on a red fringed carpet, on a
+      green ground"
   - src: ../../assets/uploads/works/bank-of-everything-account-of-nothing.jpg
     caption: BANK OF EVERYTHING, ACCOUNT OF NOTHING, 2025
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/01.jpg
@@ -41,11 +46,6 @@ images:
     year: 2022
     alt: "Watch: Red flames arranged like the hours of a clock face, with two red
       hands, on a green ground"
-  - src: ../../assets/uploads/works/untitled-dfgfh.jpg
-    title: National Market
-    year: 2022
-    alt: "National Market: A green monument silhouette on a red fringed carpet, on a
-      green ground"
 layout: grid
 ---
 Ongoing series of paintings made with red and green, reflecting on aging and the passage of time; 30 × 20 cm each.
