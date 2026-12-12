@@ -69,7 +69,7 @@ images:
       green ground"
     caption: National Market, 2022
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/05.jpg
-    title: The Falling Axe Shadow
+    title: THE FALLING AXE SHADOW
     year: 2022
     alt: "The Falling Axe Shadow: A red field with a slanted green band along the
       bottom"
