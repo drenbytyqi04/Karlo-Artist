@@ -4,10 +4,6 @@ year: 2014
 material: "Installation, bottles, workers’ request letters"
 order: 2
 images:
-  - src: "../../assets/works/the-moon-elbasan/10.jpg"
-    alt: "A worker in a red shirt and a white hat wiping his face with a white handkerchief"
-  - src: "../../assets/works/the-moon-elbasan/11.jpg"
-    alt: "Two women workers by a road, one holding a white handkerchief to her face"
   - src: "../../assets/works/the-moon-elbasan/01.jpg"
     alt: "The abandoned steelworks in Elbasan: a tall concrete tower and brick factory buildings under a blue sky"
     caption: "Exhibition venue, Informal Mind, curated by MAM Foundation, Metallurgical Complex of Elbasan, Albania."
@@ -16,6 +12,12 @@ images:
     caption: "Exhibition venue, Informal Mind, curated by MAM Foundation, Metallurgical Complex of Elbasan, Albania."
   - src: "../../assets/works/the-moon-elbasan/03.jpg"
     alt: "A worker wiping his face with a white handkerchief beside the steelworks"
+    caption: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania. Photo: Sanja Latinović."
+  - src: "../../assets/works/the-moon-elbasan/10.jpg"
+    alt: "A worker in a red shirt and a white hat wiping his face with a white handkerchief"
+    caption: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania. Photo: Sanja Latinović."
+  - src: "../../assets/works/the-moon-elbasan/11.jpg"
+    alt: "Two women workers by a road, one holding a white handkerchief to her face"
     caption: "Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania. Photo: Sanja Latinović."
   - src: "../../assets/works/the-moon-elbasan/04.jpg"
     alt: "A tall glass vitrine in a room with yellow walls, white handkerchiefs suspended inside"
