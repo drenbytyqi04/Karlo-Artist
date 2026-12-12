@@ -65,6 +65,10 @@ Fatmir Mustafa Karllo’s marble bust shows the artist posing as Elvis Presley, 
 
 Text credit: Thomas Oberender
 
-Photo: Atdhe Mulla
+Photos 1–2:  Atdhe Mulla
+
+Photo 3:  Enever Bylykbashi
+
+
 
 Exhibitions / presentation: Strange Seed, National Gallery of Kosova, Prishtina, 2023.
