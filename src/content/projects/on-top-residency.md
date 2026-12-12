@@ -3,7 +3,7 @@ title: "On Top Residency"
 year: "Since 2022"
 meta: "Since 2022 · Butoc, Prishtina"
 summary: "A contemporary art platform on a panoramic hill near the village of Butoc, overlooking Prishtina: a “gallery without walls”."
-cover: "../../assets/projects/otr-2025/23.jpg"
+cover: "../../assets/projects/otr-2025/06.jpg"
 coverCaption:
   - "Driton Selmani — Nobody Saw This Coming, 2025"
   - "Planted Trachycarpus fortunei, 600 × 100 × 50 cm"

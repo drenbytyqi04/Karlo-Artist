@@ -61,6 +61,4 @@ images:
     alt: "Group photograph of artists and visitors in front of the flagpole with the NSK flag"
   - src: "../../../assets/projects/otr-2022/27.jpg"
     alt: "A member of IRWIN standing by the flagpole at dusk, the hills of Prishtina behind"
-  - src: "../../../assets/projects/otr-2022/28.jpg"
-    alt: "Aerial view of the opening: visitors gathered on the hilltop facing the flagpole and the white-lined square"
 ---
