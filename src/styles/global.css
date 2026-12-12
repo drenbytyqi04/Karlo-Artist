@@ -580,6 +580,19 @@ main.container {
   }
 }
 
+/* "Info +" under a single photo */
+.detail__info--photo {
+  margin-top: 12px;
+}
+
+.detail__info--photo > .detail__info-toggle {
+  margin-bottom: 8px;
+}
+
+.detail__info--photo > .detail__text {
+  margin-bottom: 0;
+}
+
 /* A second part of a work, below the first on the same page */
 .detail--part {
   margin-top: 160px;

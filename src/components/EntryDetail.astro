@@ -159,6 +159,12 @@ const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]
                 <figcaption class="caption">{image.caption}</figcaption>
               )
             )}
+            {image.info && (
+              <details class="detail__info detail__info--photo">
+                <summary class="detail__info-toggle">Info</summary>
+                <div class="detail__text"><p>{image.info}</p></div>
+              </details>
+            )}
           </figure>
           {audioInPhotos && i === audioAfter - 1 && (
             <audio class="detail__audio detail__audio--inline" controls preload="none" src={audio}>

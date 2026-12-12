@@ -89,6 +89,7 @@ collections:
           - { name: src, label: Photo, widget: image }
           - { name: caption, label: Caption, widget: string, required: false }
           - { name: alt, label: Description (for blind visitors), widget: string, required: false }
+          - { name: info, label: "Text under this photo, behind \"Info +\"", widget: text, required: false }
           - { name: title, label: Piece title (grid layout only), widget: string, required: false }
           - { name: year, label: Piece year (grid layout only), widget: string, required: false }
       - name: layout
@@ -130,6 +131,7 @@ collections:
           - { name: src, label: Photo, widget: image }
           - { name: caption, label: Caption, widget: string, required: false }
           - { name: alt, label: Description (for blind visitors), widget: string, required: false }
+          - { name: info, label: "Text under this photo, behind \"Info +\"", widget: text, required: false }
           - { name: title, label: Piece title (grid layout only), widget: string, required: false }
           - { name: year, label: Piece year (grid layout only), widget: string, required: false }
       - name: layout
@@ -168,6 +170,7 @@ collections:
           - { name: src, label: Photo, widget: image }
           - { name: caption, label: Caption, widget: string, required: false }
           - { name: alt, label: Description (for blind visitors), widget: string, required: false }
+          - { name: info, label: "Text under this photo, behind \"Info +\"", widget: text, required: false }
       - { name: draft, label: Hidden (draft), widget: boolean, default: false, required: false }
       - { name: body, label: Text, widget: markdown, required: false }
 

@@ -14,6 +14,8 @@ const imageList = (image: () => any) =>
         src: image(),
         caption: z.string().optional(),
         alt: z.string().optional(),
+        // Text folded under this photo behind an "Info +" toggle
+        info: z.string().optional(),
         // For a series shown as a grid: each piece's own title and year
         title: z.string().optional(),
         year: z.union([z.number(), z.string()]).optional(),
