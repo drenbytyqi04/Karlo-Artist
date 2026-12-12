@@ -16,12 +16,27 @@
     <script src="https://unpkg.com/decap-cms@3.18.0/dist/decap-cms.js"></script>
     <script>
       // Login is with a username and password (see api/auth.js), not a
-      // GitHub account, so the button should not mention GitHub.
+      // GitHub account. The button opens that login page in this same
+      // window (no popup, which browsers often block).
+      function isLogin(b) {
+        return b && /LoginButton/.test(b.className || '');
+      }
       new MutationObserver(function () {
         document.querySelectorAll('button').forEach(function (b) {
-          if (b.textContent.trim() === 'Login with GitHub') b.textContent = 'Log in';
+          if (isLogin(b) && b.textContent.trim() !== 'Log in') b.textContent = 'Log in';
         });
       }).observe(document.body, { childList: true, subtree: true });
+      document.addEventListener(
+        'click',
+        function (e) {
+          var b = e.target.closest && e.target.closest('button');
+          if (!isLogin(b)) return;
+          e.preventDefault();
+          e.stopPropagation();
+          window.location.href = '/api/auth';
+        },
+        true,
+      );
     </script>
   </body>
 </html>

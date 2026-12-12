@@ -1,5 +1,5 @@
 // Login for the admin panel (/admin), with a username and password instead
-// of a GitHub account. Decap CMS opens this page in a popup. On a correct
+// of a GitHub account. The Log in button of /admin opens this page. On a correct
 // username and password it hands the panel a GitHub token that can only
 // change this repository.
 //
@@ -40,21 +40,29 @@ ${error ? `<p class="err">${error}</p>` : ''}
 <button type="submit">Log in</button>
 </form>`);
 
-// The handshake Decap CMS expects from its login popup
+// After a correct login: save the session where Decap CMS looks for it
+// (this page is on the same site as /admin) and go back to the panel.
+// When opened as a popup, also send Decap the handshake it waits for.
 const success = (token) => {
+  const user = JSON.stringify({ token, backendName: 'github' });
   const message = 'authorization:github:success:' + JSON.stringify({ token, provider: 'github' });
-  return page(`<p>Logged in. This window closes by itself.</p>
+  return page(`<p>Logged in…</p>
 <script>
 (function () {
+  try { localStorage.setItem('decap-cms-user', ${JSON.stringify(user)}); } catch (e) {}
+  var opener = window.opener;
+  if (!opener) { window.location.replace('/admin/'); return; }
   var message = ${JSON.stringify(message)};
   function receive(e) {
     if (e.origin !== window.location.origin) return;
-    window.opener.postMessage(message, e.origin);
+    opener.postMessage(message, e.origin);
     window.removeEventListener('message', receive);
     setTimeout(function () { window.close(); }, 300);
   }
   window.addEventListener('message', receive);
-  window.opener.postMessage('authorizing:github', window.location.origin);
+  opener.postMessage('authorizing:github', window.location.origin);
+  // If the panel does not answer, go there in this window instead
+  setTimeout(function () { window.location.replace('/admin/'); }, 4000);
 })();
 </script>`);
 };
