@@ -51,6 +51,9 @@ images:
     year: 2022
     alt: "National Market: A green monument silhouette on a red fringed carpet, on a
       green ground"
+  - src: ../../assets/uploads/works/vcbhchfh.jpg
+    title: FIELD OF RECONCILIATION
+    year: "2025"
 layout: grid
 ---
 Ongoing series of paintings made with red and green, reflecting on aging and the passage of time; 30 × 20 cm each.
