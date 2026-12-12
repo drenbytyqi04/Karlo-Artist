@@ -5,8 +5,9 @@ material: Series of paintings 30 X 20 cm each
 images:
   - src: ../../assets/uploads/works/a-flock-lost.-2025.jpg
     caption: A FLOCK LOST, 2025
-    alt: "A FLOCK LOST, 2025 "
-    title: A FLOCK LOST, 2025
+    alt: ""
+    title: A FLOCK LOST
+    year: " 2025"
   - src: ../../assets/uploads/works/bank-of-everything-account-of-nothing.jpg
     caption: BANK OF EVERYTHING, ACCOUNT OF NOTHING, 2025
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/01.jpg
