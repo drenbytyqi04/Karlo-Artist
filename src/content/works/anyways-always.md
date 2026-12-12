@@ -50,6 +50,8 @@ images:
     alt: Five people sitting together on a bench in a shared kitchen, one wearing a
       white Elvis costume
     caption: Installation view, National Gallery of Kosovo, 2023.
+    info: "Photo Album: Project Documentation at the Homeless Shelter, Vantaa,
+      Finland"
   - src: ../../assets/works/anyways-always/02.jpg
     alt: Three people sitting on a table in a shared kitchen while a man cooks at
       the stove
