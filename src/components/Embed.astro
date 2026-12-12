@@ -1,0 +1,29 @@
+---
+/* A video from Vimeo or YouTube, 16:9, with optional "Info +" text under it */
+interface Props {
+  src: string;
+  title: string;
+  info?: string;
+}
+const { src, title, info } = Astro.props;
+---
+
+<figure class="detail__figure detail__embed">
+  <div class="embed">
+    <iframe
+      src={src}
+      title={`${title} (video)`}
+      loading="lazy"
+      allow="autoplay; fullscreen; picture-in-picture"
+      allowfullscreen
+      referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+  {
+    info && (
+      <details class="detail__info detail__info--photo">
+        <summary class="detail__info-toggle">Info</summary>
+        <div class="detail__text"><p>{info}</p></div>
+      </details>
+    )
+  }
+</figure>

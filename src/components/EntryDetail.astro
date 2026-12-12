@@ -6,6 +6,7 @@
 import { render } from 'astro:content';
 import { Picture } from 'astro:assets';
 import Photo from './Photo.astro';
+import Embed from './Embed.astro';
 import { ARTIST, type Entry } from '../lib/content';
 
 interface Props {
@@ -27,6 +28,18 @@ const audio = 'audio' in entry.data ? entry.data.audio : undefined;
 // The sound player sits above the photos, or after the N-th photo when set
 const audioAfter = 'audioAfter' in entry.data ? entry.data.audioAfter : 0;
 const audioInPhotos = Boolean(audio) && !grid && audioAfter > 0 && audioAfter <= images.length;
+// Embedded videos placed after the N-th photo (0 = above the photos)
+const embeds = ('videos' in entry.data ? entry.data.videos : []).map((v) => {
+  const vimeo = v.url.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  const yt = v.url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})/);
+  const src = vimeo
+    ? `https://player.vimeo.com/video/${vimeo[1]}?dnt=1`
+    : yt
+      ? `https://www.youtube-nocookie.com/embed/${yt[1]}`
+      : v.url;
+  return { ...v, src };
+});
+const embedsAt = (n: number) => embeds.filter((v) => (grid ? 0 : Math.min(v.after, images.length)) === n);
 const video = 'video' in entry.data ? entry.data.video : undefined;
 const cover = 'cover' in entry.data ? entry.data.cover : undefined;
 // A project page: big title, text left, cover right, then the series or programme
@@ -103,6 +116,8 @@ const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]
 
   <slot />
 
+  {embedsAt(0).map((v) => <Embed {...v} title={title} />)}
+
   {
     grid && images.length > 0 && (
       <ul class="series">
@@ -166,6 +181,7 @@ const sameCaption = images.length > 1 && captions.every((c) => c === captions[0]
               </details>
             )}
           </figure>
+          {embedsAt(i + 1).map((v) => <Embed {...v} title={title} />)}
           {audioInPhotos && i === audioAfter - 1 && (
             <audio class="detail__audio detail__audio--inline" controls preload="none" src={audio}>
               <a href={audio}>Listen to the sound recording</a>

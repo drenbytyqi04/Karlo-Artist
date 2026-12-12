@@ -38,6 +38,10 @@ const works = defineCollection({
       audio: z.string().optional(),
       // Show the sound player after this many photos (0 = above the photos)
       audioAfter: z.number().int().min(0).default(0),
+      // Videos (e.g. Vimeo links) placed between the photos, with optional "Info +" text
+      videos: z
+        .array(z.object({ url: z.string().url(), after: z.number().int().min(0).default(0), info: z.string().optional() }))
+        .default([]),
       // Optional video file in public/video/, shown as a player under the text
       video: z.string().optional(),
       // Position among works of the same year (lower comes first)
