@@ -1,8 +1,8 @@
 ---
 title: Anyways, Always
 year: 2011/2023
-material: " Marble"
-dimensions: 70 x 45 cm
+material: " Marble - 70 x 45 cm"
+dimensions: ""
 images:
   - src: ../../assets/works/anyways-always/12.jpg
     alt: White marble bust of a man with a pompadour, sunglasses and a high collar,
