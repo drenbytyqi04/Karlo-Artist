@@ -15,6 +15,11 @@ images:
     caption: BANK OF EVERYTHINGCOUN, ACCOUNT OF NOTHING, 2025
     title: BANK OF EVERYTHINGCOUN, ACT OF NOTHING
     year: " 2025"
+  - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/06.jpg
+    title: The Mirror of Monthly Faces
+    year: 2022
+    alt: "The Mirror of Monthly Faces: A textured red rectangle framed by a thin
+      green border"
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/01.jpg
     title: Candle Pretenders
     year: 2022
@@ -39,23 +44,21 @@ images:
     year: 2022
     alt: "The Falling Axe Shadow: A red field with a slanted green band along the
       bottom"
-  - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/06.jpg
-    title: The Mirror of Monthly Faces
-    year: 2022
-    alt: "The Mirror of Monthly Faces: A textured red rectangle framed by a thin
-      green border"
-  - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/07.jpg
-    title: Watch
-    year: 2022
-    alt: "Watch: Red flames arranged like the hours of a clock face, with two red
-      hands, on a green ground"
+  - src: ../../assets/uploads/works/ljgkl.jpg
+    title: PIECE OF MU'MIN, ON SHINE
+    year: "2025"
   - src: ../../assets/uploads/works/untitled-dfgfh.jpg
     title: National Market
     year: 2022
     alt: "National Market: A green monument silhouette on a red fringed carpet, on a
       green ground"
-  - src: ../../assets/uploads/works/ljgkl.jpg
-    title: PIECE OF MU'MIN, ON SHINE
+  - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/07.jpg
+    title: Watch
+    year: 2022
+    alt: "Watch: Red flames arranged like the hours of a clock face, with two red
+      hands, on a green ground"
+  - src: ../../assets/uploads/works/jggdhjg.jpg
+    title: PRE-BREAKFAST STEPS
     year: "2025"
 layout: grid
 ---
