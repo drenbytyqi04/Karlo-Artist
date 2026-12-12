@@ -52,7 +52,7 @@ The display cases on the sides contain petitions written by Elbasan steelworkers
 
 Sweat Tissues extends this investigation from the documents and objects of the factory to the bodies of those who lived and worked within its environment. During his walks through Elbasan, Karllo asked workers in the town to wipe their sweat with white cotton handkerchiefs, which he later preserved. Photographs document the workers at the factory, capturing the moment of wiping. The handkerchiefs are suspended inside a glass box, creating a fragile still life that carries the physical presence of the workers and the conditions surrounding them. The installation retains a small opening in the glass, allowing air to circulate through the box.
 
-Text credit: Thomas Oberender
+Text: Thomas Oberender
 
 Photo: Atdhe Mulla
 
