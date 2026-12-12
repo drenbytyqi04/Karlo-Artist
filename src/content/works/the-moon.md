@@ -14,7 +14,7 @@ images:
   - src: ../../assets/works/the-moon/06.jpg
     alt: ""
     caption: ""
-    title: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
+    title: ""
   - src: ../../assets/works/the-moon/01.jpg
     alt: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
     caption: Workers’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
