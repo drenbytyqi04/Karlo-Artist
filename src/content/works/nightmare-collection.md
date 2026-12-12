@@ -30,9 +30,7 @@ The large-scale painting “Rapid Eye Movement” (3.1) and the related asphalt 
 
 The surface of the painting “Rapid Eye Movement” is covered with pigment dust from different layers of time, thrown onto the canvas from the asphalt by a hand-held milling machine. “The painting is just dust.” The shock of this glimpse into history gave the work its title, alluding to the eye movements in dreams. “Nightmare” (3.3) refers to a pile of asphalt rubble not far from Pristina, from which the material used for this group of works was sourced.
 
-
-
-Text credit: Thomas Oberender
+Text: Thomas Oberender
 
 Photo: Atdhe Mulla
 
