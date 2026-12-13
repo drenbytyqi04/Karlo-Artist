@@ -1,8 +1,7 @@
 ---
 title: Hard Working
 year: 2017
-material: Installation/Sculpture. Cotton blanket, silicone hand, miniature house
-  made of boogers
+material: Cotton blanket, silicone hand, miniature house made of boogers
 images:
   - src: ../../assets/works/hard-working/01.jpg
     alt: A figure lying on the floor at the foot of red-edged stairs, covered by a
