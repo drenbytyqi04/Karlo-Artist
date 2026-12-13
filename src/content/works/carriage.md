@@ -10,7 +10,7 @@ images:
   - src: ../../assets/works/carriage/02.jpg
     alt: A tall stack of suitcases, bedding, boxes, a basket and a lantern tied onto
       a wheelbarrow in a white exhibition space
-    caption: Part of the exhibition Disorder, Fabbrica del Vapore, Milan, Italy, 2012.
+    caption: Carriage, 2012. Part of Disorder, Fabbrica del Vapore, Milan, Italy, 2012.
 layout: stack
 order: 1
 ---
