@@ -1,6 +1,6 @@
 ---
 title: Painting Has Always Fascinated Me with the Brown in the End
-year: ""
+year: "2022"
 material: ""
 images:
   - src: ../../assets/uploads/works/a-flock-lost.-2025.jpg
