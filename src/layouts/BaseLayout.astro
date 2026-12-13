@@ -45,7 +45,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
   </head>
   <body class:list={[home && 'is-home']}>
     <a class="skip-link" href="#main">Skip to content</a>
-    <Header current={current} />
+    {!home && <Header current={current} />}
     <main id="main" class:list={[!home && 'container']}>
       <slot />
     </main>
