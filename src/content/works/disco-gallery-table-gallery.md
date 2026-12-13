@@ -28,9 +28,7 @@ images:
     caption: ""
   - src: ../../assets/works/disco-gallery-table-gallery/08.jpg
     alt: The artist and the curator shaking hands after the match
-    caption: Table Gallery, 2007. Performance, arm-wrestling match with curator Herb
-      Tam. Performance documentation, International Studio & Curatorial Program
-      (ISCP), New York, USA.
+    caption: ""
 layout: stack
 ---
 During his residency at the International Studio & Curatorial Program (ISCP) in New York in 2007, Fatmir Mustafa Karllo questioned the relationship between the artist, the curator, and the presentation of art. For a scheduled meeting with a curator, the artist invited two street musicians from Gambia to perform in his place. The performance did not take place because the artist with whom he shared the studio objected, stating that people from the street could not be brought into their shared space. In response, he divided the studio with masking tape and declared his section an independent space called Disco Gallery.
