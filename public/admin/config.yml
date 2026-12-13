@@ -100,7 +100,7 @@ collections:
           - { label: "One under the other", value: stack }
           - { label: "Grid (series, 3 per row)", value: grid }
       - name: videos
-        label: Videos between the photos (Vimeo or YouTube links)
+        label: Videos between the photos (Vimeo or YouTube link, or a file like /video/name.mp4)
         label_singular: video
         widget: list
         required: false

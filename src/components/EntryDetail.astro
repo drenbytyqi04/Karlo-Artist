@@ -37,7 +37,9 @@ const embeds = ('videos' in entry.data ? entry.data.videos : []).filter((v) => v
     : yt
       ? `https://www.youtube-nocookie.com/embed/${yt[1]}`
       : v.url;
-  return { ...v, src };
+  // A video file of our own (e.g. /video/x.mp4) plays in the page's own player
+  const file = !vimeo && !yt && /\.(mp4|webm|mov)(\?|$)/i.test(v.url);
+  return { ...v, src, file };
 });
 const embedsAt = (n: number) => embeds.filter((v) => (grid ? 0 : Math.min(v.after, images.length)) === n);
 const video = 'video' in entry.data ? entry.data.video : undefined;
