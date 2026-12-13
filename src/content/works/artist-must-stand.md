@@ -1,7 +1,7 @@
 ---
 title: The Artist Must Stand
 year: 2023
-material: "Sculpture/installation, stone "
+material: "Stone "
 dimensions: 100 × 65 × 50 cm
 images:
   - src: ../../assets/works/artist-must-stand/01.jpg
