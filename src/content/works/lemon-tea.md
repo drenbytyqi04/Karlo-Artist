@@ -10,7 +10,7 @@ images:
   - src: ../../assets/works/lemon-tea/02.jpg
     alt: A table in the street with gas burners, a teapot, lemons and cups, people
       under umbrellas waiting for tea
-    caption: Performance documentation, Prishtina, Kosovo.
+    caption: ""
   - src: ../../assets/works/lemon-tea/03.jpg
     alt: The artist and Ron Qena serving tea at the table in front of a building’s
       stairs
