@@ -42,8 +42,6 @@ images:
     alt: Volume, On Top Residency, 2024 — photograph 16
   - src: ../../../assets/projects/otr-2024/17.jpg
     alt: Volume, On Top Residency, 2024 — photograph 17
-  - src: ../../../assets/projects/otr-2024/18.jpg
-    alt: Volume, On Top Residency, 2024 — photograph 18
   - src: ../../../assets/projects/otr-2024/19.jpg
     alt: Volume, On Top Residency, 2024 — photograph 19
   - src: ../../../assets/projects/otr-2024/20.jpg
