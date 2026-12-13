@@ -9,6 +9,12 @@ import '@fontsource/gelasio/700.css';
 import '@fontsource/carlito/400.css';
 import '@fontsource/carlito/700.css';
 import '../styles/global.css';
+// The fonts used on every page start downloading at once (preload), so the
+// text shows in its own font from the start instead of a stand-in.
+import gelasio400 from '@fontsource/gelasio/files/gelasio-latin-400-normal.woff2?url';
+import arimo400 from '@fontsource/arimo/files/arimo-latin-400-normal.woff2?url';
+import arimo700 from '@fontsource/arimo/files/arimo-latin-700-normal.woff2?url';
+import carlito700 from '@fontsource/carlito/files/carlito-latin-700-normal.woff2?url';
 
 interface Props {
   title?: string;
@@ -25,6 +31,7 @@ const {
   current,
   home = false,
 } = Astro.props;
+const preloadFonts = home ? [gelasio400] : [gelasio400, arimo400, arimo700, carlito700];
 const pageTitle = title ? `${title} — ${SITE_NAME}` : SITE_NAME;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
 ---
@@ -34,6 +41,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {preloadFonts.map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     {canonical && <link rel="canonical" href={canonical} />}
