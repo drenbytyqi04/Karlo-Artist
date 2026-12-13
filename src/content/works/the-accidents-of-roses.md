@@ -35,3 +35,5 @@ Exhibitions: Frizer Pantene, Kosovo, 2008
 Text: Albert Heta
 
 Curated: Sislej Xhafa
+
+Photo: Mustafa Berisha
