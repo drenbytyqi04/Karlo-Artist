@@ -47,8 +47,8 @@ images:
   - src: ../../assets/works/anyways-always/11.jpg
     alt: "Black-and-white photograph on the wall: the man in the costume giving a
       thumbs up"
-    caption: Installation view, National Gallery of Kosovo, 2023.
-    info: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
+    caption: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
+    info: ""
   - src: ../../assets/works/anyways-always/01.jpg
     alt: Five people sitting together on a bench in a shared kitchen, one wearing a
       white Elvis costume
