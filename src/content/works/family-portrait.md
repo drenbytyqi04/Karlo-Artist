@@ -1,7 +1,7 @@
 ---
 title: Family Portrait
 year: 2011
-material: Large-scale photographic installation in public space — 500 x 300 cm
+material: Large-scale photographic installation in public space — 430 x 300 cm
 images:
   - src: ../../assets/works/family-portrait/01.jpg
     alt: The large portrait of an extended Kosovan family on a street-side structure
