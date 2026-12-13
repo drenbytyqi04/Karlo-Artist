@@ -1,7 +1,7 @@
 ---
 title: Caaw
 year: 2006
-material: Sculpture / installation, life-size plastic cow, television antenna
+material: Life-size plastic cow, television antenna
 images:
   - src: ../../assets/works/caaw/01.jpg
     alt: Close view of a black plastic cow with a television antenna and a small fan
