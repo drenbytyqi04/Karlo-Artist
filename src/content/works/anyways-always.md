@@ -10,7 +10,7 @@ images:
     caption: ""
   - src: ../../assets/uploads/works/_flm9155.jpg
     alt: The marble bust seen from the right
-    caption: Installation view, National Gallery of Kosovo, 2023.
+    caption: ""
   - src: ../../assets/works/anyways-always/14.jpg
     alt: The marble bust seen from the left
     caption: Installation view, National Gallery of Kosovo, 2023.
