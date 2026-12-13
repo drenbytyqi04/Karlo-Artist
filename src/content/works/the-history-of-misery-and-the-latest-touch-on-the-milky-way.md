@@ -65,7 +65,7 @@ The building in the old part of Prizren appears pleasant and peaceful from the o
 
 Legends say that screams of torture could once be heard coming from that basement. Those who carved marks into the walls needed to communicate with the outside world and with the normal life from which they had been deprived. I was not interested in whether they had been political prisoners, patriots, traitors, or ordinary criminals. The medieval-like cells themselves, where one could barely take two or three steps, filled me with horror and took my breath away. I felt the desire to bring them into the light exactly as they were, since for half a century they had longed for someone to see them as frozen screams. I heard that the Municipality of Prizren was planning the reconstruction and restoration of the former investigation prison, including the renovation of the basement for a new purpose. My project aims to archive part of these walls as a tribute to human suffering…
 
-Text credit: Fatmir Mustafa Karllo
+Text: Fatmir Mustafa Karllo
 
 Photo: Tughan Anit; courtesy of the artist and Autostrada Biennale.
 
