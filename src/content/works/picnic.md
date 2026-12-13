@@ -3,10 +3,6 @@ title: Picnic
 year: 2020
 material: Pretzels, euro banknotes, table
 images:
-  - src: ../../assets/works/picnic/01.jpg
-    alt: The conference room seen through a glass wall, a long wooden table under
-      low light
-    caption: "Paper Gallery. Photo: B. Gjinovci."
   - src: ../../assets/works/picnic/02.jpg
     alt: The long conference table with leather chairs in the dim room
     caption: "Paper Gallery. Photo: B. Gjinovci."
@@ -20,6 +16,10 @@ images:
   - src: ../../assets/works/picnic/05.jpg
     alt: A pretzel with rolled euro bills on the long table, more pretzels in the
       distance
+    caption: "Paper Gallery. Photo: B. Gjinovci."
+  - src: ../../assets/works/picnic/01.jpg
+    alt: The conference room seen through a glass wall, a long wooden table under
+      low light
     caption: "Paper Gallery. Photo: B. Gjinovci."
 layout: stack
 ---
