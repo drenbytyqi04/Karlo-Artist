@@ -10,4 +10,4 @@ images:
 layout: stack
 order: 2
 ---
-Exhibitions / presentation: Worldwide Apartment Biennale, curated by Albert Allgaier, 6-Chome-30-3 Higashiogu, Tokyo, Japan, 2019.
+Exhibitions/presentation: Worldwide Apartment Biennale, curated by Albert Allgaier, 6-Chome-30-3 Higashiogu, Tokyo, Japan, 2019.
