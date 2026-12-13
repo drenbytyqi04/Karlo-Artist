@@ -486,8 +486,9 @@ main.container {
   margin-top: 24px;
 }
 
+/* Body text of works, projects and exhibitions: the serif, as on the Texts pages */
 .detail__text {
-  font-family: var(--font-carlito);
+  font-family: var(--font-gelasio);
   font-size: 18px;
   line-height: 1.5;
   text-align: justify;
@@ -502,7 +503,7 @@ main.container {
 
 .detail__text h2,
 .detail__text h3 {
-  font-family: var(--font-carlito);
+  font-family: var(--font-gelasio);
   font-size: 18px;
   font-weight: 700;
   text-transform: uppercase;
