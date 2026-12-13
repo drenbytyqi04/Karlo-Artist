@@ -1,7 +1,7 @@
 ---
 title: The History of Misery (Part 1)
 year: 2023
-material: Sculpture/installation, Van de Graaff generator; wall inscriptions
+material: Sculpture/Installation, Van de Graaff generator; wall inscriptions
 images:
   - src: ../../assets/works/the-history-of-misery-part-1/01.jpg
     alt: Van de Graaff generator with a mirrored steel sphere on a white plinth in
