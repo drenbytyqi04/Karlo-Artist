@@ -39,7 +39,7 @@ images:
     year: ""
     alt: "The Mirror of Monthly Faces: A textured red rectangle framed by a thin
       green border"
-    caption: "The Mirror of Monthly Faces, 2022    "
+    caption: "THE MIRROR OF MONTHLY FACES, 2022   "
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/01.jpg
     title: CANDLE PRETENDERS, 2022
     year: ""
