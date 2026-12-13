@@ -6,7 +6,7 @@ images:
   - src: ../../assets/works/im-not-drunk/02.jpg
     alt: A green Nokia mobile phone mounted on a white wall, a headphone cable
       hanging from it
-    caption: "Mobile phone. Installation view: Oksasenkatu 11, Helsinki, Finland."
+    caption: ""
   - src: ../../assets/works/im-not-drunk/06.jpg
     alt: Visitors at the opening standing by the white wall with the mobile phone
     caption: "Sound recording, mobile phone. Installation view: Oksasenkatu 11,
