@@ -16,8 +16,8 @@ images:
     caption: Installation view, National Gallery of Kosovo, 2023.
   - src: ../../assets/works/anyways-always/04.jpg
     alt: ""
-    caption: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
-    info: "\n"
+    caption: Installation view, National Gallery of Kosovo, 2023.
+    info: ""
     title: ""
   - src: ../../assets/works/anyways-always/05.jpg
     alt: "Two black-and-white photographs on the wall: a man looking around a door,
