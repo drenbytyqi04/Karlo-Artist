@@ -16,7 +16,8 @@ images:
   - src: ../../assets/uploads/works/jggdhjg.jpg
     title: ""
     year: ""
-    caption: PRE-BREAKFAST STEPS, 2025
+    caption: THIS WORK IS DEDICATED TO EVERY STEP ALBERTO GARUTTI TOOK BEFORE
+      BREAKFAST, 2025
   - src: ../../assets/uploads/works/ghfh.jpg
     title: EVEN WHEN THE MOON FADES, THE LIGHT REFUSES TO DISAPPEAR
     year: "2025"
