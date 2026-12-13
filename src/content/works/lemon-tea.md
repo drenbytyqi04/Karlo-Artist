@@ -1,12 +1,12 @@
 ---
 title: Lemon Tea
 year: 2007
-material: Public action/performance; photo documentation
+material: ""
 images:
   - src: ../../assets/works/lemon-tea/01.jpg
     alt: "The protest in Prishtina, 10 February 2007: riot police with shields
       facing demonstrators in tear gas"
-    caption: Performance documentation, Prishtina, Kosovo. Photo (1) Dren Maliqi.
+    caption: "Performance documentation, Prishtina, Kosovo. Photo: Dren Maliqi (1)."
   - src: ../../assets/works/lemon-tea/02.jpg
     alt: A table in the street with gas burners, a teapot, lemons and cups, people
       under umbrellas waiting for tea
