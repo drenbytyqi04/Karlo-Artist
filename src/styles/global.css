@@ -1557,3 +1557,17 @@ html:has(body.is-home),
     bottom: max(20px, env(safe-area-inset-bottom));
   }
 }
+
+/* Homepage on phones: every photo fills the whole screen (cropped to fit),
+   the first one rests for a moment, then they start moving up */
+@media (max-width: 700px) {
+  .home-reel__img {
+    height: 100vh;
+    height: 100svh;
+    object-fit: cover;
+  }
+
+  .home-reel__track {
+    animation-delay: 2s;
+  }
+}

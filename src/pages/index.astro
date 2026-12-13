@@ -34,7 +34,7 @@ const copyright = page.data.copyright ?? '';
                 src={slide.src}
                 alt=""
                 widths={[800, 1440, 2000].filter((w) => w <= slide.src.width)}
-                sizes="100vw"
+                sizes="(max-width: 700px) 200vw, 100vw"
                 formats={['webp']}
                 fallbackFormat="webp"
                 loading="eager"
