@@ -433,7 +433,7 @@ main.container {
 }
 
 .detail__title {
-  font-family: var(--font-carlito);
+  font-family: var(--font-gelasio);
   font-size: 18px;
   font-weight: 700;
   line-height: 1.3;
@@ -749,7 +749,7 @@ main.container {
 
 .series__label {
   margin-top: 14px;
-  font-family: var(--font-carlito);
+  font-family: var(--font-gelasio);
   font-size: 16px;
   line-height: 1.3;
   text-align: center;
@@ -942,7 +942,7 @@ main.container {
 
 .card__line {
   display: block;
-  font-family: var(--font-carlito);
+  font-family: var(--font-gelasio);
   font-size: 16px;
   line-height: 1.3;
 }
@@ -1192,7 +1192,7 @@ main.container {
 
 .programme__meta {
   margin-top: 32px;
-  font-family: var(--font-carlito);
+  font-family: var(--font-gelasio);
   font-size: 18px;
   font-weight: 700;
   line-height: 1.5;
