@@ -17,7 +17,7 @@ images:
     title: ""
   - src: ../../assets/works/the-moon/01.jpg
     alt: ""
-    caption: ’ sweat, tissues. Metallurgical Factory, Elbasan, Albania.
+    caption: ""
     title: ""
   - src: ../../assets/works/the-moon/12.jpg
     alt: Handwritten request by the worker Filip Laçi to the Elbasan steelworks,
