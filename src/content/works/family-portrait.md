@@ -1,14 +1,12 @@
 ---
 title: Family Portrait
 year: 2011
-material: Large-scale photographic installation in public space
+material: Large-scale photographic installation in public space — 500 x 300 cm
 images:
   - src: ../../assets/works/family-portrait/01.jpg
     alt: The large portrait of an extended Kosovan family on a street-side structure
       in central Helsinki, an older man looking at it
-    caption: Large-scale photographic portrait, public space intervention.
-      Installation view, Helsinki, Finland, 2011. Supported by the Arts Council
-      of Finland.
+    caption: ""
   - src: ../../assets/works/family-portrait/02.jpg
     alt: Two passers-by in front of the family portrait, a metro sign and shop signs
       behind
