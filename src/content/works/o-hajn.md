@@ -7,7 +7,7 @@ images:
   - src: ../../assets/works/o-hajn/01.jpg
     alt: A black canvas on a white wall with the words O HAJN in small red capital
       letters at its centre
-    caption: Collection of the National Gallery of Kosova, Prishtina.
+    caption: ""
 layout: stack
 order: 3
 ---
