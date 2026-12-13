@@ -35,7 +35,7 @@ images:
     title: BANK OF EVERYTHINGCOUN, ACT OF NOTHING
     year: " 2025"
   - src: ../../assets/works/painting-has-always-fascinated-me-with-the-brown-in-the-end/06.jpg
-    title: THE MIRROR OF MONTHLY FACES, 2022
+    title: ""
     year: ""
     alt: "The Mirror of Monthly Faces: A textured red rectangle framed by a thin
       green border"
