@@ -58,11 +58,11 @@ images:
   - src: ../../assets/works/anyways-always/02.jpg
     alt: Three people sitting on a table in a shared kitchen while a man cooks at
       the stove
-    caption: Installation view, National Gallery of Kosovo, 2023.
+    caption: ""
   - src: ../../assets/works/anyways-always/03.jpg
     alt: People talking in a shared kitchen, the man in the Elvis costume standing
       by the counter
-    caption: Installation view, National Gallery of Kosovo, 2023.
+    caption: ""
 layout: stack
 order: 5
 ---
