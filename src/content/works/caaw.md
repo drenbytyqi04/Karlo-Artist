@@ -11,6 +11,7 @@ images:
     alt: The life-size black and white plastic cow with a long television antenna on
       its head among visitors at the exhibition opening
     caption: Finalist, Artists of Tomorrow Award, National Gallery of Kosova, Prishtina.
+  - src: ../../assets/uploads/works/img_0199.jpg
 layout: stack
 order: 2
 ---
