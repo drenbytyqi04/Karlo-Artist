@@ -5,8 +5,7 @@ material: ""
 images:
   - src: ../../assets/works/disco-gallery-table-gallery/01.jpg
     alt: The artist standing in a white studio with a stool and an empty shelf
-    caption: Site-specific intervention, masking tape, studio space. Installation
-      view, International Studio & Curatorial Program (ISCP), New York, USA.
+    caption: Site-specific intervention, masking tape, studio space
   - src: ../../assets/works/disco-gallery-table-gallery/02.jpg
     alt: The artist seated on a stool facing a woman across the studio, a red chair
       in between
