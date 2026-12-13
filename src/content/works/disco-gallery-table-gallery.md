@@ -12,7 +12,7 @@ images:
     caption: ""
   - src: ../../assets/works/disco-gallery-table-gallery/03.jpg
     alt: Masking tape lines and an arrow on the grey floor at the studio door
-    caption: Disco Gallery, 2007. Site-specific intervention, masking tape, studio space
+    caption: ""
   - src: ../../assets/works/disco-gallery-table-gallery/04.jpg
     alt: Masking tape lines and arrows running along the wall by the door
     caption: ""
