@@ -1,9 +1,8 @@
 ---
 title: NIGHTMARE
 year: 2019–2022
-material: "Sculpture/installation Asphalt, drawer, cement base, personal
-  photograph Asphalt: 130 × 95 × 18 cm, Drawer: 30 × 17 × 5 cm Photograph: 11.5
-  × 9 cm "
+material: "Asphalt, drawer, cement base, personal photograph Asphalt: 130 × 95 ×
+  18 cm, Drawer: 30 × 17 × 5 cm Photograph: 11.5 × 9 cm "
 images:
   - src: ../../assets/works/nightmare-collection/01.jpg
     caption: (3.2)
