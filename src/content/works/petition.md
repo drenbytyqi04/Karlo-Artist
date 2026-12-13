@@ -1,8 +1,7 @@
 ---
 title: Petition
 year: 2016
-material: Sculpture/installation. Rope (30 m × 30 mm), jeans (size 30 × 32),
-  three drawings on paper
+material: Rope (30 m × 30 mm), jeans (size 30 × 32), three drawings on paper
 images:
   - src: ../../assets/works/petition/01.jpg
     alt: Blue jeans hanging from the ceiling of a white hall, a thick rope falling
