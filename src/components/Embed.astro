@@ -16,7 +16,7 @@ const { src, title, info, file = false } = Astro.props;
 <figure class="detail__figure detail__embed">
   {
     file ? (
-      <video class="embed-file" controls preload="metadata" playsinline src={src} data-embed-file>
+      <video class="embed-file" controls preload="metadata" playsinline src={src}>
         <a href={src}>Watch the video</a>
       </video>
     ) : (
@@ -42,13 +42,3 @@ const { src, title, info, file = false } = Astro.props;
   }
 </figure>
 
-<script>
-  // Once a video file's size is known, keep its box at the video's proportions
-  const fit = (v: HTMLVideoElement) => {
-    if (v.videoWidth && v.videoHeight) v.style.setProperty('--ar', String(v.videoWidth / v.videoHeight));
-  };
-  document.querySelectorAll<HTMLVideoElement>('[data-embed-file]').forEach((v) => {
-    fit(v);
-    v.addEventListener('loadedmetadata', () => fit(v));
-  });
-</script>

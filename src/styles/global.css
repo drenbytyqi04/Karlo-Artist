@@ -606,21 +606,12 @@ main.container {
   border: 0;
 }
 
-/* A video file between the photos: as wide as the photos, at its own
-   proportions (--ar, set once the video's size is known), but never taller
-   than the screen: a tall phone video on a computer is narrower and centred */
+/* A video file between the photos: as wide as the photos, at its own proportions */
 .embed-file {
   display: block;
-  width: min(100%, calc(88vh * var(--ar, 1.7778)));
+  width: 100%;
   height: auto;
-  margin-inline: auto;
   background: #000;
-}
-
-@media (max-width: 700px) {
-  .embed-file {
-    width: 100%;
-  }
 }
 
 /* "Info +" under a single photo */
