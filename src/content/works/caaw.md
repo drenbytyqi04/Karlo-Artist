@@ -13,6 +13,7 @@ images:
     caption: Finalist, Artists of Tomorrow Award, National Gallery of Kosova, Prishtina.
   - src: ../../assets/uploads/works/img_0199.jpg
   - src: ../../assets/uploads/works/img_0197.jpg
+    caption: " "
 layout: stack
 order: 2
 ---
