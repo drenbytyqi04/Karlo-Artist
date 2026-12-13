@@ -25,9 +25,7 @@ images:
     caption: Table Gallery, 2007. Performance, arm-wrestling match with curator Herb Tam
   - src: ../../assets/works/disco-gallery-table-gallery/07.jpg
     alt: The arm-wrestling match, the curator’s hand being pressed down to the table
-    caption: Table Gallery, 2007. Performance, arm-wrestling match with curator Herb
-      Tam. Performance documentation, International Studio & Curatorial Program
-      (ISCP), New York, USA.
+    caption: ""
   - src: ../../assets/works/disco-gallery-table-gallery/08.jpg
     alt: The artist and the curator shaking hands after the match
     caption: Table Gallery, 2007. Performance, arm-wrestling match with curator Herb
