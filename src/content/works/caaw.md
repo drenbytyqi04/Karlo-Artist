@@ -12,6 +12,7 @@ images:
       its head among visitors at the exhibition opening
     caption: Finalist, Artists of Tomorrow Award, National Gallery of Kosova, Prishtina.
   - src: ../../assets/uploads/works/img_0199.jpg
+  - src: ../../assets/uploads/works/img_0197.jpg
 layout: stack
 order: 2
 ---
