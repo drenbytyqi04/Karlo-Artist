@@ -10,4 +10,6 @@ images:
 layout: stack
 order: 2
 ---
-Exhibitions: Exhibition Laboratory, Helsinki, Finland, 2016. Photo: Karllo
+Exhibitions: Exhibition Laboratory, Helsinki, Finland, 2016. 
+
+Photo: Karllo
