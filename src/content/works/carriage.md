@@ -6,7 +6,7 @@ images:
   - src: ../../assets/works/carriage/01.jpg
     alt: A wheelbarrow piled high with a blue barrel, bags, bundled bedding,
       suitcases and a canvas, tied with rope
-    caption: "Installation view, National Gallery of Kosova. Photo: Dren Maliqi."
+    caption: ""
   - src: ../../assets/works/carriage/02.jpg
     alt: A tall stack of suitcases, bedding, boxes, a basket and a lantern tied onto
       a wheelbarrow in a white exhibition space
