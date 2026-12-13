@@ -16,7 +16,7 @@ backend:
     uploadMedia: "Admin: upload “{{path}}”"
     deleteMedia: "Admin: delete “{{path}}”"
 
-site_url: https://karllo.net
+site_url: https://www.karllo.net
 locale: en
 
 # Default place for uploaded photos (each collection below sets its own path)
