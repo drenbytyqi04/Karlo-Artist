@@ -1,7 +1,7 @@
 ---
 title: Painting Has Always Fascinated Me with the Brown in the End
 year: Since 2022
-material: Series of paintings 30 X 20 cm each
+material: ""
 images:
   - src: ../../assets/uploads/works/a-flock-lost.-2025.jpg
     caption: A FLOCK LOST, 2025
