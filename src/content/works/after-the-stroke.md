@@ -1,13 +1,13 @@
 ---
 title: After the Stroke
 year: 2020
-material: Axe and chainsaw components
-dimensions: 90 × 19 × 6 cm
+material: Axe and chainsaw components — 90 × 19 × 6 cm
+dimensions: ""
 images:
   - src: ../../assets/works/after-the-stroke/01.jpg
     alt: An axe with a wooden handle lying on a grey concrete floor, a small metal
       chainsaw part fixed into the handle
-    caption: "Paper Gallery. Photo: B. Gjinovci."
+    caption: ""
 layout: stack
 order: 1
 ---
