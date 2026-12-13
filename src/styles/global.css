@@ -270,7 +270,17 @@ main.container {
   }
 
   .site-header--open .site-menu-toggle__close {
-    display: inline;
+    display: block;
+  }
+
+  /* Three lines (open) and a cross (close) instead of the words */
+  .site-menu-toggle svg {
+    width: 24px;
+    height: 18px;
+  }
+
+  .is-home .site-menu-toggle svg {
+    filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.35));
   }
 
   /* The nav: a vertical list under the bar */
