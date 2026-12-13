@@ -7,7 +7,7 @@ images:
   - src: ../../assets/works/anyways-always/12.jpg
     alt: White marble bust of a man with a pompadour, sunglasses and a high collar,
       front view
-    caption: Installation view, National Gallery of Kosovo, 2023.
+    caption: Anyways, Always, 2011/2023, C-print 35 x 23 cm each
   - src: ../../assets/uploads/works/_flm9155.jpg
     alt: The marble bust seen from the right
     caption: Installation view, National Gallery of Kosovo, 2023.
