@@ -9,30 +9,20 @@ images:
   - src: ../../assets/works/disco-gallery-table-gallery/02.jpg
     alt: The artist seated on a stool facing a woman across the studio, a red chair
       in between
-    caption: Disco Gallery, 2007. Site-specific intervention, masking tape, studio
-      space. Installation view, International Studio & Curatorial Program
-      (ISCP), New York, USA.
+    caption: ""
   - src: ../../assets/works/disco-gallery-table-gallery/03.jpg
     alt: Masking tape lines and an arrow on the grey floor at the studio door
-    caption: Disco Gallery, 2007. Site-specific intervention, masking tape, studio
-      space. Installation view, International Studio & Curatorial Program
-      (ISCP), New York, USA.
+    caption: Disco Gallery, 2007. Site-specific intervention, masking tape, studio space
   - src: ../../assets/works/disco-gallery-table-gallery/04.jpg
     alt: Masking tape lines and arrows running along the wall by the door
-    caption: Disco Gallery, 2007. Site-specific intervention, masking tape, studio
-      space. Installation view, International Studio & Curatorial Program
-      (ISCP), New York, USA.
+    caption: ""
   - src: ../../assets/works/disco-gallery-table-gallery/05.jpg
     alt: The studio with desks and chairs, the words NEUTRAL ZONE spelled in masking
       tape on the floor
-    caption: Disco Gallery, 2007. Site-specific intervention, masking tape, studio
-      space. Installation view, International Studio & Curatorial Program
-      (ISCP), New York, USA.
+    caption: ""
   - src: ../../assets/works/disco-gallery-table-gallery/06.jpg
     alt: The artist and curator Herb Tam arm-wrestling across a wooden table
-    caption: Table Gallery, 2007. Performance, arm-wrestling match with curator Herb
-      Tam. Performance documentation, International Studio & Curatorial Program
-      (ISCP), New York, USA.
+    caption: Table Gallery, 2007. Performance, arm-wrestling match with curator Herb Tam
   - src: ../../assets/works/disco-gallery-table-gallery/07.jpg
     alt: The arm-wrestling match, the curator’s hand being pressed down to the table
     caption: Table Gallery, 2007. Performance, arm-wrestling match with curator Herb
