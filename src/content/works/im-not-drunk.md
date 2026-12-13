@@ -9,24 +9,20 @@ images:
     caption: ""
   - src: ../../assets/works/im-not-drunk/06.jpg
     alt: Visitors at the opening standing by the white wall with the mobile phone
-    caption: "Sound recording, mobile phone. Installation view: Oksasenkatu 11,
-      Helsinki, Finland."
+    caption: Sound recording, mobile phone
   - src: ../../assets/works/im-not-drunk/07.jpg
     alt: A visitor in a pink knitted hat standing close to the phone on the wall,
       listening
-    caption: "Sound recording, mobile phone. InSstallation view: Oksasenkatu 11,
-      Helsinki, Finland. "
+    caption: Sound recording, mobile phone
     title: "Sound recording, mobile phone. InSstallation view: Oksasenkatu 11,
       Helsinki, Finland. "
   - src: ../../assets/works/im-not-drunk/03.jpg
     alt: An upholstered wooden armchair with carved legs on a black and white tiled
       floor, each leg standing on a pink bar of soap
-    caption: "Che & S, 2011. Wooden armchair, upholstery, four bars of soap.
-      Installation view: Oksasenkatu 11, Helsinki, Finland."
+    caption: Che & S, 2011. Wooden armchair, upholstery, four bars of soap
   - src: ../../assets/works/im-not-drunk/04.jpg
     alt: Close view of a carved chair leg resting on a pink bar of soap
-    caption: "Che & S, 2011. Wooden armchair, upholstery, four bars of soap.
-      Installation view: Oksasenkatu 11, Helsinki, Finland."
+    caption: Che & S, 2011. Wooden armchair, upholstery, four bars of soap
   - src: ../../assets/works/im-not-drunk/05.jpg
     alt: Low view of the chair legs on pink bars of soap on the tiled floor
     caption: Che & S, 2011. Wooden armchair, upholstery, four bars of soap
