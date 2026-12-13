@@ -17,9 +17,7 @@ images:
 layout: stack
 order: 2
 ---
-The sculpture consists of a life-size plastic cow with a television antenna mounted on its head. Symbolically, I am trying to help the cow understand the world around us, a reality that I often struggle to understand myself.
-
-
+The sculpture consists of a life-size plastic cow with a television antenna mounted on its head. Symbolically, I am trying to help the cow understand the world around us, a reality that I often struggle to understand myself. Karlo
 
 Photo: Enver Bylykbashi
 
