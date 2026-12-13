@@ -2,7 +2,7 @@
 title: Krapula
 year: 2017
 material: Kela paper envelope, black leather wallet — 22.9 × 16.2 cm
-dimensions: 22.9 × 16.2 cm
+dimensions: ""
 images:
   - src: ../../assets/works/krapula/01.jpg
     alt: An open white KELA envelope with a black leather wallet inside, against a
