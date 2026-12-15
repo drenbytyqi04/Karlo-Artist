@@ -3,6 +3,7 @@ import Header, { type Section } from '../components/Header.astro';
 import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { getEntry } from 'astro:content';
+import Analytics from '@vercel/analytics/astro';
 // Google Fonts (Arimo, Gelasio, Carlito), self-hosted via Fontsource.
 import '@fontsource/arimo/400.css';
 import '@fontsource/arimo/700.css';
@@ -108,8 +109,7 @@ const person =
     {shareUrl && <meta name="twitter:image" content={shareUrl} />}
     {person && <script type="application/ld+json" set:html={JSON.stringify(person)} />}
     {/* Visitor count (Vercel Web Analytics): no cookies, no personal data */}
-    <script is:inline>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
-    <script is:inline defer src="/_vercel/insights/script.js"></script>
+    <Analytics />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
