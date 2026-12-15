@@ -107,6 +107,9 @@ const person =
     <meta name="twitter:description" content={description} />
     {shareUrl && <meta name="twitter:image" content={shareUrl} />}
     {person && <script type="application/ld+json" set:html={JSON.stringify(person)} />}
+    {/* Visitor count (Vercel Web Analytics): no cookies, no personal data */}
+    <script is:inline>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+    <script is:inline defer src="/_vercel/insights/script.js"></script>
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
