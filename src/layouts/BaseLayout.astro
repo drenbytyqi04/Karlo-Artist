@@ -110,6 +110,14 @@ const person =
     {person && <script type="application/ld+json" set:html={JSON.stringify(person)} />}
     {/* Visitor count (Vercel Web Analytics): no cookies, no personal data */}
     <Analytics />
+    {/* Visitor count the artist sees in Umami (cloud.umami.is): no cookies either */}
+    <script
+      is:inline
+      defer
+      src="https://cloud.umami.is/script.js"
+      data-website-id="27f5072a-1106-4e79-b472-3f0949f3a5ea"
+      data-domains="karllo.net,www.karllo.net"
+    ></script>
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
