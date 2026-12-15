@@ -33,7 +33,7 @@ const home = work.data.partOf ? `/works/${work.data.partOf}/#${work.id}` : undef
       </body>
     </html>
   ) : (
-    <BaseLayout title={work.data.title} description={description} current="works">
+    <BaseLayout title={work.data.title} description={description} image={work.data.images[0]?.src} current="works">
       <EntryDetail entry={work} info />
       {parts.map((p) => <EntryDetail entry={p} info part />)}
     </BaseLayout>

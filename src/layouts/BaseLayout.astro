@@ -1,5 +1,8 @@
 ---
 import Header, { type Section } from '../components/Header.astro';
+import { getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import { getEntry } from 'astro:content';
 // Google Fonts (Arimo, Gelasio, Carlito), self-hosted via Fontsource.
 import '@fontsource/arimo/400.css';
 import '@fontsource/arimo/700.css';
@@ -20,18 +23,64 @@ interface Props {
   current?: Section;
   /** Full-bleed homepage: no container, no footer, header over the photos */
   home?: boolean;
+  /** Picture shown when the page is shared or in search results */
+  image?: ImageMetadata;
+  /** Keep this page out of search results */
+  noindex?: boolean;
 }
 
 const SITE_NAME = 'Fatmir Mustafa Karllo';
 const {
   title,
-  description = 'Fatmir Mustafa Karllo — contemporary artist, Prishtina, Kosovo. Works, projects and texts.',
+  description = 'Fatmir Mustafa Karllo (born 1984) is a contemporary artist from Prishtina, Kosovo: sculptures, installations, performances, photographs and open archives.',
   current,
   home = false,
+  image,
+  noindex = false,
 } = Astro.props;
 const preloadFonts = home ? [gelasio400] : [gelasio400, arimo400, arimo700, gelasio700];
-const pageTitle = title ? `${title} — ${SITE_NAME}` : SITE_NAME;
+const pageTitle = title ? `${title} — ${SITE_NAME}` : `${SITE_NAME} — Contemporary Artist`;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
+const site = Astro.site ?? new URL(Astro.url.origin);
+
+// Share picture: the page's own photo, else the first homepage photo
+const shareSrc = image ?? (await getEntry('pages', 'home'))?.data.slides?.[0]?.src;
+const share = shareSrc ? await getImage({ src: shareSrc, width: 1200, format: 'jpg', quality: 80 }) : undefined;
+const shareUrl = share ? new URL(share.src, site).href : undefined;
+
+// Tells Google who the site is about (shown on the homepage and About page)
+const INSTAGRAM = 'https://www.instagram.com/fatmirmustafa.karllo/';
+const person =
+  current === 'home'
+    ? {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'WebSite',
+            '@id': new URL('/#website', site).href,
+            url: site.href,
+            name: SITE_NAME,
+            inLanguage: 'en',
+            publisher: { '@id': new URL('/#person', site).href },
+          },
+          {
+            '@type': 'Person',
+            '@id': new URL('/#person', site).href,
+            name: SITE_NAME,
+            alternateName: ['Fatmir Karllo', 'Fatmir Mustafa'],
+            url: site.href,
+            jobTitle: 'Artist',
+            description,
+            birthDate: '1984',
+            nationality: 'Kosovo',
+            homeLocation: { '@type': 'Place', name: 'Prishtina, Kosovo' },
+            alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of the Arts Helsinki' },
+            ...(shareUrl ? { image: shareUrl } : {}),
+            sameAs: [INSTAGRAM],
+          },
+        ],
+      }
+    : undefined;
 ---
 
 <!doctype html>
@@ -43,8 +92,21 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     {canonical && <link rel="canonical" href={canonical} />}
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="author" content={SITE_NAME} />
+    <meta property="og:type" content={home ? 'website' : 'article'} />
+    <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    {shareUrl && <meta property="og:image" content={shareUrl} />}
+    {share && <meta property="og:image:width" content={String(share.attributes.width)} />}
+    {share && <meta property="og:image:height" content={String(share.attributes.height)} />}
+    <meta name="twitter:card" content={shareUrl ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    {shareUrl && <meta name="twitter:image" content={shareUrl} />}
+    {person && <script type="application/ld+json" set:html={JSON.stringify(person)} />}
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

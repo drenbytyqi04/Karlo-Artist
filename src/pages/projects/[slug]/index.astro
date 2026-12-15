@@ -17,7 +17,7 @@ const { project, exhibitions } = Astro.props;
 const description = project.data.summary ?? project.body?.replace(/\s+/g, ' ').trim().slice(0, 155);
 ---
 
-<BaseLayout title={project.data.title} description={description} current="projects">
+<BaseLayout title={project.data.title} description={description} image={project.data.cover ?? project.data.images[0]?.src} current="projects">
   <EntryDetail entry={project}>
     {
       exhibitions.length > 0 && (

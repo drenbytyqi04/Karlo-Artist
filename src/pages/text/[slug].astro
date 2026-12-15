@@ -10,9 +10,10 @@ export async function getStaticPaths() {
 
 const { text } = Astro.props;
 const { Content } = await render(text);
+const description = text.body?.replace(/[#*_>\[\]]/g, '').replace(/\s+/g, ' ').trim().slice(0, 155) || undefined;
 ---
 
-<BaseLayout title={text.data.title} current="text">
+<BaseLayout title={text.data.title} description={description} current="text">
   <article class="reading">
     <h1 class="reading__title">{text.data.title}</h1>
     <p class="reading__meta">{text.data.author}, {text.data.year}</p>

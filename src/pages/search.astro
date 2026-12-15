@@ -8,7 +8,7 @@ import clock from '../assets/search/clock.jpg';
 const cv = (await getEntry('pages', 'about'))?.data.cv;
 ---
 
-<BaseLayout title="Search" current="search">
+<BaseLayout title="Search" current="search" noindex>
   <div class="search">
     <h1 class="search__title">Search:</h1>
     <form class="search__form" role="search" action="/search/" method="get">
