@@ -51,6 +51,9 @@ images:
     year: 18 November 2025
     alt: Certificate of Regret issued to Diona Kusari, 18 November 2025, signed and
       stamped
+  - src: ../../assets/uploads/projects/2-5-.jpg
+    title: Driton Selmani
+    year: 30 July 2025
 layout: grid
 order: 2
 ---
