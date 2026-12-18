@@ -33,14 +33,14 @@ interface Props {
 const SITE_NAME = 'Fatmir Mustafa Karllo';
 const {
   title,
-  description = 'Fatmir Mustafa Karllo (born 1984) is a contemporary artist from Prishtina, Kosovo: sculptures, installations, performances, photographs and open archives.',
+  description = 'Fatmir Mustafa Karllo (born 1984) lives and works in Prishtina, Kosovo. Sculptures, installations, performances, photographs and open archives.',
   current,
   home = false,
   image,
   noindex = false,
 } = Astro.props;
 const preloadFonts = home ? [gelasio400] : [gelasio400, arimo400, arimo700, gelasio700];
-const pageTitle = title ? `${title} — ${SITE_NAME}` : `${SITE_NAME} — Contemporary Artist`;
+const pageTitle = title ? `${title} — ${SITE_NAME}` : SITE_NAME;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
 const site = Astro.site ?? new URL(Astro.url.origin);
 
